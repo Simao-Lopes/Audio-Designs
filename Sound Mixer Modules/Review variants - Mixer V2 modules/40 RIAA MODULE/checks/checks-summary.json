@@ -1,0 +1,29 @@
+{
+  "before": {
+    "drc": {
+      "warning": 56
+    },
+    "unconnected": {},
+    "parity": {
+      "warning": 23
+    },
+    "erc": {
+      "error": 3,
+      "warning": 138
+    },
+    "parity_run": true
+  },
+  "candidate": {
+    "drc": {
+      "warning": 56
+    },
+    "unconnected": {},
+    "parity": {
+      "warning": 1
+    },
+    "erc": {
+      "warning": 144
+    },
+    "parity_run": true
+  }
+}
