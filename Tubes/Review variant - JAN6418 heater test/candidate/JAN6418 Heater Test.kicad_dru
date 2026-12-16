@@ -1,0 +1,6 @@
+(version 1)
+# The unmodified DGN land pattern has 0.15 mm between adjacent pad edges.
+# This applies to U1 pad-to-pad clearance only; other geometry keeps the default.
+(rule "DGN U1 pad-to-pad fabrication minimum"
+ (condition "A.Type == 'Pad' && B.Type == 'Pad' && A.Reference == 'U1' && B.Reference == 'U1'")
+ (constraint clearance (min 0.15mm)))
