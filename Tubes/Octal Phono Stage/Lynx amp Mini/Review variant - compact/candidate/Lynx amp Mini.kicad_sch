@@ -2059,7 +2059,7 @@
     (uuid 9e0154b5-3657-40b8-8fbe-d07b2529a725)
     (property "Reference" "C1" (id 0) (at 71.247 87.8545 90))
     (property "Value" "10nF" (id 1) (at 71.247 90.6296 90))
-    (property "Footprint" "Capacitor_SMD:C_1206_3216Metric" (id 2) (at 66.548 94.9452 0)
+    (property "Footprint" "Capacitor_THT:C_Rect_L4.6mm_W3.0mm_P2.50mm_MKS02_FKP02" (id 2) (at 66.548 94.9452 0)
       (effects (font (size 1.27 1.27)) hide)
     )
     (property "Datasheet" "~" (id 3) (at 70.358 93.98 0)
@@ -2571,7 +2571,7 @@
     (uuid fc7eb0c8-00a1-4029-a028-7636bedfe690)
     (property "Reference" "C5" (id 0) (at 136.525 79.3455 90))
     (property "Value" "10nF" (id 1) (at 136.525 82.1206 90))
-    (property "Footprint" "Capacitor_SMD:C_1206_3216Metric" (id 2) (at 141.224 84.5058 0)
+    (property "Footprint" "Capacitor_THT:C_Rect_L4.6mm_W3.0mm_P2.50mm_MKS02_FKP02" (id 2) (at 141.224 84.5058 0)
       (effects (font (size 1.27 1.27)) hide)
     )
     (property "Datasheet" "~" (id 3) (at 137.414 85.471 0)
@@ -2586,9 +2586,9 @@
   )
 
   (symbol_instances
-    (path "/c0be56c1-9f7c-42a9-aa3f-0585d3cdc42e" (reference "#FLG0201") (unit 1) (value "PWR_FLAG") (footprint ""))
-    (path "/0bc691e6-3b87-4e83-814c-863dbfc19eca" (reference "#FLG0202") (unit 1) (value "PWR_FLAG") (footprint ""))
-    (path "/a46ad39e-21fa-448b-82a2-3324be99af9a" (reference "#FLG0203") (unit 1) (value "PWR_FLAG") (footprint ""))
+    (path "/1214566f-fad1-42f6-a019-8718d8036a07" (reference "#FLG0201") (unit 1) (value "PWR_FLAG") (footprint ""))
+    (path "/133e15bf-4ec9-4db0-8939-808a9b96912a" (reference "#FLG0202") (unit 1) (value "PWR_FLAG") (footprint ""))
+    (path "/f31c06b2-7756-45c3-8f4f-8e44c6c996d8" (reference "#FLG0203") (unit 1) (value "PWR_FLAG") (footprint ""))
     (path "/740d808e-81c5-443d-b28d-65c820283f9a"
       (reference "#PWR0101") (unit 1) (value "GND") (footprint "")
     )
@@ -2620,7 +2620,7 @@
       (reference "#PWR0110") (unit 1) (value "GND") (footprint "")
     )
     (path "/9e0154b5-3657-40b8-8fbe-d07b2529a725"
-      (reference "C1") (unit 1) (value "10nF") (footprint "Capacitor_SMD:C_1206_3216Metric")
+      (reference "C1") (unit 1) (value "10nF") (footprint "Capacitor_THT:C_Rect_L4.6mm_W3.0mm_P2.50mm_MKS02_FKP02")
     )
     (path "/60b7afc9-a373-446b-bd8c-59ce39b4bf5a"
       (reference "C2") (unit 1) (value "10uF/25V") (footprint "Capacitor_THT:CP_Radial_D10.0mm_P5.00mm_P7.50mm")
@@ -2632,7 +2632,7 @@
       (reference "C4") (unit 1) (value "47uF") (footprint "Capacitor_THT:CP_Radial_D10.0mm_P5.00mm_P7.50mm")
     )
     (path "/fc7eb0c8-00a1-4029-a028-7636bedfe690"
-      (reference "C5") (unit 1) (value "10nF") (footprint "Capacitor_SMD:C_1206_3216Metric")
+      (reference "C5") (unit 1) (value "10nF") (footprint "Capacitor_THT:C_Rect_L4.6mm_W3.0mm_P2.50mm_MKS02_FKP02")
     )
     (path "/63c24d0e-5bf4-4666-a35e-5b3affe99485"
       (reference "C6") (unit 1) (value "220uF") (footprint "Capacitor_THT:CP_Radial_D10.0mm_P5.00mm_P7.50mm")
@@ -2765,7 +2765,7 @@
     )
   )
 
-  (symbol (lib_id "power:PWR_FLAG") (at 52.832 159.893 0) (unit 1) (in_bom yes) (on_board yes) (uuid c0be56c1-9f7c-42a9-aa3f-0585d3cdc42e) (property "Reference" "#FLG0201" (id 0) (at 52.832 159.893 0) (effects (font (size 1.27 1.27)) hide)) (property "Value" "PWR_FLAG" (id 1) (at 52.832 156.793 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (id 2) (at 52.832 159.893 0) (effects (font (size 1.27 1.27)) hide)) (pin "1" (uuid ea41816a-23af-47ca-afac-b0afa634ea9f)))
-  (symbol (lib_id "power:PWR_FLAG") (at 52.832 165.989 0) (unit 1) (in_bom yes) (on_board yes) (uuid 0bc691e6-3b87-4e83-814c-863dbfc19eca) (property "Reference" "#FLG0202" (id 0) (at 52.832 165.989 0) (effects (font (size 1.27 1.27)) hide)) (property "Value" "PWR_FLAG" (id 1) (at 52.832 162.889 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (id 2) (at 52.832 165.989 0) (effects (font (size 1.27 1.27)) hide)) (pin "1" (uuid f9c0a243-e498-4498-9c3d-460f1c951f65)))
-  (symbol (lib_id "power:PWR_FLAG") (at 52.832 172.085 0) (unit 1) (in_bom yes) (on_board yes) (uuid a46ad39e-21fa-448b-82a2-3324be99af9a) (property "Reference" "#FLG0203" (id 0) (at 52.832 172.085 0) (effects (font (size 1.27 1.27)) hide)) (property "Value" "PWR_FLAG" (id 1) (at 52.832 168.985 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (id 2) (at 52.832 172.085 0) (effects (font (size 1.27 1.27)) hide)) (pin "1" (uuid abbd683d-65b7-47b8-84eb-cc934c8584e6)))
+  (symbol (lib_id "power:PWR_FLAG") (at 52.832 159.893 0) (unit 1) (in_bom yes) (on_board yes) (uuid 1214566f-fad1-42f6-a019-8718d8036a07) (property "Reference" "#FLG0201" (id 0) (at 52.832 159.893 0) (effects (font (size 1.27 1.27)) hide)) (property "Value" "PWR_FLAG" (id 1) (at 52.832 156.793 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (id 2) (at 52.832 159.893 0) (effects (font (size 1.27 1.27)) hide)) (pin "1" (uuid ac7b313c-4746-42d8-97c6-00a49bf47f1b)))
+  (symbol (lib_id "power:PWR_FLAG") (at 52.832 165.989 0) (unit 1) (in_bom yes) (on_board yes) (uuid 133e15bf-4ec9-4db0-8939-808a9b96912a) (property "Reference" "#FLG0202" (id 0) (at 52.832 165.989 0) (effects (font (size 1.27 1.27)) hide)) (property "Value" "PWR_FLAG" (id 1) (at 52.832 162.889 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (id 2) (at 52.832 165.989 0) (effects (font (size 1.27 1.27)) hide)) (pin "1" (uuid db4eac33-4c81-4124-8c3d-469493a4f75d)))
+  (symbol (lib_id "power:PWR_FLAG") (at 52.832 172.085 0) (unit 1) (in_bom yes) (on_board yes) (uuid f31c06b2-7756-45c3-8f4f-8e44c6c996d8) (property "Reference" "#FLG0203" (id 0) (at 52.832 172.085 0) (effects (font (size 1.27 1.27)) hide)) (property "Value" "PWR_FLAG" (id 1) (at 52.832 168.985 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (id 2) (at 52.832 172.085 0) (effects (font (size 1.27 1.27)) hide)) (pin "1" (uuid 1f2c0662-b23d-4507-bdd8-dc71a70cfe79)))
 )
