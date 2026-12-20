@@ -1,0 +1,127 @@
+(footprint "TE_1217861_Spade"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -1.7136 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "58279de6-c9ce-4e5a-8b36-68a3ca2c2708")
+		(effects
+			(font
+				(size 0.640353 0.640353)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "TE_1217861_Spade"
+		(at 1.07735 2.294773 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "98d13168-2bb1-4ae5-a5aa-2e222bdc1844")
+		(effects
+			(font
+				(size 0.640327 0.640327)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "bb734a8f-810c-46d9-b2e5-71b5cb758ef2")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "0f7b6bd3-cf4a-4af9-8b52-5729c3cc537a")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(sheetfile "Lynx amp Mini.kicad_sch")
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -4.21 -1.81)
+		(end 4.21 -1.81)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "442f453a-9b44-44ab-a898-82f45629c72d")
+	)
+	(fp_line
+		(start -4.21 1.81)
+		(end -4.21 -1.81)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "78fa7842-f3c6-48db-8c77-7797633506e5")
+	)
+	(fp_line
+		(start 4.21 -1.81)
+		(end 4.21 1.81)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "94d07718-2fcc-40a0-ad0e-c4bb67bc804a")
+	)
+	(fp_line
+		(start 4.21 1.81)
+		(end -4.21 1.81)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "f1d34821-cc17-42fc-b481-1c7f738497e3")
+	)
+	(pad "1" thru_hole oval
+		(at -2.54 0)
+		(size 5 2.1)
+		(drill 1.4
+			(offset 1 0)
+		)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "39a58874-d2bf-449b-9f58-07b2f1a46d16")
+	)
+	(pad "1" thru_hole oval
+		(at 2.54 0)
+		(size 5 2.1)
+		(drill 1.4
+			(offset -1 0)
+		)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "268c6477-051a-4631-8f4a-c86c47bf5102")
+	)
+	(embedded_fonts no)
+	(model "C:/Users/Simao/Documents/Audio Projects/Kicad-Devices-20211206T184346Z-001/Kicad-Devices/Spade connector/1217861-1--3DModel-STEP-1.STEP"
+		(offset
+			(xyz 0 0 10.5)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)
