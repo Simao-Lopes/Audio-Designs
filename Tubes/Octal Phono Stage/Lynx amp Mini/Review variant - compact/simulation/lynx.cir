@@ -1,0 +1,54 @@
+Lynx Mini TH - simulation only; diode proxy; not hardware settings
+.include cards.inc
+C1 n15 n4 10nF
+C2 n5 0 10uF
+C3 n16 n11 47pF
+C4 n7 n22 47uF
+C5 n6 out 10nF
+C6 0 n20 220uF
+C7 n7 0 220uF
+D1 n7 n8 1N4148
+D2 n8 n9 1N4148
+D3 n10 n11 1N4148
+D4 n12 n13 1N4148
+D5 n13 n14 1N4148
+D6 n14 n10 1N4148
+Q1 n16 n15 n17 BC556AP
+Q2 n17 n9 n18 BC556AP
+Q3 n20 n19 n17 BC556AP
+Q4 n11 n16 n21 BC546BP
+Q5 n12 n22 n23 BC556AP
+Q6 vp n12 n24 BC546BP
+Q7 vn n11 n25 BC556AP
+Q8 vp n24 n26 Qmjl21194
+Q9 vn n25 n27 Qmjl21193
+R1 n28 n4 1K
+R2 0 n15 56K
+R3 n20 n16 1.5K
+R4 n18 n7 560
+R5 0 n9 22K
+R6 n20 0 22K
+R7 n22 n9 1K
+R8 n19 n6 82K
+R9 n19 n5 3.3k
+R10 n5 out 56K
+R11 n20 n21 47
+R12 n23 n7 150
+R13 n20 vn 82
+R14 vp n7 82
+R15 n25 n24 470
+R16 out n26 0.33
+R17 n27 out 0.33
+RV1 input n28 0.001
+RV2 n10 n11 80
+Rpot n28 0 56k
+Vpos vp 0 18
+Vneg vn 0 -18
+Vin src 0 dc 0 ac 1 sin(0 0.15 1k)
+Rsrc src input 100
+Rload out 0 8
+.options reltol=1e-5 abstol=1e-11 vntol=1e-8
+.temp 27
+.op
+.ac dec 100 1 10meg
+.end
