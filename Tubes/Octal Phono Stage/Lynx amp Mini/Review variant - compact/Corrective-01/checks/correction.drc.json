@@ -1,0 +1,865 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-21T23:35:31",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "PTH inside courtyard",
+            "key": "pth_inside_courtyard"
+        },
+        {
+            "description": "NPTH inside courtyard",
+            "key": "npth_inside_courtyard"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.8",
+    "schematic_parity": [
+        {
+            "description": "Duplicate footprints",
+            "items": [
+                {
+                    "description": "Footprint REF**",
+                    "pos": {
+                        "x": 78.18,
+                        "y": 85.99
+                    },
+                    "uuid": "30067528-706f-48c4-8e2d-9efdb82099ff"
+                },
+                {
+                    "description": "Footprint REF**",
+                    "pos": {
+                        "x": 171.54,
+                        "y": 85.99
+                    },
+                    "uuid": "211a93dd-6f90-4320-b82c-9831cd4ea48c"
+                }
+            ],
+            "severity": "warning",
+            "type": "duplicate_footprints"
+        },
+        {
+            "description": "Duplicate footprints",
+            "items": [
+                {
+                    "description": "Footprint REF**",
+                    "pos": {
+                        "x": 84.69,
+                        "y": 37.64
+                    },
+                    "uuid": "455920f9-9382-4ed2-a9cc-69da0f0ef0b6"
+                },
+                {
+                    "description": "Footprint REF**",
+                    "pos": {
+                        "x": 171.54,
+                        "y": 85.99
+                    },
+                    "uuid": "211a93dd-6f90-4320-b82c-9831cd4ea48c"
+                }
+            ],
+            "severity": "warning",
+            "type": "duplicate_footprints"
+        },
+        {
+            "description": "Duplicate footprints",
+            "items": [
+                {
+                    "description": "Footprint REF**",
+                    "pos": {
+                        "x": 164.72,
+                        "y": 37.64
+                    },
+                    "uuid": "52eca4a5-7078-4436-b21b-f0c0ef5d91df"
+                },
+                {
+                    "description": "Footprint REF**",
+                    "pos": {
+                        "x": 171.54,
+                        "y": 85.99
+                    },
+                    "uuid": "211a93dd-6f90-4320-b82c-9831cd4ea48c"
+                }
+            ],
+            "severity": "warning",
+            "type": "duplicate_footprints"
+        },
+        {
+            "description": "Field 'Datasheet' differs (PCB: '', Schematic: 'http://www.microsemi.com/document-portal/doc_view/11580-lds-0239')",
+            "items": [
+                {
+                    "description": "Footprint D1",
+                    "pos": {
+                        "x": 106.133697,
+                        "y": 62.54
+                    },
+                    "uuid": "fb6ae0ae-5f09-42f3-a277-43e9524a252b"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Field 'Datasheet' differs (PCB: '', Schematic: 'http://www.microsemi.com/document-portal/doc_view/11580-lds-0239')",
+            "items": [
+                {
+                    "description": "Footprint D2",
+                    "pos": {
+                        "x": 109.068454,
+                        "y": 70.16
+                    },
+                    "uuid": "5fa23453-de94-4f47-ab66-80326a468ae1"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Field 'Datasheet' differs (PCB: '', Schematic: 'http://www.microsemi.com/document-portal/doc_view/11580-lds-0239')",
+            "items": [
+                {
+                    "description": "Footprint D3",
+                    "pos": {
+                        "x": 110.275823,
+                        "y": 81.62
+                    },
+                    "uuid": "6c1d0ff6-53d9-4a5b-89a8-5313d6ca7d94"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Field 'Datasheet' differs (PCB: '', Schematic: 'http://www.microsemi.com/document-portal/doc_view/11580-lds-0239')",
+            "items": [
+                {
+                    "description": "Footprint D4",
+                    "pos": {
+                        "x": 93.435823,
+                        "y": 74.0
+                    },
+                    "uuid": "7d4fcb23-c914-48df-941d-94cf5f1f85b5"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Field 'Datasheet' differs (PCB: '', Schematic: 'http://www.microsemi.com/document-portal/doc_view/11580-lds-0239')",
+            "items": [
+                {
+                    "description": "Footprint D5",
+                    "pos": {
+                        "x": 96.920823,
+                        "y": 81.62
+                    },
+                    "uuid": "1afdd221-608b-420b-8eb2-861de263adb5"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Field 'Datasheet' differs (PCB: '', Schematic: 'http://www.microsemi.com/document-portal/doc_view/11580-lds-0239')",
+            "items": [
+                {
+                    "description": "Footprint D6",
+                    "pos": {
+                        "x": 100.405823,
+                        "y": 74.0
+                    },
+                    "uuid": "95ef63d7-a7a2-4718-a404-714eb6412ee9"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing footprint J1 (IN)",
+            "items": [],
+            "severity": "warning",
+            "type": "missing_footprint"
+        },
+        {
+            "description": "Missing footprint J5 (GND)",
+            "items": [],
+            "severity": "warning",
+            "type": "missing_footprint"
+        },
+        {
+            "description": "Missing footprint J6 (GND)",
+            "items": [],
+            "severity": "warning",
+            "type": "missing_footprint"
+        },
+        {
+            "description": "Field 'Datasheet' differs (PCB: '', Schematic: 'https://www.onsemi.com/pub/Collateral/BC556BTA-D.pdf')",
+            "items": [
+                {
+                    "description": "Footprint Q1",
+                    "pos": {
+                        "x": 143.747094,
+                        "y": 81.611769
+                    },
+                    "uuid": "7daf5828-f3c9-4b7d-a7a2-cf463fb6219f"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Field 'Datasheet' differs (PCB: '', Schematic: 'https://www.onsemi.com/pub/Collateral/BC556BTA-D.pdf')",
+            "items": [
+                {
+                    "description": "Footprint Q2",
+                    "pos": {
+                        "x": 136.677094,
+                        "y": 79.040588
+                    },
+                    "uuid": "55e351e3-7efa-4d55-acad-86a345fc5120"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Field 'Datasheet' differs (PCB: '', Schematic: 'https://www.onsemi.com/pub/Collateral/BC556BTA-D.pdf')",
+            "items": [
+                {
+                    "description": "Footprint Q3",
+                    "pos": {
+                        "x": 141.207094,
+                        "y": 73.994208
+                    },
+                    "uuid": "bc3f6e1f-c81e-4889-865a-0e223a5a22e2"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Field 'Datasheet' differs (PCB: '', Schematic: 'https://www.onsemi.com/pub/Collateral/BC550-D.pdf')",
+            "items": [
+                {
+                    "description": "Footprint Q4",
+                    "pos": {
+                        "x": 119.447425,
+                        "y": 76.54
+                    },
+                    "uuid": "92832a32-dcb2-4058-8ad9-237ebe5ab0e8"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Field 'Datasheet' differs (PCB: '', Schematic: 'https://www.onsemi.com/pub/Collateral/BC556BTA-D.pdf')",
+            "items": [
+                {
+                    "description": "Footprint Q5",
+                    "pos": {
+                        "x": 100.6,
+                        "y": 58.807591
+                    },
+                    "uuid": "a2c6281c-1798-4c93-a973-786fd5788e7e"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Field 'Datasheet' differs (PCB: '', Schematic: 'https://www.onsemi.com/pub/Collateral/BC550-D.pdf')",
+            "items": [
+                {
+                    "description": "Footprint Q6",
+                    "pos": {
+                        "x": 100.63,
+                        "y": 53.739003
+                    },
+                    "uuid": "55dcb42c-b26a-49b8-8a1f-cc80851d2e4d"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Field 'Datasheet' differs (PCB: '', Schematic: 'https://www.onsemi.com/pub/Collateral/BC556BTA-D.pdf')",
+            "items": [
+                {
+                    "description": "Footprint Q7",
+                    "pos": {
+                        "x": 148.96,
+                        "y": 52.82
+                    },
+                    "uuid": "52194c94-e7df-49ff-beb1-04a1b4f2344e"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Extra footprint",
+            "items": [
+                {
+                    "description": "Footprint REF**",
+                    "pos": {
+                        "x": 171.54,
+                        "y": 85.99
+                    },
+                    "uuid": "211a93dd-6f90-4320-b82c-9831cd4ea48c"
+                }
+            ],
+            "severity": "warning",
+            "type": "extra_footprint"
+        },
+        {
+            "description": "Extra footprint",
+            "items": [
+                {
+                    "description": "Footprint REF**",
+                    "pos": {
+                        "x": 78.18,
+                        "y": 85.99
+                    },
+                    "uuid": "30067528-706f-48c4-8e2d-9efdb82099ff"
+                }
+            ],
+            "severity": "warning",
+            "type": "extra_footprint"
+        },
+        {
+            "description": "Extra footprint",
+            "items": [
+                {
+                    "description": "Footprint REF**",
+                    "pos": {
+                        "x": 84.69,
+                        "y": 37.64
+                    },
+                    "uuid": "455920f9-9382-4ed2-a9cc-69da0f0ef0b6"
+                }
+            ],
+            "severity": "warning",
+            "type": "extra_footprint"
+        },
+        {
+            "description": "Extra footprint",
+            "items": [
+                {
+                    "description": "Footprint REF**",
+                    "pos": {
+                        "x": 164.72,
+                        "y": 37.64
+                    },
+                    "uuid": "52eca4a5-7078-4436-b21b-f0c0ef5d91df"
+                }
+            ],
+            "severity": "warning",
+            "type": "extra_footprint"
+        }
+    ],
+    "source": "Lynx amp Mini.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Footprint 'SolderWire-0.5sqmm_1x03_P4.6mm_D0.9mm_OD2.1mm' does not match copy in library 'Connector_Wire'",
+            "items": [
+                {
+                    "description": "Footprint RV1",
+                    "pos": {
+                        "x": 167.46,
+                        "y": 80.887911
+                    },
+                    "uuid": "14b56486-a565-4ad2-9d4e-44e6442ea175"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R8",
+                    "pos": {
+                        "x": 143.867094,
+                        "y": 69.658167
+                    },
+                    "uuid": "196e2e1c-99db-48a2-923e-0258bca0805d"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'D_DO-35_SOD27_P7.62mm_Horizontal' does not match copy in library 'Diode_THT'",
+            "items": [
+                {
+                    "description": "Footprint D5",
+                    "pos": {
+                        "x": 96.920823,
+                        "y": 81.62
+                    },
+                    "uuid": "1afdd221-608b-420b-8eb2-861de263adb5"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R15",
+                    "pos": {
+                        "x": 128.605,
+                        "y": 51.77
+                    },
+                    "uuid": "1b0fa014-c61e-4314-8f3d-160bae26aa4c"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R6",
+                    "pos": {
+                        "x": 124.897305,
+                        "y": 73.94
+                    },
+                    "uuid": "1d7026ad-e7ce-455a-bbec-9db9975b9151"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_Axial_DIN0922_L20.0mm_D9.0mm_P25.40mm_Horizontal' does not match copy in library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R16",
+                    "pos": {
+                        "x": 114.6,
+                        "y": 45.967234
+                    },
+                    "uuid": "2e0de0fd-ad73-4e93-8d2e-96ad3d9f4bc7"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'CP_Radial_D10.0mm_P5.00mm_P7.50mm' does not match copy in library 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C2",
+                    "pos": {
+                        "x": 133.464628,
+                        "y": 66.13
+                    },
+                    "uuid": "3d8ae180-8beb-4868-96bd-080dbdab2951"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_Axial_DIN0414_L11.9mm_D4.5mm_P15.24mm_Horizontal' does not match copy in library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R13",
+                    "pos": {
+                        "x": 152.3,
+                        "y": 58.217966
+                    },
+                    "uuid": "3f230696-6936-45fb-9c05-e7c58419a4fe"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R11",
+                    "pos": {
+                        "x": 128.147305,
+                        "y": 73.94
+                    },
+                    "uuid": "4f489d12-440e-4cd0-933d-b6701961a6d6"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R4",
+                    "pos": {
+                        "x": 99.514628,
+                        "y": 62.54
+                    },
+                    "uuid": "5bf810e2-0301-40b2-b0db-351f308659e8"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'D_DO-35_SOD27_P7.62mm_Horizontal' does not match copy in library 'Diode_THT'",
+            "items": [
+                {
+                    "description": "Footprint D2",
+                    "pos": {
+                        "x": 109.068454,
+                        "y": 70.16
+                    },
+                    "uuid": "5fa23453-de94-4f47-ab66-80326a468ae1"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_Rect_L7.2mm_W4.5mm_P5.00mm_FKS2_FKP2_MKS2_MKP2' does not match copy in library 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C3",
+                    "pos": {
+                        "x": 114.697425,
+                        "y": 80.31
+                    },
+                    "uuid": "636332c5-387a-4243-bc33-7882b1adfdac"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'D_DO-35_SOD27_P7.62mm_Horizontal' does not match copy in library 'Diode_THT'",
+            "items": [
+                {
+                    "description": "Footprint D3",
+                    "pos": {
+                        "x": 110.275823,
+                        "y": 81.62
+                    },
+                    "uuid": "6c1d0ff6-53d9-4a5b-89a8-5313d6ca7d94"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'Potentiometer_Bourns_3296W_Vertical' does not match copy in library 'Potentiometer_THT'",
+            "items": [
+                {
+                    "description": "Footprint RV2",
+                    "pos": {
+                        "x": 105.340823,
+                        "y": 75.26
+                    },
+                    "uuid": "71d48a52-b8b3-40ee-8443-1f8ed57774db"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'CP_Radial_D10.0mm_P5.00mm_P7.50mm' does not match copy in library 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C7",
+                    "pos": {
+                        "x": 83.64,
+                        "y": 66.38
+                    },
+                    "uuid": "776fdb81-16bd-40fc-866b-5d7c4f5af091"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'D_DO-35_SOD27_P7.62mm_Horizontal' does not match copy in library 'Diode_THT'",
+            "items": [
+                {
+                    "description": "Footprint D4",
+                    "pos": {
+                        "x": 93.435823,
+                        "y": 74.0
+                    },
+                    "uuid": "7d4fcb23-c914-48df-941d-94cf5f1f85b5"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'CP_Radial_D10.0mm_P5.00mm_P7.50mm' does not match copy in library 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C6",
+                    "pos": {
+                        "x": 121.165135,
+                        "y": 66.15
+                    },
+                    "uuid": "92563de1-61c4-4e3f-8603-96474790934f"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'D_DO-35_SOD27_P7.62mm_Horizontal' does not match copy in library 'Diode_THT'",
+            "items": [
+                {
+                    "description": "Footprint D6",
+                    "pos": {
+                        "x": 100.405823,
+                        "y": 74.0
+                    },
+                    "uuid": "95ef63d7-a7a2-4718-a404-714eb6412ee9"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R9",
+                    "pos": {
+                        "x": 151.487094,
+                        "y": 66.15765
+                    },
+                    "uuid": "a7be9e53-3c65-4638-b824-3d5371aceb9f"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'TO-264-3_Vertical' does not match copy in library 'Package_TO_SOT_THT'",
+            "items": [
+                {
+                    "description": "Footprint Q9",
+                    "pos": {
+                        "x": 142.24,
+                        "y": 37.777234
+                    },
+                    "uuid": "bd1df3a4-40e9-4919-9925-16fd10e6e745"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R1",
+                    "pos": {
+                        "x": 162.789594,
+                        "y": 81.597911
+                    },
+                    "uuid": "c221eefe-1cf5-48d5-b941-f08de75c2fe3"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R5",
+                    "pos": {
+                        "x": 115.687968,
+                        "y": 62.54
+                    },
+                    "uuid": "cb61a608-4d4c-465e-98f1-04dc591a70ac"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_Axial_DIN0922_L20.0mm_D9.0mm_P25.40mm_Horizontal' does not match copy in library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R17",
+                    "pos": {
+                        "x": 160.39,
+                        "y": 45.967234
+                    },
+                    "uuid": "ce536418-0469-43d5-9a1a-c3f749bdbad3"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'TO-264-3_Vertical' does not match copy in library 'Package_TO_SOT_THT'",
+            "items": [
+                {
+                    "description": "Footprint Q8",
+                    "pos": {
+                        "x": 96.45,
+                        "y": 37.777234
+                    },
+                    "uuid": "d7df7daf-6423-4ee1-bed2-dd62b49a17d5"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R3",
+                    "pos": {
+                        "x": 131.357305,
+                        "y": 73.94
+                    },
+                    "uuid": "d98d557d-4f4f-49b3-9745-359bb04d0ef7"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R12",
+                    "pos": {
+                        "x": 102.949163,
+                        "y": 62.54
+                    },
+                    "uuid": "e6835982-f526-41dd-96a3-dbcd46ab9645"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R10",
+                    "pos": {
+                        "x": 143.877094,
+                        "y": 62.657132
+                    },
+                    "uuid": "e7987f0c-e4c6-4aae-a5d6-e1cfea057719"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_Axial_DIN0414_L11.9mm_D4.5mm_P15.24mm_Horizontal' does not match copy in library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R14",
+                    "pos": {
+                        "x": 82.190758,
+                        "y": 58.19
+                    },
+                    "uuid": "e99125d6-a0ca-4b37-842b-335296080c6e"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'CP_Radial_D10.0mm_P5.00mm_P7.50mm' does not match copy in library 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C4",
+                    "pos": {
+                        "x": 92.156027,
+                        "y": 68.862677
+                    },
+                    "uuid": "f21d4058-0da2-4512-b5f5-f906032f560a"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R7",
+                    "pos": {
+                        "x": 112.253211,
+                        "y": 62.54
+                    },
+                    "uuid": "f23aaf25-de61-4f0e-9770-0b4e07746fe6"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'D_DO-35_SOD27_P7.62mm_Horizontal' does not match copy in library 'Diode_THT'",
+            "items": [
+                {
+                    "description": "Footprint D1",
+                    "pos": {
+                        "x": 106.133697,
+                        "y": 62.54
+                    },
+                    "uuid": "fb6ae0ae-5f09-42f3-a277-43e9524a252b"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R2",
+                    "pos": {
+                        "x": 147.676203,
+                        "y": 81.597911
+                    },
+                    "uuid": "ff355897-ead3-4120-8dcb-1bb00ca0370c"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        }
+    ]
+}

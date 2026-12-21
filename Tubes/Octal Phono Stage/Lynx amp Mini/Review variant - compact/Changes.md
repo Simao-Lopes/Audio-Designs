@@ -1,5 +1,7 @@
 # #63 Lynx Mini — compact through-hole review variant
 
+**Latest: [Corrective revision 01](Corrective-01/README.md)** maintains the original circuit topology. The following record describes the earlier, unchanged layout candidate.
+
 Open `candidate/Lynx amp Mini.kicad_pro` in **KiCad 10**. This is the all-through-hole candidate for review. It supersedes the version with 1206 SMD capacitors (commit `02ac502`), which does not meet the assembly requirement. This is a layout/annotation correction, not a released amplifier. The original, its older Gerbers, and the full-size Lynx remain untouched.
 
 ## Findings and exact changes

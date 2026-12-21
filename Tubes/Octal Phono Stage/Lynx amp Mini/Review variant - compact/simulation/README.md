@@ -1,5 +1,7 @@
 # Lynx Mini · #63 | Through-hole amplifier
 
+**Historical first trial.** See [Corrective revision 01](../Corrective-01/README.md) for the actual KiCad values, extended simulation, Grade B device requirement and classification. The 470 nF trial was not adopted.
+
 **Classification: C — revise before prototyping** · **Trial: B — promising, bias unresolved**
 
 The [KiCad candidate](../candidate/) amplifies a 1 kHz sine in simulation, but its low-frequency response is not flat. For a full-range amplifier, advance the four-value trial to design review, **not fabrication**. If the bass contour was deliberate speaker equalization, assess it with the intended speaker before changing it.
