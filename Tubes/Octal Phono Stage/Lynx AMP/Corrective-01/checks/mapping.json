@@ -1,0 +1,23 @@
+{
+  "Net-(Q3-Pad2)": "Net-(Q3-B)",
+  "Net-(D5-Pad1)": "Net-(D5-K)",
+  "Net-(D4-Pad1)": "Net-(D4-K)",
+  "Net-(Q11-Pad1)": "Net-(Q11-B)",
+  "Net-(Q10-Pad1)": "Net-(Q10-B)",
+  "Net-(C6-Pad2)": "Net-(Q3-C)",
+  "Net-(Q10-Pad2)": "Net-(Q10-E)",
+  "Net-(Q11-Pad2)": "Net-(Q11-E)",
+  "Net-(Q4-Pad3)": "Net-(Q4-E)",
+  "Net-(C3-Pad2)": "Net-(D3-K)",
+  "Net-(D4-Pad2)": "Net-(D4-A)",
+  "Net-(Q1-Pad3)": "Net-(Q1-E)",
+  "Net-(D2-Pad1)": "Net-(D2-K)",
+  "Net-(Q2-Pad3)": "Net-(Q2-E)",
+  "Net-(C4-Pad1)": "Net-(D1-A)",
+  "Net-(D1-Pad1)": "Net-(D1-K)",
+  "Net-(C3-Pad1)": "Net-(Q1-C)",
+  "Net-(C1-Pad1)": "Net-(Q1-B)",
+  "Net-(D3-Pad2)": "Net-(D3-A)",
+  "Net-(C4-Pad2)": "Net-(Q5-B)",
+  "Net-(Q5-Pad3)": "Net-(Q5-E)"
+}

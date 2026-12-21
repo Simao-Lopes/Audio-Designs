@@ -1,0 +1,2981 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-21T23:51:58",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "PTH inside courtyard",
+            "key": "pth_inside_courtyard"
+        },
+        {
+            "description": "NPTH inside courtyard",
+            "key": "npth_inside_courtyard"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.8",
+    "schematic_parity": [
+        {
+            "description": "Duplicate footprints",
+            "items": [
+                {
+                    "description": "Footprint  ",
+                    "pos": {
+                        "x": 86.925,
+                        "y": 106.225
+                    },
+                    "uuid": "9d236ef0-09f6-4806-aceb-87a670f98155"
+                },
+                {
+                    "description": "Footprint  ",
+                    "pos": {
+                        "x": 173.685305,
+                        "y": 106.225
+                    },
+                    "uuid": "3b283963-c8fd-4475-b8f4-a90ab2328d46"
+                }
+            ],
+            "severity": "warning",
+            "type": "duplicate_footprints"
+        },
+        {
+            "description": "Duplicate footprints",
+            "items": [
+                {
+                    "description": "Footprint  ",
+                    "pos": {
+                        "x": 65.575,
+                        "y": 142.325
+                    },
+                    "uuid": "a16530cc-5f1c-43ea-82bb-85e6ee702f24"
+                },
+                {
+                    "description": "Footprint  ",
+                    "pos": {
+                        "x": 173.685305,
+                        "y": 106.225
+                    },
+                    "uuid": "3b283963-c8fd-4475-b8f4-a90ab2328d46"
+                }
+            ],
+            "severity": "warning",
+            "type": "duplicate_footprints"
+        },
+        {
+            "description": "Duplicate footprints",
+            "items": [
+                {
+                    "description": "Footprint  ",
+                    "pos": {
+                        "x": 195.07,
+                        "y": 142.325
+                    },
+                    "uuid": "fdd8269f-5bbb-437d-9c1e-de10ee06f047"
+                },
+                {
+                    "description": "Footprint  ",
+                    "pos": {
+                        "x": 173.685305,
+                        "y": 106.225
+                    },
+                    "uuid": "3b283963-c8fd-4475-b8f4-a90ab2328d46"
+                }
+            ],
+            "severity": "warning",
+            "type": "duplicate_footprints"
+        },
+        {
+            "description": "Pad net (Net-(C1-Pad1)) doesn't match net given by schematic (Net-(Q1-B))",
+            "items": [
+                {
+                    "description": "PTH pad 1 [Net-(C1-Pad1)] of C1",
+                    "pos": {
+                        "x": 93.779707,
+                        "y": 113.845
+                    },
+                    "uuid": "47a2dd37-ad02-4281-9a66-8ff7ab400570"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad net (Net-(C1-Pad1)) doesn't match net given by schematic (Net-(Q1-B))",
+            "items": [
+                {
+                    "description": "PTH pad 1 [Net-(C1-Pad1)] of C1",
+                    "pos": {
+                        "x": 94.451851,
+                        "y": 115.845
+                    },
+                    "uuid": "a1b97586-5ccb-4d4b-808f-ce5452376c86"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad net (Net-(C3-Pad1)) doesn't match net given by schematic (Net-(Q1-C))",
+            "items": [
+                {
+                    "description": "PTH pad 1 [Net-(C3-Pad1)] of C3",
+                    "pos": {
+                        "x": 155.652409,
+                        "y": 129.820319
+                    },
+                    "uuid": "bf8bfbb4-4b7a-430e-865f-8acab9f8c04d"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad net (Net-(C3-Pad2)) doesn't match net given by schematic (Net-(D3-K))",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(C3-Pad2)] of C3",
+                    "pos": {
+                        "x": 155.652409,
+                        "y": 134.820319
+                    },
+                    "uuid": "9fb9a654-045f-4c58-ba9d-e6e9d641e3ae"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad net (Net-(C4-Pad1)) doesn't match net given by schematic (Net-(D1-A))",
+            "items": [
+                {
+                    "description": "PTH pad 1 [Net-(C4-Pad1)] of C4",
+                    "pos": {
+                        "x": 172.099776,
+                        "y": 110.675179
+                    },
+                    "uuid": "7f29ecb0-6265-4d60-8278-7704387a2057"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad net (Net-(C4-Pad1)) doesn't match net given by schematic (Net-(D1-A))",
+            "items": [
+                {
+                    "description": "PTH pad 1 [Net-(C4-Pad1)] of C4",
+                    "pos": {
+                        "x": 170.099776,
+                        "y": 111.347323
+                    },
+                    "uuid": "cb9ac0e7-73b9-4ed2-8689-9778cfd89978"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad net (Net-(C4-Pad2)) doesn't match net given by schematic (Net-(Q5-B))",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(C4-Pad2)] of C4",
+                    "pos": {
+                        "x": 170.099776,
+                        "y": 116.347323
+                    },
+                    "uuid": "922b14e9-e5b4-4506-8c7b-f653748d7f34"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad net (Net-(C4-Pad2)) doesn't match net given by schematic (Net-(Q5-B))",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(C4-Pad2)] of C4",
+                    "pos": {
+                        "x": 168.099776,
+                        "y": 117.019467
+                    },
+                    "uuid": "d0292983-0ab9-4b24-b3bd-f154f790c7ec"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad net (Net-(C6-Pad2)) doesn't match net given by schematic (Net-(Q3-C))",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(C6-Pad2)] of C6",
+                    "pos": {
+                        "x": 114.942229,
+                        "y": 117.019467
+                    },
+                    "uuid": "7c938fcf-5266-4f01-b9d8-797ff7c61f4c"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad net (Net-(C6-Pad2)) doesn't match net given by schematic (Net-(Q3-C))",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(C6-Pad2)] of C6",
+                    "pos": {
+                        "x": 116.942229,
+                        "y": 116.347323
+                    },
+                    "uuid": "97816a30-8562-4b40-bfd6-82faaadf14b2"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad net (Net-(C4-Pad1)) doesn't match net given by schematic (Net-(D1-A))",
+            "items": [
+                {
+                    "description": "PTH pad 1 [Net-(C4-Pad1)] of C7",
+                    "pos": {
+                        "x": 184.259552,
+                        "y": 110.675179
+                    },
+                    "uuid": "42dd1fad-d6e1-4a22-bcd7-61c29a70aea6"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad net (Net-(C4-Pad1)) doesn't match net given by schematic (Net-(D1-A))",
+            "items": [
+                {
+                    "description": "PTH pad 1 [Net-(C4-Pad1)] of C7",
+                    "pos": {
+                        "x": 182.259552,
+                        "y": 111.347323
+                    },
+                    "uuid": "430b98dc-0155-464c-95fc-2bf720cc2dd3"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Field 'Datasheet' differs (PCB: '', Schematic: 'http://www.microsemi.com/document-portal/doc_view/11580-lds-0239')",
+            "items": [
+                {
+                    "description": "Footprint D1",
+                    "pos": {
+                        "x": 149.570672,
+                        "y": 117.64
+                    },
+                    "uuid": "fb6ae0ae-5f09-42f3-a277-43e9524a252b"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Pad net (Net-(D1-Pad1)) doesn't match net given by schematic (Net-(D1-K))",
+            "items": [
+                {
+                    "description": "PTH pad 1 [Net-(D1-Pad1)] of D1",
+                    "pos": {
+                        "x": 149.570672,
+                        "y": 117.64
+                    },
+                    "uuid": "e1640c92-0a7b-4990-ae42-e9436c2a460d"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad net (Net-(C4-Pad1)) doesn't match net given by schematic (Net-(D1-A))",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(C4-Pad1)] of D1",
+                    "pos": {
+                        "x": 149.570672,
+                        "y": 110.02
+                    },
+                    "uuid": "0454b0ed-4e94-46b1-9058-7210ddee62e4"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Field 'Datasheet' differs (PCB: '', Schematic: 'http://www.microsemi.com/document-portal/doc_view/11580-lds-0239')",
+            "items": [
+                {
+                    "description": "Footprint D2",
+                    "pos": {
+                        "x": 145.870896,
+                        "y": 110.02
+                    },
+                    "uuid": "5fa23453-de94-4f47-ab66-80326a468ae1"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Pad net (Net-(D2-Pad1)) doesn't match net given by schematic (Net-(D2-K))",
+            "items": [
+                {
+                    "description": "PTH pad 1 [Net-(D2-Pad1)] of D2",
+                    "pos": {
+                        "x": 145.870896,
+                        "y": 110.02
+                    },
+                    "uuid": "238ce6dc-0557-409a-ab04-93448fccaac4"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad net (Net-(D1-Pad1)) doesn't match net given by schematic (Net-(D1-K))",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D1-Pad1)] of D2",
+                    "pos": {
+                        "x": 145.870896,
+                        "y": 117.64
+                    },
+                    "uuid": "b9fce689-53c2-4275-98d8-2c8da9bd740a"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Field 'Datasheet' differs (PCB: '', Schematic: 'http://www.microsemi.com/document-portal/doc_view/11580-lds-0239')",
+            "items": [
+                {
+                    "description": "Footprint D3",
+                    "pos": {
+                        "x": 160.074011,
+                        "y": 128.510319
+                    },
+                    "uuid": "6c1d0ff6-53d9-4a5b-89a8-5313d6ca7d94"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Pad net (Net-(C3-Pad2)) doesn't match net given by schematic (Net-(D3-K))",
+            "items": [
+                {
+                    "description": "PTH pad 1 [Net-(C3-Pad2)] of D3",
+                    "pos": {
+                        "x": 160.074011,
+                        "y": 128.510319
+                    },
+                    "uuid": "94b40fef-8e3d-4a32-a137-035c86ca86c8"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad net (Net-(D3-Pad2)) doesn't match net given by schematic (Net-(D3-A))",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D3-Pad2)] of D3",
+                    "pos": {
+                        "x": 160.074011,
+                        "y": 136.130319
+                    },
+                    "uuid": "bb592211-9895-49a1-bb6a-47f7a9f85864"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Field 'Datasheet' differs (PCB: '', Schematic: 'http://www.microsemi.com/document-portal/doc_view/11580-lds-0239')",
+            "items": [
+                {
+                    "description": "Footprint D4",
+                    "pos": {
+                        "x": 176.914011,
+                        "y": 136.130319
+                    },
+                    "uuid": "7d4fcb23-c914-48df-941d-94cf5f1f85b5"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Pad net (Net-(D4-Pad1)) doesn't match net given by schematic (Net-(D4-K))",
+            "items": [
+                {
+                    "description": "PTH pad 1 [Net-(D4-Pad1)] of D4",
+                    "pos": {
+                        "x": 176.914011,
+                        "y": 136.130319
+                    },
+                    "uuid": "4f69bb40-cbf2-45c5-8c23-3e0667e1f6c1"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad net (Net-(D4-Pad2)) doesn't match net given by schematic (Net-(D4-A))",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D4-Pad2)] of D4",
+                    "pos": {
+                        "x": 176.914011,
+                        "y": 128.510319
+                    },
+                    "uuid": "2480dd87-1dff-4a50-81a2-52ef161ac45c"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Field 'Datasheet' differs (PCB: '', Schematic: 'http://www.microsemi.com/document-portal/doc_view/11580-lds-0239')",
+            "items": [
+                {
+                    "description": "Footprint D5",
+                    "pos": {
+                        "x": 173.429011,
+                        "y": 128.510319
+                    },
+                    "uuid": "1afdd221-608b-420b-8eb2-861de263adb5"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Pad net (Net-(D5-Pad1)) doesn't match net given by schematic (Net-(D5-K))",
+            "items": [
+                {
+                    "description": "PTH pad 1 [Net-(D5-Pad1)] of D5",
+                    "pos": {
+                        "x": 173.429011,
+                        "y": 128.510319
+                    },
+                    "uuid": "c12eea70-3a89-4f4e-bec5-6645406eead7"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad net (Net-(D4-Pad1)) doesn't match net given by schematic (Net-(D4-K))",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D4-Pad1)] of D5",
+                    "pos": {
+                        "x": 173.429011,
+                        "y": 136.130319
+                    },
+                    "uuid": "d9fdb0f1-e046-40fb-9db7-42844093657b"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Field 'Datasheet' differs (PCB: '', Schematic: 'http://www.microsemi.com/document-portal/doc_view/11580-lds-0239')",
+            "items": [
+                {
+                    "description": "Footprint D6",
+                    "pos": {
+                        "x": 169.944011,
+                        "y": 136.130319
+                    },
+                    "uuid": "95ef63d7-a7a2-4718-a404-714eb6412ee9"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Pad net (Net-(D3-Pad2)) doesn't match net given by schematic (Net-(D3-A))",
+            "items": [
+                {
+                    "description": "PTH pad 1 [Net-(D3-Pad2)] of D6",
+                    "pos": {
+                        "x": 169.944011,
+                        "y": 136.130319
+                    },
+                    "uuid": "d1e5ef30-0c74-4f13-89aa-ab10a4b051eb"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad net (Net-(D5-Pad1)) doesn't match net given by schematic (Net-(D5-K))",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D5-Pad1)] of D6",
+                    "pos": {
+                        "x": 169.944011,
+                        "y": 128.510319
+                    },
+                    "uuid": "69b62df2-080c-4fbc-a9ff-a83e6181a480"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Field 'Datasheet' differs (PCB: '', Schematic: 'https://www.onsemi.com/pub/Collateral/BC556BTA-D.pdf')",
+            "items": [
+                {
+                    "description": "Footprint Q1",
+                    "pos": {
+                        "x": 106.60453,
+                        "y": 111.75
+                    },
+                    "uuid": "7daf5828-f3c9-4b7d-a7a2-cf463fb6219f"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Pad net (Net-(C3-Pad1)) doesn't match net given by schematic (Net-(Q1-C))",
+            "items": [
+                {
+                    "description": "PTH pad 1 [Net-(C3-Pad1)] of Q1",
+                    "pos": {
+                        "x": 106.60453,
+                        "y": 111.75
+                    },
+                    "uuid": "d16f4efb-8280-42d4-b6f7-9241e542014e"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad net (Net-(C1-Pad1)) doesn't match net given by schematic (Net-(Q1-B))",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(C1-Pad1)] of Q1",
+                    "pos": {
+                        "x": 107.87453,
+                        "y": 111.75
+                    },
+                    "uuid": "3e2d784c-b1ea-4086-bef2-82018cbe1d69"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad net (Net-(Q1-Pad3)) doesn't match net given by schematic (Net-(Q1-E))",
+            "items": [
+                {
+                    "description": "PTH pad 3 [Net-(Q1-Pad3)] of Q1",
+                    "pos": {
+                        "x": 109.14453,
+                        "y": 111.75
+                    },
+                    "uuid": "fbef883a-9c30-4b66-add6-8cab5f0ab881"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Field 'Datasheet' differs (PCB: '', Schematic: 'https://www.onsemi.com/pub/Collateral/BC556BTA-D.pdf')",
+            "items": [
+                {
+                    "description": "Footprint Q2",
+                    "pos": {
+                        "x": 106.607638,
+                        "y": 106.790978
+                    },
+                    "uuid": "55e351e3-7efa-4d55-acad-86a345fc5120"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Pad net (Net-(Q1-Pad3)) doesn't match net given by schematic (Net-(Q1-E))",
+            "items": [
+                {
+                    "description": "PTH pad 1 [Net-(Q1-Pad3)] of Q2",
+                    "pos": {
+                        "x": 106.607638,
+                        "y": 106.790978
+                    },
+                    "uuid": "9d3da282-0e78-426f-87a5-378da2e8e9cf"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad net (Net-(D2-Pad1)) doesn't match net given by schematic (Net-(D2-K))",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D2-Pad1)] of Q2",
+                    "pos": {
+                        "x": 107.877638,
+                        "y": 106.790978
+                    },
+                    "uuid": "4fe3cd02-8864-4b3e-a1a0-2dfa4d191ca2"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad net (Net-(Q2-Pad3)) doesn't match net given by schematic (Net-(Q2-E))",
+            "items": [
+                {
+                    "description": "PTH pad 3 [Net-(Q2-Pad3)] of Q2",
+                    "pos": {
+                        "x": 109.147638,
+                        "y": 106.790978
+                    },
+                    "uuid": "49fbb162-ed97-4907-b60a-506613a9940b"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Field 'Datasheet' differs (PCB: '', Schematic: 'https://www.onsemi.com/pub/Collateral/BC556BTA-D.pdf')",
+            "items": [
+                {
+                    "description": "Footprint Q3",
+                    "pos": {
+                        "x": 109.14453,
+                        "y": 115.94
+                    },
+                    "uuid": "bc3f6e1f-c81e-4889-865a-0e223a5a22e2"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Pad net (Net-(C6-Pad2)) doesn't match net given by schematic (Net-(Q3-C))",
+            "items": [
+                {
+                    "description": "PTH pad 1 [Net-(C6-Pad2)] of Q3",
+                    "pos": {
+                        "x": 109.14453,
+                        "y": 115.94
+                    },
+                    "uuid": "005f6ea1-3526-4e97-86e4-41388e3bc145"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad net (Net-(Q3-Pad2)) doesn't match net given by schematic (Net-(Q3-B))",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(Q3-Pad2)] of Q3",
+                    "pos": {
+                        "x": 107.87453,
+                        "y": 115.94
+                    },
+                    "uuid": "ab276e50-f838-4362-9aac-7d16f40393c4"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad net (Net-(Q1-Pad3)) doesn't match net given by schematic (Net-(Q1-E))",
+            "items": [
+                {
+                    "description": "PTH pad 3 [Net-(Q1-Pad3)] of Q3",
+                    "pos": {
+                        "x": 106.60453,
+                        "y": 115.94
+                    },
+                    "uuid": "0eaea668-c353-4e5e-8f10-4648bd7737ed"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Field 'Datasheet' differs (PCB: '', Schematic: 'https://www.onsemi.com/pub/Collateral/BC550-D.pdf')",
+            "items": [
+                {
+                    "description": "Footprint Q4",
+                    "pos": {
+                        "x": 150.902409,
+                        "y": 133.590319
+                    },
+                    "uuid": "92832a32-dcb2-4058-8ad9-237ebe5ab0e8"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Pad net (Net-(C3-Pad2)) doesn't match net given by schematic (Net-(D3-K))",
+            "items": [
+                {
+                    "description": "PTH pad 1 [Net-(C3-Pad2)] of Q4",
+                    "pos": {
+                        "x": 150.902409,
+                        "y": 133.590319
+                    },
+                    "uuid": "784b6458-3ae8-48f4-9482-731714d7927e"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad net (Net-(C3-Pad1)) doesn't match net given by schematic (Net-(Q1-C))",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(C3-Pad1)] of Q4",
+                    "pos": {
+                        "x": 150.902409,
+                        "y": 132.320319
+                    },
+                    "uuid": "0c83fcb5-bcc7-4f84-8394-d4fc9899e233"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad net (Net-(Q4-Pad3)) doesn't match net given by schematic (Net-(Q4-E))",
+            "items": [
+                {
+                    "description": "PTH pad 3 [Net-(Q4-Pad3)] of Q4",
+                    "pos": {
+                        "x": 150.902409,
+                        "y": 131.050319
+                    },
+                    "uuid": "3da2a955-efa4-4cba-97bf-5c3895b6ca21"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Field 'Datasheet' differs (PCB: '', Schematic: 'https://www.onsemi.com/pub/Collateral/BC556BTA-D.pdf')",
+            "items": [
+                {
+                    "description": "Footprint Q5",
+                    "pos": {
+                        "x": 183.15,
+                        "y": 126.03
+                    },
+                    "uuid": "a2c6281c-1798-4c93-a973-786fd5788e7e"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Pad net (Net-(D4-Pad2)) doesn't match net given by schematic (Net-(D4-A))",
+            "items": [
+                {
+                    "description": "PTH pad 1 [Net-(D4-Pad2)] of Q5",
+                    "pos": {
+                        "x": 183.15,
+                        "y": 126.03
+                    },
+                    "uuid": "3adb9496-2d9f-40cf-b330-cf802996ea7f"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad net (Net-(C4-Pad2)) doesn't match net given by schematic (Net-(Q5-B))",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(C4-Pad2)] of Q5",
+                    "pos": {
+                        "x": 181.88,
+                        "y": 126.03
+                    },
+                    "uuid": "6a82e1e6-8e23-40fe-9f7f-da90c0712b96"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad net (Net-(Q5-Pad3)) doesn't match net given by schematic (Net-(Q5-E))",
+            "items": [
+                {
+                    "description": "PTH pad 3 [Net-(Q5-Pad3)] of Q5",
+                    "pos": {
+                        "x": 180.61,
+                        "y": 126.03
+                    },
+                    "uuid": "c6750bbb-1f60-4923-a832-20fb722c1b93"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Field 'Datasheet' differs (PCB: '', Schematic: 'https://www.onsemi.com/pub/Collateral/BC550-D.pdf')",
+            "items": [
+                {
+                    "description": "Footprint Q6",
+                    "pos": {
+                        "x": 100.022219,
+                        "y": 130.945319
+                    },
+                    "uuid": "55dcb42c-b26a-49b8-8a1f-cc80851d2e4d"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Pad net (Net-(D4-Pad2)) doesn't match net given by schematic (Net-(D4-A))",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D4-Pad2)] of Q6",
+                    "pos": {
+                        "x": 101.292219,
+                        "y": 130.945319
+                    },
+                    "uuid": "15fcf661-f7ee-4981-92aa-29fa30316a60"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad net (Net-(Q10-Pad1)) doesn't match net given by schematic (Net-(Q10-B))",
+            "items": [
+                {
+                    "description": "PTH pad 3 [Net-(Q10-Pad1)] of Q6",
+                    "pos": {
+                        "x": 102.562219,
+                        "y": 130.945319
+                    },
+                    "uuid": "0b2da3ef-2445-490e-b668-8ae41309ee36"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Field 'Datasheet' differs (PCB: '', Schematic: 'https://www.onsemi.com/pub/Collateral/BC556BTA-D.pdf')",
+            "items": [
+                {
+                    "description": "Footprint Q7",
+                    "pos": {
+                        "x": 106.212219,
+                        "y": 130.945319
+                    },
+                    "uuid": "52194c94-e7df-49ff-beb1-04a1b4f2344e"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Pad net (Net-(C3-Pad2)) doesn't match net given by schematic (Net-(D3-K))",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(C3-Pad2)] of Q7",
+                    "pos": {
+                        "x": 107.482219,
+                        "y": 130.945319
+                    },
+                    "uuid": "ac975f7b-5c1b-42e6-a54b-1829692bd60c"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad net (Net-(Q11-Pad1)) doesn't match net given by schematic (Net-(Q11-B))",
+            "items": [
+                {
+                    "description": "PTH pad 3 [Net-(Q11-Pad1)] of Q7",
+                    "pos": {
+                        "x": 108.752219,
+                        "y": 130.945319
+                    },
+                    "uuid": "6af91ec1-f5c6-4c49-998d-22cb7b1bdc03"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad net (Net-(Q10-Pad1)) doesn't match net given by schematic (Net-(Q10-B))",
+            "items": [
+                {
+                    "description": "PTH pad 1 [Net-(Q10-Pad1)] of Q8",
+                    "pos": {
+                        "x": 46.675,
+                        "y": 127.005289
+                    },
+                    "uuid": "f711db5e-77b0-4494-90e8-aecb55e572ba"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad net (Net-(Q10-Pad2)) doesn't match net given by schematic (Net-(Q10-E))",
+            "items": [
+                {
+                    "description": "PTH pad 3 [Net-(Q10-Pad2)] of Q8",
+                    "pos": {
+                        "x": 46.675,
+                        "y": 116.105289
+                    },
+                    "uuid": "6ddca9c6-d93f-48af-8707-e3012416640e"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad net (Net-(Q11-Pad1)) doesn't match net given by schematic (Net-(Q11-B))",
+            "items": [
+                {
+                    "description": "PTH pad 1 [Net-(Q11-Pad1)] of Q9",
+                    "pos": {
+                        "x": 213.725,
+                        "y": 116.080289
+                    },
+                    "uuid": "56de11c8-54d5-46a3-86f3-42d9503bfc91"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad net (Net-(Q11-Pad2)) doesn't match net given by schematic (Net-(Q11-E))",
+            "items": [
+                {
+                    "description": "PTH pad 3 [Net-(Q11-Pad2)] of Q9",
+                    "pos": {
+                        "x": 213.725,
+                        "y": 126.980289
+                    },
+                    "uuid": "658cbe5a-e7f5-4f80-bc14-54c2ecfeca7c"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Field 'Datasheet' differs (PCB: '', Schematic: 'http://www.onsemi.com/pub_link/Collateral/2N3055-D.PDF')",
+            "items": [
+                {
+                    "description": "Footprint Q10",
+                    "pos": {
+                        "x": 51.800109,
+                        "y": 122.935667
+                    },
+                    "uuid": "cb7d7a60-c3f6-41de-9a14-1e4dd5641c3a"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Pad net (Net-(Q10-Pad1)) doesn't match net given by schematic (Net-(Q10-B))",
+            "items": [
+                {
+                    "description": "PTH pad 1 [Net-(Q10-Pad1)] of Q10",
+                    "pos": {
+                        "x": 51.800109,
+                        "y": 122.935667
+                    },
+                    "uuid": "ac8d1beb-8064-452d-b2a7-337a1c8f4c29"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad net (Net-(Q10-Pad2)) doesn't match net given by schematic (Net-(Q10-E))",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(Q10-Pad2)] of Q10",
+                    "pos": {
+                        "x": 42.747019,
+                        "y": 116.82928
+                    },
+                    "uuid": "f5322e2e-cac3-432e-bda8-0a4cf8376319"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Value (Q11) doesn't match symbol value (MJ15004 )",
+            "items": [
+                {
+                    "description": "Footprint Q11",
+                    "pos": {
+                        "x": 208.89763,
+                        "y": 119.825
+                    },
+                    "uuid": "69029636-79e5-47ae-bb14-9bc5dbdeb2b4"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "Field 'Datasheet' differs (PCB: '', Schematic: 'http://www.onsemi.com/pub_link/Collateral/2N3055-D.PDF')",
+            "items": [
+                {
+                    "description": "Footprint Q11",
+                    "pos": {
+                        "x": 208.89763,
+                        "y": 119.825
+                    },
+                    "uuid": "69029636-79e5-47ae-bb14-9bc5dbdeb2b4"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Pad net (Net-(Q11-Pad1)) doesn't match net given by schematic (Net-(Q11-B))",
+            "items": [
+                {
+                    "description": "PTH pad 1 [Net-(Q11-Pad1)] of Q11",
+                    "pos": {
+                        "x": 208.89763,
+                        "y": 119.825
+                    },
+                    "uuid": "db8a60a1-6c78-42ba-b45c-08cf72ddf99e"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad net (Net-(Q11-Pad2)) doesn't match net given by schematic (Net-(Q11-E))",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(Q11-Pad2)] of Q11",
+                    "pos": {
+                        "x": 217.95072,
+                        "y": 125.931387
+                    },
+                    "uuid": "925e8005-688d-4114-907f-02037a34dbc7"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad net (Net-(C1-Pad1)) doesn't match net given by schematic (Net-(Q1-B))",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(C1-Pad1)] of R2",
+                    "pos": {
+                        "x": 98.89953,
+                        "y": 110.035
+                    },
+                    "uuid": "0270c5c4-c68e-47b7-a6f1-50651981be2d"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Value (R3) doesn't match symbol value (R_US)",
+            "items": [
+                {
+                    "description": "Footprint R3",
+                    "pos": {
+                        "x": 102.52203,
+                        "y": 117.655
+                    },
+                    "uuid": "d98d557d-4f4f-49b3-9745-359bb04d0ef7"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "Pad net (Net-(C6-Pad2)) doesn't match net given by schematic (Net-(Q3-C))",
+            "items": [
+                {
+                    "description": "PTH pad 1 [Net-(C6-Pad2)] of R3",
+                    "pos": {
+                        "x": 102.52203,
+                        "y": 117.655
+                    },
+                    "uuid": "065bbab7-8db3-4432-af94-d82301097bd8"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad net (Net-(C3-Pad1)) doesn't match net given by schematic (Net-(Q1-C))",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(C3-Pad1)] of R3",
+                    "pos": {
+                        "x": 102.52203,
+                        "y": 110.035
+                    },
+                    "uuid": "11ff4295-88a4-4344-8a86-eb31e1762c79"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Value (R4) doesn't match symbol value (R_US)",
+            "items": [
+                {
+                    "description": "Footprint R4",
+                    "pos": {
+                        "x": 157.720224,
+                        "y": 117.64
+                    },
+                    "uuid": "5bf810e2-0301-40b2-b0db-351f308659e8"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "Pad net (Net-(Q2-Pad3)) doesn't match net given by schematic (Net-(Q2-E))",
+            "items": [
+                {
+                    "description": "PTH pad 1 [Net-(Q2-Pad3)] of R4",
+                    "pos": {
+                        "x": 157.720224,
+                        "y": 117.64
+                    },
+                    "uuid": "3a2b4e4a-e4df-4836-8ba6-f50f59704c20"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad net (Net-(C4-Pad1)) doesn't match net given by schematic (Net-(D1-A))",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(C4-Pad1)] of R4",
+                    "pos": {
+                        "x": 157.720224,
+                        "y": 110.02
+                    },
+                    "uuid": "c195be24-c988-452d-b72d-6611cbe671f7"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Value (R5) doesn't match symbol value (R_US)",
+            "items": [
+                {
+                    "description": "Footprint R5",
+                    "pos": {
+                        "x": 137.721344,
+                        "y": 117.64
+                    },
+                    "uuid": "cb61a608-4d4c-465e-98f1-04dc591a70ac"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "Pad net (Net-(D2-Pad1)) doesn't match net given by schematic (Net-(D2-K))",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D2-Pad1)] of R5",
+                    "pos": {
+                        "x": 137.721344,
+                        "y": 110.02
+                    },
+                    "uuid": "dd9691e0-5bea-4f21-9741-4d29638cd32d"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Value (R6) doesn't match symbol value (R_US)",
+            "items": [
+                {
+                    "description": "Footprint R6",
+                    "pos": {
+                        "x": 133.541344,
+                        "y": 110.02
+                    },
+                    "uuid": "1d7026ad-e7ce-455a-bbec-9db9975b9151"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "Pad net (Net-(C6-Pad2)) doesn't match net given by schematic (Net-(Q3-C))",
+            "items": [
+                {
+                    "description": "PTH pad 1 [Net-(C6-Pad2)] of R6",
+                    "pos": {
+                        "x": 133.541344,
+                        "y": 110.02
+                    },
+                    "uuid": "c1e78faf-25fc-46b6-b4c5-f5cb445c8db9"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Value (R7) doesn't match symbol value (R_US)",
+            "items": [
+                {
+                    "description": "Footprint R7",
+                    "pos": {
+                        "x": 141.92112,
+                        "y": 117.64
+                    },
+                    "uuid": "f23aaf25-de61-4f0e-9770-0b4e07746fe6"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "Pad net (Net-(C4-Pad2)) doesn't match net given by schematic (Net-(Q5-B))",
+            "items": [
+                {
+                    "description": "PTH pad 1 [Net-(C4-Pad2)] of R7",
+                    "pos": {
+                        "x": 141.92112,
+                        "y": 117.64
+                    },
+                    "uuid": "75ada5c7-eed3-466b-a900-bb7cf3da6f9e"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad net (Net-(D2-Pad1)) doesn't match net given by schematic (Net-(D2-K))",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(D2-Pad1)] of R7",
+                    "pos": {
+                        "x": 141.92112,
+                        "y": 110.02
+                    },
+                    "uuid": "bcad968c-ae8b-4b0c-9fcd-d2e0cc6f448c"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Value (R8) doesn't match symbol value (R_US)",
+            "items": [
+                {
+                    "description": "Footprint R8",
+                    "pos": {
+                        "x": 134.117219,
+                        "y": 128.819802
+                    },
+                    "uuid": "196e2e1c-99db-48a2-923e-0258bca0805d"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "Pad net (Net-(Q3-Pad2)) doesn't match net given by schematic (Net-(Q3-B))",
+            "items": [
+                {
+                    "description": "PTH pad 1 [Net-(Q3-Pad2)] of R8",
+                    "pos": {
+                        "x": 134.117219,
+                        "y": 128.819802
+                    },
+                    "uuid": "1bc69943-163a-4f23-a1b2-869455d3610c"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Value (R9) doesn't match symbol value (R_US)",
+            "items": [
+                {
+                    "description": "Footprint R9",
+                    "pos": {
+                        "x": 126.497219,
+                        "y": 132.320319
+                    },
+                    "uuid": "a7be9e53-3c65-4638-b824-3d5371aceb9f"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "Pad net (Net-(Q3-Pad2)) doesn't match net given by schematic (Net-(Q3-B))",
+            "items": [
+                {
+                    "description": "PTH pad 1 [Net-(Q3-Pad2)] of R9",
+                    "pos": {
+                        "x": 126.497219,
+                        "y": 132.320319
+                    },
+                    "uuid": "fac37166-6544-4a5a-8523-75c307b4539f"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Value (R10) doesn't match symbol value (R_US)",
+            "items": [
+                {
+                    "description": "Footprint R10",
+                    "pos": {
+                        "x": 134.107219,
+                        "y": 135.820837
+                    },
+                    "uuid": "e7987f0c-e4c6-4aae-a5d6-e1cfea057719"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "Value (R11) doesn't match symbol value (R_US)",
+            "items": [
+                {
+                    "description": "Footprint R11",
+                    "pos": {
+                        "x": 129.321792,
+                        "y": 110.02
+                    },
+                    "uuid": "4f489d12-440e-4cd0-933d-b6701961a6d6"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "Pad net (Net-(C6-Pad2)) doesn't match net given by schematic (Net-(Q3-C))",
+            "items": [
+                {
+                    "description": "PTH pad 1 [Net-(C6-Pad2)] of R11",
+                    "pos": {
+                        "x": 129.321792,
+                        "y": 110.02
+                    },
+                    "uuid": "b656459b-45a8-4466-bf55-064e0e9bbeb4"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad net (Net-(Q4-Pad3)) doesn't match net given by schematic (Net-(Q4-E))",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(Q4-Pad3)] of R11",
+                    "pos": {
+                        "x": 129.321792,
+                        "y": 117.64
+                    },
+                    "uuid": "05ce1968-bece-4bfd-ade8-db196bc5f219"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Value (R12) doesn't match symbol value (R_US)",
+            "items": [
+                {
+                    "description": "Footprint R12",
+                    "pos": {
+                        "x": 161.92,
+                        "y": 117.64
+                    },
+                    "uuid": "e6835982-f526-41dd-96a3-dbcd46ab9645"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "Pad net (Net-(Q5-Pad3)) doesn't match net given by schematic (Net-(Q5-E))",
+            "items": [
+                {
+                    "description": "PTH pad 1 [Net-(Q5-Pad3)] of R12",
+                    "pos": {
+                        "x": 161.92,
+                        "y": 117.64
+                    },
+                    "uuid": "86388482-65de-4962-9ebf-7d4d6c1dfcb6"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad net (Net-(C4-Pad1)) doesn't match net given by schematic (Net-(D1-A))",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(C4-Pad1)] of R12",
+                    "pos": {
+                        "x": 161.92,
+                        "y": 110.02
+                    },
+                    "uuid": "0239a7dc-4f11-4dd5-9564-b10e3cb51ffa"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Value (R13) doesn't match symbol value (R_US)",
+            "items": [
+                {
+                    "description": "Footprint R13",
+                    "pos": {
+                        "x": 125.122016,
+                        "y": 110.02
+                    },
+                    "uuid": "3f230696-6936-45fb-9c05-e7c58419a4fe"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "Resistor_THT:R_Axial_DIN0414_L11.9mm_D4.5mm_P7.62mm_Vertical doesn't match footprint given by symbol (Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal)",
+            "items": [
+                {
+                    "description": "Footprint R13",
+                    "pos": {
+                        "x": 125.122016,
+                        "y": 110.02
+                    },
+                    "uuid": "3f230696-6936-45fb-9c05-e7c58419a4fe"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "Pad net (Net-(C6-Pad2)) doesn't match net given by schematic (Net-(Q3-C))",
+            "items": [
+                {
+                    "description": "PTH pad 1 [Net-(C6-Pad2)] of R13",
+                    "pos": {
+                        "x": 125.122016,
+                        "y": 110.02
+                    },
+                    "uuid": "931b2192-b16b-4ebe-b929-3a8ff8451b32"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Value (R14) doesn't match symbol value (R_US)",
+            "items": [
+                {
+                    "description": "Footprint R14",
+                    "pos": {
+                        "x": 153.520448,
+                        "y": 117.64
+                    },
+                    "uuid": "e99125d6-a0ca-4b37-842b-335296080c6e"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "Resistor_THT:R_Axial_DIN0414_L11.9mm_D4.5mm_P7.62mm_Vertical doesn't match footprint given by symbol (Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal)",
+            "items": [
+                {
+                    "description": "Footprint R14",
+                    "pos": {
+                        "x": 153.520448,
+                        "y": 117.64
+                    },
+                    "uuid": "e99125d6-a0ca-4b37-842b-335296080c6e"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "Pad net (Net-(C4-Pad1)) doesn't match net given by schematic (Net-(D1-A))",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(C4-Pad1)] of R14",
+                    "pos": {
+                        "x": 153.520448,
+                        "y": 110.02
+                    },
+                    "uuid": "d738ee88-2b80-4bb4-9428-856217969013"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Value (R15) doesn't match symbol value (R_US)",
+            "items": [
+                {
+                    "description": "Footprint R15",
+                    "pos": {
+                        "x": 108.197219,
+                        "y": 135.135319
+                    },
+                    "uuid": "1b0fa014-c61e-4314-8f3d-160bae26aa4c"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "Resistor_THT:R_Axial_DIN0414_L11.9mm_D4.5mm_P7.62mm_Vertical doesn't match footprint given by symbol (Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal)",
+            "items": [
+                {
+                    "description": "Footprint R15",
+                    "pos": {
+                        "x": 108.197219,
+                        "y": 135.135319
+                    },
+                    "uuid": "1b0fa014-c61e-4314-8f3d-160bae26aa4c"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "Pad net (Net-(Q11-Pad1)) doesn't match net given by schematic (Net-(Q11-B))",
+            "items": [
+                {
+                    "description": "PTH pad 1 [Net-(Q11-Pad1)] of R15",
+                    "pos": {
+                        "x": 108.197219,
+                        "y": 135.135319
+                    },
+                    "uuid": "ebe815b7-18d0-4f85-a3fd-baf51bc8a06b"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad net (Net-(Q10-Pad1)) doesn't match net given by schematic (Net-(Q10-B))",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(Q10-Pad1)] of R15",
+                    "pos": {
+                        "x": 100.577219,
+                        "y": 135.135319
+                    },
+                    "uuid": "9c429131-c48d-422f-b3a3-3c1346e015ad"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad net (Net-(Q10-Pad2)) doesn't match net given by schematic (Net-(Q10-E))",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(Q10-Pad2)] of R16",
+                    "pos": {
+                        "x": 65.575,
+                        "y": 105.94
+                    },
+                    "uuid": "ed06b896-4df0-4238-b6eb-bbbe5360e849"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad net (Net-(Q11-Pad2)) doesn't match net given by schematic (Net-(Q11-E))",
+            "items": [
+                {
+                    "description": "PTH pad 1 [Net-(Q11-Pad2)] of R17",
+                    "pos": {
+                        "x": 195.07,
+                        "y": 106.02
+                    },
+                    "uuid": "169fbf9e-c683-4879-aed2-ef27f2a35b47"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad net (Net-(D3-Pad2)) doesn't match net given by schematic (Net-(D3-A))",
+            "items": [
+                {
+                    "description": "PTH pad 1 [Net-(D3-Pad2)] of RV2",
+                    "pos": {
+                        "x": 165.009011,
+                        "y": 134.870319
+                    },
+                    "uuid": "c84e14d3-e4ed-44aa-a72a-e3cd27cfffa7"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad net (Net-(C3-Pad2)) doesn't match net given by schematic (Net-(D3-K))",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(C3-Pad2)] of RV2",
+                    "pos": {
+                        "x": 165.009011,
+                        "y": 132.330319
+                    },
+                    "uuid": "fd9d3f06-47e9-4e96-bdfc-1a5f59e67669"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad net (Net-(C3-Pad2)) doesn't match net given by schematic (Net-(D3-K))",
+            "items": [
+                {
+                    "description": "PTH pad 3 [Net-(C3-Pad2)] of RV2",
+                    "pos": {
+                        "x": 165.009011,
+                        "y": 129.790319
+                    },
+                    "uuid": "392feb7d-639c-4109-b633-4f77161d9a00"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Extra footprint",
+            "items": [
+                {
+                    "description": "Footprint  ",
+                    "pos": {
+                        "x": 173.685305,
+                        "y": 106.225
+                    },
+                    "uuid": "3b283963-c8fd-4475-b8f4-a90ab2328d46"
+                }
+            ],
+            "severity": "warning",
+            "type": "extra_footprint"
+        },
+        {
+            "description": "Extra footprint",
+            "items": [
+                {
+                    "description": "Footprint TP1",
+                    "pos": {
+                        "x": 96.517019,
+                        "y": 138.15
+                    },
+                    "uuid": "5bb0e78c-6d87-4c14-b839-0b10d64c6dc5"
+                }
+            ],
+            "severity": "warning",
+            "type": "extra_footprint"
+        },
+        {
+            "description": "Extra footprint",
+            "items": [
+                {
+                    "description": "Footprint TP2",
+                    "pos": {
+                        "x": 100.597942,
+                        "y": 138.15
+                    },
+                    "uuid": "6b1efc0c-a3cd-406a-a945-d0d5f30870af"
+                }
+            ],
+            "severity": "warning",
+            "type": "extra_footprint"
+        },
+        {
+            "description": "Extra footprint",
+            "items": [
+                {
+                    "description": "Footprint  ",
+                    "pos": {
+                        "x": 86.925,
+                        "y": 106.225
+                    },
+                    "uuid": "9d236ef0-09f6-4806-aceb-87a670f98155"
+                }
+            ],
+            "severity": "warning",
+            "type": "extra_footprint"
+        },
+        {
+            "description": "Extra footprint",
+            "items": [
+                {
+                    "description": "Footprint  ",
+                    "pos": {
+                        "x": 65.575,
+                        "y": 142.325
+                    },
+                    "uuid": "a16530cc-5f1c-43ea-82bb-85e6ee702f24"
+                }
+            ],
+            "severity": "warning",
+            "type": "extra_footprint"
+        },
+        {
+            "description": "Extra footprint",
+            "items": [
+                {
+                    "description": "Footprint  ",
+                    "pos": {
+                        "x": 195.07,
+                        "y": 142.325
+                    },
+                    "uuid": "fdd8269f-5bbb-437d-9c1e-de10ee06f047"
+                }
+            ],
+            "severity": "warning",
+            "type": "extra_footprint"
+        }
+    ],
+    "source": "Lynx AMP.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Footprint has malformed courtyard (not a closed shape)",
+            "items": [
+                {
+                    "description": "Footprint J2",
+                    "pos": {
+                        "x": 130.425,
+                        "y": 142.513814
+                    },
+                    "uuid": "491de0e1-cd41-47a4-a79b-f86c4b58fa87"
+                }
+            ],
+            "severity": "error",
+            "type": "malformed_courtyard"
+        },
+        {
+            "description": "Footprint has malformed courtyard (not a closed shape)",
+            "items": [
+                {
+                    "description": "Footprint J2",
+                    "pos": {
+                        "x": 130.425,
+                        "y": 142.513814
+                    },
+                    "uuid": "491de0e1-cd41-47a4-a79b-f86c4b58fa87"
+                }
+            ],
+            "severity": "error",
+            "type": "malformed_courtyard"
+        },
+        {
+            "description": "Footprint has malformed courtyard (not a closed shape)",
+            "items": [
+                {
+                    "description": "Footprint Q11",
+                    "pos": {
+                        "x": 208.89763,
+                        "y": 119.825
+                    },
+                    "uuid": "69029636-79e5-47ae-bb14-9bc5dbdeb2b4"
+                }
+            ],
+            "severity": "error",
+            "type": "malformed_courtyard"
+        },
+        {
+            "description": "Footprint has malformed courtyard (not a closed shape)",
+            "items": [
+                {
+                    "description": "Footprint Q11",
+                    "pos": {
+                        "x": 208.89763,
+                        "y": 119.825
+                    },
+                    "uuid": "69029636-79e5-47ae-bb14-9bc5dbdeb2b4"
+                }
+            ],
+            "severity": "error",
+            "type": "malformed_courtyard"
+        },
+        {
+            "description": "Footprint has malformed courtyard (not a closed shape)",
+            "items": [
+                {
+                    "description": "Footprint Q11",
+                    "pos": {
+                        "x": 208.89763,
+                        "y": 119.825
+                    },
+                    "uuid": "69029636-79e5-47ae-bb14-9bc5dbdeb2b4"
+                }
+            ],
+            "severity": "error",
+            "type": "malformed_courtyard"
+        },
+        {
+            "description": "Footprint has malformed courtyard (not a closed shape)",
+            "items": [
+                {
+                    "description": "Footprint Q11",
+                    "pos": {
+                        "x": 208.89763,
+                        "y": 119.825
+                    },
+                    "uuid": "69029636-79e5-47ae-bb14-9bc5dbdeb2b4"
+                }
+            ],
+            "severity": "error",
+            "type": "malformed_courtyard"
+        },
+        {
+            "description": "Footprint has malformed courtyard (not a closed shape)",
+            "items": [
+                {
+                    "description": "Footprint J3",
+                    "pos": {
+                        "x": 213.15,
+                        "y": 142.513814
+                    },
+                    "uuid": "6a8a1901-a3c7-470d-99d9-02146451972b"
+                }
+            ],
+            "severity": "error",
+            "type": "malformed_courtyard"
+        },
+        {
+            "description": "Footprint has malformed courtyard (not a closed shape)",
+            "items": [
+                {
+                    "description": "Footprint J3",
+                    "pos": {
+                        "x": 213.15,
+                        "y": 142.513814
+                    },
+                    "uuid": "6a8a1901-a3c7-470d-99d9-02146451972b"
+                }
+            ],
+            "severity": "error",
+            "type": "malformed_courtyard"
+        },
+        {
+            "description": "Footprint has malformed courtyard (not a closed shape)",
+            "items": [
+                {
+                    "description": "Footprint J4",
+                    "pos": {
+                        "x": 46.95,
+                        "y": 142.460426
+                    },
+                    "uuid": "a6e79250-4ea1-4a1f-b168-c1d347acb43a"
+                }
+            ],
+            "severity": "error",
+            "type": "malformed_courtyard"
+        },
+        {
+            "description": "Footprint has malformed courtyard (not a closed shape)",
+            "items": [
+                {
+                    "description": "Footprint J4",
+                    "pos": {
+                        "x": 46.95,
+                        "y": 142.460426
+                    },
+                    "uuid": "a6e79250-4ea1-4a1f-b168-c1d347acb43a"
+                }
+            ],
+            "severity": "error",
+            "type": "malformed_courtyard"
+        },
+        {
+            "description": "Footprint has malformed courtyard (not a closed shape)",
+            "items": [
+                {
+                    "description": "Footprint J1",
+                    "pos": {
+                        "x": 73.94453,
+                        "y": 113.735
+                    },
+                    "uuid": "ae81fe48-d57e-4488-a23e-f57c11561913"
+                }
+            ],
+            "severity": "error",
+            "type": "malformed_courtyard"
+        },
+        {
+            "description": "Footprint has malformed courtyard (not a closed shape)",
+            "items": [
+                {
+                    "description": "Footprint J1",
+                    "pos": {
+                        "x": 73.94453,
+                        "y": 113.735
+                    },
+                    "uuid": "ae81fe48-d57e-4488-a23e-f57c11561913"
+                }
+            ],
+            "severity": "error",
+            "type": "malformed_courtyard"
+        },
+        {
+            "description": "Footprint has malformed courtyard (not a closed shape)",
+            "items": [
+                {
+                    "description": "Footprint J7",
+                    "pos": {
+                        "x": 80.25,
+                        "y": 130.58282
+                    },
+                    "uuid": "bf38fd98-a723-4065-8c4e-fb6cd31212e5"
+                }
+            ],
+            "severity": "error",
+            "type": "malformed_courtyard"
+        },
+        {
+            "description": "Footprint has malformed courtyard (not a closed shape)",
+            "items": [
+                {
+                    "description": "Footprint J7",
+                    "pos": {
+                        "x": 80.25,
+                        "y": 130.58282
+                    },
+                    "uuid": "bf38fd98-a723-4065-8c4e-fb6cd31212e5"
+                }
+            ],
+            "severity": "error",
+            "type": "malformed_courtyard"
+        },
+        {
+            "description": "Footprint has malformed courtyard (not a closed shape)",
+            "items": [
+                {
+                    "description": "Footprint J6",
+                    "pos": {
+                        "x": 89.47,
+                        "y": 130.58282
+                    },
+                    "uuid": "c35e417c-496e-4303-b5c4-321c3cede22a"
+                }
+            ],
+            "severity": "error",
+            "type": "malformed_courtyard"
+        },
+        {
+            "description": "Footprint has malformed courtyard (not a closed shape)",
+            "items": [
+                {
+                    "description": "Footprint J6",
+                    "pos": {
+                        "x": 89.47,
+                        "y": 130.58282
+                    },
+                    "uuid": "c35e417c-496e-4303-b5c4-321c3cede22a"
+                }
+            ],
+            "severity": "error",
+            "type": "malformed_courtyard"
+        },
+        {
+            "description": "Footprint has malformed courtyard (not a closed shape)",
+            "items": [
+                {
+                    "description": "Footprint J5",
+                    "pos": {
+                        "x": 84.86,
+                        "y": 130.58282
+                    },
+                    "uuid": "c4587bb7-c73a-4ad0-bcd4-d7dc9697e09b"
+                }
+            ],
+            "severity": "error",
+            "type": "malformed_courtyard"
+        },
+        {
+            "description": "Footprint has malformed courtyard (not a closed shape)",
+            "items": [
+                {
+                    "description": "Footprint J5",
+                    "pos": {
+                        "x": 84.86,
+                        "y": 130.58282
+                    },
+                    "uuid": "c4587bb7-c73a-4ad0-bcd4-d7dc9697e09b"
+                }
+            ],
+            "severity": "error",
+            "type": "malformed_courtyard"
+        },
+        {
+            "description": "Footprint has malformed courtyard (not a closed shape)",
+            "items": [
+                {
+                    "description": "Footprint Q10",
+                    "pos": {
+                        "x": 51.800109,
+                        "y": 122.935667
+                    },
+                    "uuid": "cb7d7a60-c3f6-41de-9a14-1e4dd5641c3a"
+                }
+            ],
+            "severity": "error",
+            "type": "malformed_courtyard"
+        },
+        {
+            "description": "Footprint has malformed courtyard (not a closed shape)",
+            "items": [
+                {
+                    "description": "Footprint Q10",
+                    "pos": {
+                        "x": 51.800109,
+                        "y": 122.935667
+                    },
+                    "uuid": "cb7d7a60-c3f6-41de-9a14-1e4dd5641c3a"
+                }
+            ],
+            "severity": "error",
+            "type": "malformed_courtyard"
+        },
+        {
+            "description": "Footprint has malformed courtyard (not a closed shape)",
+            "items": [
+                {
+                    "description": "Footprint Q10",
+                    "pos": {
+                        "x": 51.800109,
+                        "y": 122.935667
+                    },
+                    "uuid": "cb7d7a60-c3f6-41de-9a14-1e4dd5641c3a"
+                }
+            ],
+            "severity": "error",
+            "type": "malformed_courtyard"
+        },
+        {
+            "description": "Footprint has malformed courtyard (not a closed shape)",
+            "items": [
+                {
+                    "description": "Footprint Q10",
+                    "pos": {
+                        "x": 51.800109,
+                        "y": 122.935667
+                    },
+                    "uuid": "cb7d7a60-c3f6-41de-9a14-1e4dd5641c3a"
+                }
+            ],
+            "severity": "error",
+            "type": "malformed_courtyard"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint R15",
+                    "pos": {
+                        "x": 108.197219,
+                        "y": 135.135319
+                    },
+                    "uuid": "1b0fa014-c61e-4314-8f3d-160bae26aa4c"
+                },
+                {
+                    "description": "Footprint Q7",
+                    "pos": {
+                        "x": 106.212219,
+                        "y": 130.945319
+                    },
+                    "uuid": "52194c94-e7df-49ff-beb1-04a1b4f2344e"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint R15",
+                    "pos": {
+                        "x": 108.197219,
+                        "y": 135.135319
+                    },
+                    "uuid": "1b0fa014-c61e-4314-8f3d-160bae26aa4c"
+                },
+                {
+                    "description": "Footprint Q6",
+                    "pos": {
+                        "x": 100.022219,
+                        "y": 130.945319
+                    },
+                    "uuid": "55dcb42c-b26a-49b8-8a1f-cc80851d2e4d"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint R15",
+                    "pos": {
+                        "x": 108.197219,
+                        "y": 135.135319
+                    },
+                    "uuid": "1b0fa014-c61e-4314-8f3d-160bae26aa4c"
+                },
+                {
+                    "description": "Footprint TP2",
+                    "pos": {
+                        "x": 100.597942,
+                        "y": 138.15
+                    },
+                    "uuid": "6b1efc0c-a3cd-406a-a945-d0d5f30870af"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint  ",
+                    "pos": {
+                        "x": 173.685305,
+                        "y": 106.225
+                    },
+                    "uuid": "3b283963-c8fd-4475-b8f4-a90ab2328d46"
+                },
+                {
+                    "description": "Footprint C4",
+                    "pos": {
+                        "x": 170.099776,
+                        "y": 111.347323
+                    },
+                    "uuid": "f21d4058-0da2-4512-b5f5-f906032f560a"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint C1",
+                    "pos": {
+                        "x": 93.779707,
+                        "y": 113.845
+                    },
+                    "uuid": "63ace593-9960-4666-bb08-47e6f085cee8"
+                },
+                {
+                    "description": "Footprint  ",
+                    "pos": {
+                        "x": 86.925,
+                        "y": 106.225
+                    },
+                    "uuid": "9d236ef0-09f6-4806-aceb-87a670f98155"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint  ",
+                    "pos": {
+                        "x": 86.925,
+                        "y": 106.225
+                    },
+                    "uuid": "9d236ef0-09f6-4806-aceb-87a670f98155"
+                },
+                {
+                    "description": "Footprint R1",
+                    "pos": {
+                        "x": 83.69453,
+                        "y": 109.9425
+                    },
+                    "uuid": "c221eefe-1cf5-48d5-b941-f08de75c2fe3"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Footprint 'SolderWire-0.5sqmm_1x03_P4.6mm_D0.9mm_OD2.1mm' does not match copy in library 'Connector_Wire'",
+            "items": [
+                {
+                    "description": "Footprint RV1",
+                    "pos": {
+                        "x": 78.97453,
+                        "y": 109.1525
+                    },
+                    "uuid": "14b56486-a565-4ad2-9d4e-44e6442ea175"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R8",
+                    "pos": {
+                        "x": 134.117219,
+                        "y": 128.819802
+                    },
+                    "uuid": "196e2e1c-99db-48a2-923e-0258bca0805d"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'D_DO-35_SOD27_P7.62mm_Horizontal' does not match copy in library 'Diode_THT'",
+            "items": [
+                {
+                    "description": "Footprint D5",
+                    "pos": {
+                        "x": 173.429011,
+                        "y": 128.510319
+                    },
+                    "uuid": "1afdd221-608b-420b-8eb2-861de263adb5"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_Axial_DIN0414_L11.9mm_D4.5mm_P7.62mm_Vertical' does not match copy in library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R15",
+                    "pos": {
+                        "x": 108.197219,
+                        "y": 135.135319
+                    },
+                    "uuid": "1b0fa014-c61e-4314-8f3d-160bae26aa4c"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R6",
+                    "pos": {
+                        "x": 133.541344,
+                        "y": 110.02
+                    },
+                    "uuid": "1d7026ad-e7ce-455a-bbec-9db9975b9151"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_Axial_DIN0922_L20.0mm_D9.0mm_P25.40mm_Horizontal' does not match copy in library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R16",
+                    "pos": {
+                        "x": 65.575,
+                        "y": 131.34
+                    },
+                    "uuid": "2e0de0fd-ad73-4e93-8d2e-96ad3d9f4bc7"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'CP_Radial_D10.0mm_P5.00mm_P7.50mm' does not match copy in library 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C2",
+                    "pos": {
+                        "x": 144.519685,
+                        "y": 132.347969
+                    },
+                    "uuid": "3d8ae180-8beb-4868-96bd-080dbdab2951"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_Axial_DIN0414_L11.9mm_D4.5mm_P7.62mm_Vertical' does not match copy in library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R13",
+                    "pos": {
+                        "x": 125.122016,
+                        "y": 110.02
+                    },
+                    "uuid": "3f230696-6936-45fb-9c05-e7c58419a4fe"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'TO-264-3_Vertical' does not match copy in library 'Package_TO_SOT_THT'",
+            "items": [
+                {
+                    "description": "Footprint Q9",
+                    "pos": {
+                        "x": 213.725,
+                        "y": 116.080289
+                    },
+                    "uuid": "3fb2e8e3-7579-49ea-8f1f-0415e04bfd8d"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Custom Library'",
+            "items": [
+                {
+                    "description": "Footprint J2",
+                    "pos": {
+                        "x": 130.425,
+                        "y": 142.513814
+                    },
+                    "uuid": "491de0e1-cd41-47a4-a79b-f86c4b58fa87"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R11",
+                    "pos": {
+                        "x": 129.321792,
+                        "y": 110.02
+                    },
+                    "uuid": "4f489d12-440e-4cd0-933d-b6701961a6d6"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'TO-264-3_Vertical' does not match copy in library 'Package_TO_SOT_THT'",
+            "items": [
+                {
+                    "description": "Footprint Q8",
+                    "pos": {
+                        "x": 46.675,
+                        "y": 127.005289
+                    },
+                    "uuid": "58eb1f49-1e5e-4c0c-97da-fb971f13fe25"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R4",
+                    "pos": {
+                        "x": 157.720224,
+                        "y": 117.64
+                    },
+                    "uuid": "5bf810e2-0301-40b2-b0db-351f308659e8"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'D_DO-35_SOD27_P7.62mm_Horizontal' does not match copy in library 'Diode_THT'",
+            "items": [
+                {
+                    "description": "Footprint D2",
+                    "pos": {
+                        "x": 145.870896,
+                        "y": 110.02
+                    },
+                    "uuid": "5fa23453-de94-4f47-ab66-80326a468ae1"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_Rect_L7.2mm_W4.5mm_P5.00mm_FKS2_FKP2_MKS2_MKP2' does not match copy in library 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C3",
+                    "pos": {
+                        "x": 155.652409,
+                        "y": 129.820319
+                    },
+                    "uuid": "636332c5-387a-4243-bc33-7882b1adfdac"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'CP_Radial_D10.0mm_P5.00mm_P7.50mm' does not match copy in library 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C1",
+                    "pos": {
+                        "x": 93.779707,
+                        "y": 113.845
+                    },
+                    "uuid": "63ace593-9960-4666-bb08-47e6f085cee8"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'TO-3' does not match copy in library 'Package_TO_SOT_THT'",
+            "items": [
+                {
+                    "description": "Footprint Q11",
+                    "pos": {
+                        "x": 208.89763,
+                        "y": 119.825
+                    },
+                    "uuid": "69029636-79e5-47ae-bb14-9bc5dbdeb2b4"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Custom Library'",
+            "items": [
+                {
+                    "description": "Footprint J3",
+                    "pos": {
+                        "x": 213.15,
+                        "y": 142.513814
+                    },
+                    "uuid": "6a8a1901-a3c7-470d-99d9-02146451972b"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Footprint 'Pin_D0.7mm_L6.5mm_W1.8mm_FlatFork' does not match copy in library 'Connector_Pin'",
+            "items": [
+                {
+                    "description": "Footprint TP2",
+                    "pos": {
+                        "x": 100.597942,
+                        "y": 138.15
+                    },
+                    "uuid": "6b1efc0c-a3cd-406a-a945-d0d5f30870af"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'D_DO-35_SOD27_P7.62mm_Horizontal' does not match copy in library 'Diode_THT'",
+            "items": [
+                {
+                    "description": "Footprint D3",
+                    "pos": {
+                        "x": 160.074011,
+                        "y": 128.510319
+                    },
+                    "uuid": "6c1d0ff6-53d9-4a5b-89a8-5313d6ca7d94"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'Potentiometer_Bourns_3296W_Vertical' does not match copy in library 'Potentiometer_THT'",
+            "items": [
+                {
+                    "description": "Footprint RV2",
+                    "pos": {
+                        "x": 165.009011,
+                        "y": 134.870319
+                    },
+                    "uuid": "71d48a52-b8b3-40ee-8443-1f8ed57774db"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'CP_Radial_D10.0mm_P5.00mm_P7.50mm' does not match copy in library 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C7",
+                    "pos": {
+                        "x": 182.259552,
+                        "y": 111.347323
+                    },
+                    "uuid": "776fdb81-16bd-40fc-866b-5d7c4f5af091"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'D_DO-35_SOD27_P7.62mm_Horizontal' does not match copy in library 'Diode_THT'",
+            "items": [
+                {
+                    "description": "Footprint D4",
+                    "pos": {
+                        "x": 176.914011,
+                        "y": 136.130319
+                    },
+                    "uuid": "7d4fcb23-c914-48df-941d-94cf5f1f85b5"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'CP_Radial_D10.0mm_P5.00mm_P7.50mm' does not match copy in library 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C6",
+                    "pos": {
+                        "x": 116.942229,
+                        "y": 111.347323
+                    },
+                    "uuid": "92563de1-61c4-4e3f-8603-96474790934f"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'D_DO-35_SOD27_P7.62mm_Horizontal' does not match copy in library 'Diode_THT'",
+            "items": [
+                {
+                    "description": "Footprint D6",
+                    "pos": {
+                        "x": 169.944011,
+                        "y": 136.130319
+                    },
+                    "uuid": "95ef63d7-a7a2-4718-a404-714eb6412ee9"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Custom Library'",
+            "items": [
+                {
+                    "description": "Footprint J4",
+                    "pos": {
+                        "x": 46.95,
+                        "y": 142.460426
+                    },
+                    "uuid": "a6e79250-4ea1-4a1f-b168-c1d347acb43a"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R9",
+                    "pos": {
+                        "x": 126.497219,
+                        "y": 132.320319
+                    },
+                    "uuid": "a7be9e53-3c65-4638-b824-3d5371aceb9f"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Custom Library'",
+            "items": [
+                {
+                    "description": "Footprint J1",
+                    "pos": {
+                        "x": 73.94453,
+                        "y": 113.735
+                    },
+                    "uuid": "ae81fe48-d57e-4488-a23e-f57c11561913"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Custom Library'",
+            "items": [
+                {
+                    "description": "Footprint J7",
+                    "pos": {
+                        "x": 80.25,
+                        "y": 130.58282
+                    },
+                    "uuid": "bf38fd98-a723-4065-8c4e-fb6cd31212e5"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R1",
+                    "pos": {
+                        "x": 83.69453,
+                        "y": 109.9425
+                    },
+                    "uuid": "c221eefe-1cf5-48d5-b941-f08de75c2fe3"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Custom Library'",
+            "items": [
+                {
+                    "description": "Footprint J6",
+                    "pos": {
+                        "x": 89.47,
+                        "y": 130.58282
+                    },
+                    "uuid": "c35e417c-496e-4303-b5c4-321c3cede22a"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Custom Library'",
+            "items": [
+                {
+                    "description": "Footprint J5",
+                    "pos": {
+                        "x": 84.86,
+                        "y": 130.58282
+                    },
+                    "uuid": "c4587bb7-c73a-4ad0-bcd4-d7dc9697e09b"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R5",
+                    "pos": {
+                        "x": 137.721344,
+                        "y": 117.64
+                    },
+                    "uuid": "cb61a608-4d4c-465e-98f1-04dc591a70ac"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'TO-3' does not match copy in library 'Package_TO_SOT_THT'",
+            "items": [
+                {
+                    "description": "Footprint Q10",
+                    "pos": {
+                        "x": 51.800109,
+                        "y": 122.935667
+                    },
+                    "uuid": "cb7d7a60-c3f6-41de-9a14-1e4dd5641c3a"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_Axial_DIN0922_L20.0mm_D9.0mm_P25.40mm_Horizontal' does not match copy in library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R17",
+                    "pos": {
+                        "x": 195.07,
+                        "y": 106.02
+                    },
+                    "uuid": "ce536418-0469-43d5-9a1a-c3f749bdbad3"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R3",
+                    "pos": {
+                        "x": 102.52203,
+                        "y": 117.655
+                    },
+                    "uuid": "d98d557d-4f4f-49b3-9745-359bb04d0ef7"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R12",
+                    "pos": {
+                        "x": 161.92,
+                        "y": 117.64
+                    },
+                    "uuid": "e6835982-f526-41dd-96a3-dbcd46ab9645"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R10",
+                    "pos": {
+                        "x": 134.107219,
+                        "y": 135.820837
+                    },
+                    "uuid": "e7987f0c-e4c6-4aae-a5d6-e1cfea057719"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_Axial_DIN0414_L11.9mm_D4.5mm_P7.62mm_Vertical' does not match copy in library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R14",
+                    "pos": {
+                        "x": 153.520448,
+                        "y": 117.64
+                    },
+                    "uuid": "e99125d6-a0ca-4b37-842b-335296080c6e"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'CP_Radial_D10.0mm_P5.00mm_P7.50mm' does not match copy in library 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C4",
+                    "pos": {
+                        "x": 170.099776,
+                        "y": 111.347323
+                    },
+                    "uuid": "f21d4058-0da2-4512-b5f5-f906032f560a"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R7",
+                    "pos": {
+                        "x": 141.92112,
+                        "y": 117.64
+                    },
+                    "uuid": "f23aaf25-de61-4f0e-9770-0b4e07746fe6"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'D_DO-35_SOD27_P7.62mm_Horizontal' does not match copy in library 'Diode_THT'",
+            "items": [
+                {
+                    "description": "Footprint D1",
+                    "pos": {
+                        "x": 149.570672,
+                        "y": 117.64
+                    },
+                    "uuid": "fb6ae0ae-5f09-42f3-a277-43e9524a252b"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'CP_Radial_D10.0mm_P5.00mm_P7.50mm' does not match copy in library 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C5",
+                    "pos": {
+                        "x": 121.109685,
+                        "y": 132.347969
+                    },
+                    "uuid": "fedb7d4b-8ca2-493c-b9a1-22e781d6d436"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal' does not match copy in library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R2",
+                    "pos": {
+                        "x": 98.89953,
+                        "y": 117.655
+                    },
+                    "uuid": "ff355897-ead3-4120-8dcb-1bb00ca0370c"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Circle of R15 on F.Silkscreen",
+                    "pos": {
+                        "x": 108.197219,
+                        "y": 135.135319
+                    },
+                    "uuid": "770e1af7-abe4-4f50-9e07-aaeeeeda7425"
+                },
+                {
+                    "description": "Segment of Q7 on F.Silkscreen",
+                    "pos": {
+                        "x": 105.682219,
+                        "y": 132.795319
+                    },
+                    "uuid": "aac506cf-4156-47e4-9980-1111a3bb6bcc"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of Q9 on F.Silkscreen",
+                    "pos": {
+                        "x": 210.505,
+                        "y": 111.410289
+                    },
+                    "uuid": "360bedc1-8522-4c8c-bbbd-baca6d69d40e"
+                },
+                {
+                    "description": "PTH pad 1 [Net-(Q11-Pad1)] of Q11",
+                    "pos": {
+                        "x": 208.89763,
+                        "y": 119.825
+                    },
+                    "uuid": "db8a60a1-6c78-42ba-b45c-08cf72ddf99e"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        }
+    ]
+}
