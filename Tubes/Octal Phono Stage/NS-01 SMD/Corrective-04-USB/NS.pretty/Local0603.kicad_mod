@@ -1,0 +1,8 @@
+(footprint "Local0603" (version 20211014) (generator pcbnew) (layer "F.Cu")
+    (attr smd)
+    (fp_text reference "REF**" (at 0 -1.5) (layer "F.SilkS") hide (effects (font (size 1 1) (thickness 0.15)) ))
+    (fp_text value "100nf" (at 0 1.5) (layer "F.Fab") (effects (font (size 1 1) (thickness 0.15)) ))
+    (fp_rect (start -1.55 -0.75) (end 1.55 0.75) (layer "F.CrtYd") (width 0.05) (fill none))
+    (pad "1" smd rect (at 0.825 0 0) (size 0.90 0.95) (layers "F.Cu" "F.Paste" "F.Mask")  )
+    (pad "2" smd rect (at -0.825 0 0) (size 0.90 0.95) (layers "F.Cu" "F.Paste" "F.Mask")  )
+)
