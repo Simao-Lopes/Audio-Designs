@@ -1,0 +1,47 @@
+NS01 stereo template - TI macro inserted at runtime by run.py
+Vsig src 0 AC 1
+Vp vp 0 5
+Vn vn 0 -5
+RsourceL src il 100
+RsourceR src ir 100
+C11 il 0 68p
+C10 ir 0 68p
+C14 tip il 4.7u
+C15 ring ir 4.7u
+R1 tip 0 10k
+R2 ring 0 10k
+R3 fl kl 4.7k
+R4 fr kr 4.7k
+C16 kl 0 10u
+C17 kr 0 10u
+R5 fl al 4.7k
+R6 fr ar 4.7k
+C19 fl al 68p
+C20 fr ar 68p
+X1a tip fl vp vn al OPA167x
+X1b ring fr vp vn ar OPA167x
+
+C23 al p1 4.7u
+
+C24 ar p3 4.7u
+
+R8 p1 0 10k
+
+R9 p3 0 10k
+
+X2a p1 o1 vp vn o1 OPA167x
+X2b sense o2 vp vn o2 OPA167x
+X3a p3 o3 vp vn o3 OPA167x
+X3b p3 o4 vp vn o4 OPA167x
+R12 o1 lo 2.2
+R14 o2 lo 2.2
+R13 o3 ro 2.2
+R15 o4 ro 2.2
+Rtl lo 0 32
+Rtr ro 0 32
+Ctl lo 0 100p
+Ctr ro 0 100p
+
+Voff sense p1 0
+.include desktop.inc
+.end
