@@ -1,0 +1,267 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-22T18:08:35",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "PTH inside courtyard",
+            "key": "pth_inside_courtyard"
+        },
+        {
+            "description": "NPTH inside courtyard",
+            "key": "npth_inside_courtyard"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.8",
+    "schematic_parity": [],
+    "source": "MoFo.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' does not match copy in library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R6",
+                    "pos": {
+                        "x": 134.7,
+                        "y": 105.5
+                    },
+                    "uuid": "7e4fb906-ab78-42f0-bbae-d1ffd420df5b"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' does not match copy in library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R3",
+                    "pos": {
+                        "x": 124.850913,
+                        "y": 74.188196
+                    },
+                    "uuid": "11c7c8d4-4c4b-4330-bb59-1eec2e98b255"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' does not match copy in library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R2",
+                    "pos": {
+                        "x": 129.351235,
+                        "y": 81.308196
+                    },
+                    "uuid": "39845449-7a31-4262-86b1-e7af14a6659f"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'SolderWire-1sqmm_1x01_D1.4mm_OD2.7mm' does not match copy in library 'Connector_Wire'",
+            "items": [
+                {
+                    "description": "Footprint J1",
+                    "pos": {
+                        "x": 142.68,
+                        "y": 114.74
+                    },
+                    "uuid": "3fa05934-8ad1-40a9-af5c-98ad298eb412"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'TO-247-3_Vertical' does not match copy in library 'Package_TO_SOT_THT'",
+            "items": [
+                {
+                    "description": "Footprint Q1",
+                    "pos": {
+                        "x": 131.82,
+                        "y": 62.19721
+                    },
+                    "uuid": "47993d80-a37e-426e-90c9-fd54b49ed166"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' does not match copy in library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R4",
+                    "pos": {
+                        "x": 133.933629,
+                        "y": 84.308196
+                    },
+                    "uuid": "7de6564c-7ad6-4d57-a54c-8d2835ff5cdc"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'Potentiometer_Bourns_3266Y_Vertical' does not match copy in library 'Potentiometer_THT'",
+            "items": [
+                {
+                    "description": "Footprint RV1",
+                    "pos": {
+                        "x": 135.327744,
+                        "y": 97.931465
+                    },
+                    "uuid": "848c6095-3966-404d-9f2a-51150fd8dc54"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' does not match copy in library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R5",
+                    "pos": {
+                        "x": 150.08,
+                        "y": 92.53
+                    },
+                    "uuid": "8765371a-21c2-4fe3-a3af-88f5eb1f02a0"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'SolderWire-1sqmm_1x01_D1.4mm_OD2.7mm' does not match copy in library 'Connector_Wire'",
+            "items": [
+                {
+                    "description": "Footprint J5",
+                    "pos": {
+                        "x": 139.189159,
+                        "y": 94.7
+                    },
+                    "uuid": "3e2507ac-7a40-4dae-af5b-3b1dc8febb5a"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'SolderWire-1sqmm_1x01_D1.4mm_OD2.7mm' does not match copy in library 'Connector_Wire'",
+            "items": [
+                {
+                    "description": "Footprint J3",
+                    "pos": {
+                        "x": 145.26,
+                        "y": 97.15
+                    },
+                    "uuid": "9640e044-e4b2-4c33-9e1c-1d9894a69337"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'SolderWire-1sqmm_1x01_D1.4mm_OD2.7mm' does not match copy in library 'Connector_Wire'",
+            "items": [
+                {
+                    "description": "Footprint J4",
+                    "pos": {
+                        "x": 145.26,
+                        "y": 92.02
+                    },
+                    "uuid": "c37d3f0c-41ec-4928-8869-febc821c6326"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'SolderWire-1sqmm_1x01_D1.4mm_OD2.7mm' does not match copy in library 'Connector_Wire'",
+            "items": [
+                {
+                    "description": "Footprint J2",
+                    "pos": {
+                        "x": 137.3,
+                        "y": 68.412164
+                    },
+                    "uuid": "df5c9f6b-a62e-44ba-997f-b2cf3279c7d4"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'SolderWire-1sqmm_1x01_D1.4mm_OD2.7mm' does not match copy in library 'Connector_Wire'",
+            "items": [
+                {
+                    "description": "Footprint J6",
+                    "pos": {
+                        "x": 142.68,
+                        "y": 110.68
+                    },
+                    "uuid": "f08895dc-4dcb-4aef-a39b-5a08864cdaaf"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_Axial_L19.0mm_D9.5mm_P25.00mm_Horizontal' does not match copy in library 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C1",
+                    "pos": {
+                        "x": 127.395492,
+                        "y": 114.713542
+                    },
+                    "uuid": "f5dba25f-5f9b-4770-84f9-c038fb119360"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' does not match copy in library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R1",
+                    "pos": {
+                        "x": 150.08,
+                        "y": 115.53
+                    },
+                    "uuid": "fc4f0835-889b-4d2e-876e-ca524c79ae62"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        }
+    ]
+}

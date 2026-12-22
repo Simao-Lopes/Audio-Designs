@@ -1,0 +1,26 @@
+MoFo R01 - bounded comparison, NOT a device model for release
+Vdd rail 0 12
+Vin src 0 dc 0 ac 1
+Rsource src in 100
+R1 in 0 200k
+C1 in sgn 2.2u
+R2 sgn gate 221
+R3 sgn adj 50k
+R4 rail hi 15k
+Rupper hi tap 6k
+Rlower tap 0 14k
+Rwiper tap adj .01
+R6 adj 0 33k
+M1 rail gate s s proxy W=1u L=1u
+.model proxy NMOS(level=1 VTO=3 KP=4 lambda=.002)
+Cgs gate s 1170p
+Cgd gate rail 130p
+Cds rail s 270p
+L1 s dc 50m
+Rdcr dc 0 1
+C2 s x 6800u
+Resr x out .05
+R5 out 0 1k
+Rload out 0 8
+.options method=gear reltol=1e-5
+.end
