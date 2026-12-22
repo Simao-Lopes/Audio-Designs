@@ -1,0 +1,917 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-22T14:27:01",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "PTH inside courtyard",
+            "key": "pth_inside_courtyard"
+        },
+        {
+            "description": "NPTH inside courtyard",
+            "key": "npth_inside_courtyard"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.8",
+    "schematic_parity": [
+        {
+            "description": "Duplicate footprints",
+            "items": [
+                {
+                    "description": "Footprint <no reference designator>",
+                    "pos": {
+                        "x": 127.395492,
+                        "y": 111.12
+                    },
+                    "uuid": "4ab6fb26-72ed-4a88-b670-4a640a42db0f"
+                },
+                {
+                    "description": "Footprint <no reference designator>",
+                    "pos": {
+                        "x": 127.395492,
+                        "y": 106.41
+                    },
+                    "uuid": "21894d15-e9b0-4a4a-855f-473c8ee6f787"
+                }
+            ],
+            "severity": "warning",
+            "type": "duplicate_footprints"
+        },
+        {
+            "description": "Duplicate footprints",
+            "items": [
+                {
+                    "description": "Footprint <no reference designator>",
+                    "pos": {
+                        "x": 127.395492,
+                        "y": 107.98
+                    },
+                    "uuid": "6f1770a7-b027-4102-b052-fd7683cdd052"
+                },
+                {
+                    "description": "Footprint <no reference designator>",
+                    "pos": {
+                        "x": 127.395492,
+                        "y": 106.41
+                    },
+                    "uuid": "21894d15-e9b0-4a4a-855f-473c8ee6f787"
+                }
+            ],
+            "severity": "warning",
+            "type": "duplicate_footprints"
+        },
+        {
+            "description": "Duplicate footprints",
+            "items": [
+                {
+                    "description": "Footprint <no reference designator>",
+                    "pos": {
+                        "x": 127.395492,
+                        "y": 109.56
+                    },
+                    "uuid": "a0e1cd23-fe0c-4672-ba30-018f07638b73"
+                },
+                {
+                    "description": "Footprint <no reference designator>",
+                    "pos": {
+                        "x": 127.395492,
+                        "y": 106.41
+                    },
+                    "uuid": "21894d15-e9b0-4a4a-855f-473c8ee6f787"
+                }
+            ],
+            "severity": "warning",
+            "type": "duplicate_footprints"
+        },
+        {
+            "description": "Duplicate footprints",
+            "items": [
+                {
+                    "description": "Footprint REF**",
+                    "pos": {
+                        "x": 137.55,
+                        "y": 120.89
+                    },
+                    "uuid": "cce13a3b-854c-49ae-8b19-551eed5c4f96"
+                },
+                {
+                    "description": "Footprint REF**",
+                    "pos": {
+                        "x": 125.18,
+                        "y": 66.442768
+                    },
+                    "uuid": "c619ecff-8f1c-41b1-821d-5fe04e32fa21"
+                }
+            ],
+            "severity": "warning",
+            "type": "duplicate_footprints"
+        },
+        {
+            "description": "Duplicate footprints",
+            "items": [
+                {
+                    "description": "Footprint REF**",
+                    "pos": {
+                        "x": 149.72,
+                        "y": 66.442768
+                    },
+                    "uuid": "e0c8c562-4879-48d4-a518-fd03f6bb3681"
+                },
+                {
+                    "description": "Footprint REF**",
+                    "pos": {
+                        "x": 125.18,
+                        "y": 66.442768
+                    },
+                    "uuid": "c619ecff-8f1c-41b1-821d-5fe04e32fa21"
+                }
+            ],
+            "severity": "warning",
+            "type": "duplicate_footprints"
+        },
+        {
+            "description": "Duplicate footprints",
+            "items": [
+                {
+                    "description": "Footprint <no reference designator>",
+                    "pos": {
+                        "x": 127.395492,
+                        "y": 104.83
+                    },
+                    "uuid": "e320b5ca-b12d-4bc1-92be-045dddb7156d"
+                },
+                {
+                    "description": "Footprint <no reference designator>",
+                    "pos": {
+                        "x": 127.395492,
+                        "y": 106.41
+                    },
+                    "uuid": "21894d15-e9b0-4a4a-855f-473c8ee6f787"
+                }
+            ],
+            "severity": "warning",
+            "type": "duplicate_footprints"
+        },
+        {
+            "description": "Duplicate footprints",
+            "items": [
+                {
+                    "description": "Footprint IN",
+                    "pos": {
+                        "x": 142.68,
+                        "y": 110.68
+                    },
+                    "uuid": "f08895dc-4dcb-4aef-a39b-5a08864cdaaf"
+                },
+                {
+                    "description": "Footprint IN",
+                    "pos": {
+                        "x": 142.68,
+                        "y": 114.74
+                    },
+                    "uuid": "3fa05934-8ad1-40a9-af5c-98ad298eb412"
+                }
+            ],
+            "severity": "warning",
+            "type": "duplicate_footprints"
+        },
+        {
+            "description": "Duplicate footprints",
+            "items": [
+                {
+                    "description": "Footprint <no reference designator>",
+                    "pos": {
+                        "x": 127.395492,
+                        "y": 112.7
+                    },
+                    "uuid": "f6e97813-749d-41cb-a13e-3a0f485c71dd"
+                },
+                {
+                    "description": "Footprint <no reference designator>",
+                    "pos": {
+                        "x": 127.395492,
+                        "y": 106.41
+                    },
+                    "uuid": "21894d15-e9b0-4a4a-855f-473c8ee6f787"
+                }
+            ],
+            "severity": "warning",
+            "type": "duplicate_footprints"
+        },
+        {
+            "description": "Capacitor_THT:C_Axial_L19.0mm_D9.5mm_P25.00mm_Horizontal doesn't match footprint given by symbol (Capacitor_THT:CP_Axial_L20.0mm_D13.0mm_P26.00mm_Horizontal)",
+            "items": [
+                {
+                    "description": "Footprint C1",
+                    "pos": {
+                        "x": 127.395492,
+                        "y": 114.713542
+                    },
+                    "uuid": "f5dba25f-5f9b-4770-84f9-c038fb119360"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "Pad net (Net-(R1-Pad1)) doesn't match net given by schematic (Net-(J1-Pin_1))",
+            "items": [
+                {
+                    "description": "PTH pad 1 [Net-(R1-Pad1)] of C1",
+                    "pos": {
+                        "x": 127.395492,
+                        "y": 114.713542
+                    },
+                    "uuid": "8a42e842-e668-4201-b3de-69a7619009fc"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Missing footprint J1 (IN)",
+            "items": [],
+            "severity": "warning",
+            "type": "missing_footprint"
+        },
+        {
+            "description": "Missing footprint J2 (V)",
+            "items": [],
+            "severity": "warning",
+            "type": "missing_footprint"
+        },
+        {
+            "description": "Missing footprint J4 (OUT)",
+            "items": [],
+            "severity": "warning",
+            "type": "missing_footprint"
+        },
+        {
+            "description": "Missing footprint J5 (VGND)",
+            "items": [],
+            "severity": "warning",
+            "type": "missing_footprint"
+        },
+        {
+            "description": "Missing footprint J6 (INGND)",
+            "items": [],
+            "severity": "warning",
+            "type": "missing_footprint"
+        },
+        {
+            "description": "Missing footprint L1 (50mH)",
+            "items": [],
+            "severity": "warning",
+            "type": "missing_footprint"
+        },
+        {
+            "description": "Pad net (Net-(R2-Pad2)) doesn't match net given by schematic (Net-(Q1-G))",
+            "items": [
+                {
+                    "description": "PTH pad 1 [Net-(R2-Pad2)] of Q1",
+                    "pos": {
+                        "x": 131.82,
+                        "y": 62.19721
+                    },
+                    "uuid": "fb9a832c-737d-49fb-bbb4-29a0ba3e8178"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad net (Net-(R1-Pad1)) doesn't match net given by schematic (Net-(J1-Pin_1))",
+            "items": [
+                {
+                    "description": "PTH pad 1 [Net-(R1-Pad1)] of R1",
+                    "pos": {
+                        "x": 150.08,
+                        "y": 115.53
+                    },
+                    "uuid": "90fd611c-300b-48cf-a7c4-0d604953cd00"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Pad net (Net-(R2-Pad2)) doesn't match net given by schematic (Net-(Q1-G))",
+            "items": [
+                {
+                    "description": "PTH pad 2 [Net-(R2-Pad2)] of R2",
+                    "pos": {
+                        "x": 129.351235,
+                        "y": 74.148196
+                    },
+                    "uuid": "b8e1a8b8-63f0-4e53-a6cb-c8edf9a649c4"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        },
+        {
+            "description": "Extra footprint",
+            "items": [
+                {
+                    "description": "Footprint 50mH",
+                    "pos": {
+                        "x": 139.189159,
+                        "y": 86.03
+                    },
+                    "uuid": "145214dd-e867-4035-9c81-4a2cbac49e64"
+                }
+            ],
+            "severity": "warning",
+            "type": "extra_footprint"
+        },
+        {
+            "description": "Extra footprint",
+            "items": [
+                {
+                    "description": "Footprint <no reference designator>",
+                    "pos": {
+                        "x": 127.395492,
+                        "y": 106.41
+                    },
+                    "uuid": "21894d15-e9b0-4a4a-855f-473c8ee6f787"
+                }
+            ],
+            "severity": "warning",
+            "type": "extra_footprint"
+        },
+        {
+            "description": "Extra footprint",
+            "items": [
+                {
+                    "description": "Footprint IN",
+                    "pos": {
+                        "x": 142.68,
+                        "y": 114.74
+                    },
+                    "uuid": "3fa05934-8ad1-40a9-af5c-98ad298eb412"
+                }
+            ],
+            "severity": "warning",
+            "type": "extra_footprint"
+        },
+        {
+            "description": "Extra footprint",
+            "items": [
+                {
+                    "description": "Footprint <no reference designator>",
+                    "pos": {
+                        "x": 127.395492,
+                        "y": 111.12
+                    },
+                    "uuid": "4ab6fb26-72ed-4a88-b670-4a640a42db0f"
+                }
+            ],
+            "severity": "warning",
+            "type": "extra_footprint"
+        },
+        {
+            "description": "Extra footprint",
+            "items": [
+                {
+                    "description": "Footprint CHOKE",
+                    "pos": {
+                        "x": 139.189159,
+                        "y": 91.403733
+                    },
+                    "uuid": "52cb7543-7c5f-4d14-9fba-80ea3587e330"
+                }
+            ],
+            "severity": "warning",
+            "type": "extra_footprint"
+        },
+        {
+            "description": "Extra footprint",
+            "items": [
+                {
+                    "description": "Footprint <no reference designator>",
+                    "pos": {
+                        "x": 127.395492,
+                        "y": 107.98
+                    },
+                    "uuid": "6f1770a7-b027-4102-b052-fd7683cdd052"
+                }
+            ],
+            "severity": "warning",
+            "type": "extra_footprint"
+        },
+        {
+            "description": "Extra footprint",
+            "items": [
+                {
+                    "description": "Footprint <no reference designator>",
+                    "pos": {
+                        "x": 127.395492,
+                        "y": 109.56
+                    },
+                    "uuid": "a0e1cd23-fe0c-4672-ba30-018f07638b73"
+                }
+            ],
+            "severity": "warning",
+            "type": "extra_footprint"
+        },
+        {
+            "description": "Extra footprint",
+            "items": [
+                {
+                    "description": "Footprint OUT",
+                    "pos": {
+                        "x": 145.26,
+                        "y": 92.02
+                    },
+                    "uuid": "c37d3f0c-41ec-4928-8869-febc821c6326"
+                }
+            ],
+            "severity": "warning",
+            "type": "extra_footprint"
+        },
+        {
+            "description": "Extra footprint",
+            "items": [
+                {
+                    "description": "Footprint REF**",
+                    "pos": {
+                        "x": 125.18,
+                        "y": 66.442768
+                    },
+                    "uuid": "c619ecff-8f1c-41b1-821d-5fe04e32fa21"
+                }
+            ],
+            "severity": "warning",
+            "type": "extra_footprint"
+        },
+        {
+            "description": "Extra footprint",
+            "items": [
+                {
+                    "description": "Footprint REF**",
+                    "pos": {
+                        "x": 137.55,
+                        "y": 120.89
+                    },
+                    "uuid": "cce13a3b-854c-49ae-8b19-551eed5c4f96"
+                }
+            ],
+            "severity": "warning",
+            "type": "extra_footprint"
+        },
+        {
+            "description": "Extra footprint",
+            "items": [
+                {
+                    "description": "Footprint V+",
+                    "pos": {
+                        "x": 137.3,
+                        "y": 68.412164
+                    },
+                    "uuid": "df5c9f6b-a62e-44ba-997f-b2cf3279c7d4"
+                }
+            ],
+            "severity": "warning",
+            "type": "extra_footprint"
+        },
+        {
+            "description": "Extra footprint",
+            "items": [
+                {
+                    "description": "Footprint REF**",
+                    "pos": {
+                        "x": 149.72,
+                        "y": 66.442768
+                    },
+                    "uuid": "e0c8c562-4879-48d4-a518-fd03f6bb3681"
+                }
+            ],
+            "severity": "warning",
+            "type": "extra_footprint"
+        },
+        {
+            "description": "Extra footprint",
+            "items": [
+                {
+                    "description": "Footprint <no reference designator>",
+                    "pos": {
+                        "x": 127.395492,
+                        "y": 104.83
+                    },
+                    "uuid": "e320b5ca-b12d-4bc1-92be-045dddb7156d"
+                }
+            ],
+            "severity": "warning",
+            "type": "extra_footprint"
+        },
+        {
+            "description": "Extra footprint",
+            "items": [
+                {
+                    "description": "Footprint IN",
+                    "pos": {
+                        "x": 142.68,
+                        "y": 110.68
+                    },
+                    "uuid": "f08895dc-4dcb-4aef-a39b-5a08864cdaaf"
+                }
+            ],
+            "severity": "warning",
+            "type": "extra_footprint"
+        },
+        {
+            "description": "Extra footprint",
+            "items": [
+                {
+                    "description": "Footprint <no reference designator>",
+                    "pos": {
+                        "x": 127.395492,
+                        "y": 112.7
+                    },
+                    "uuid": "f6e97813-749d-41cb-a13e-3a0f485c71dd"
+                }
+            ],
+            "severity": "warning",
+            "type": "extra_footprint"
+        }
+    ],
+    "source": "MoFo.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' does not match copy in library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R3",
+                    "pos": {
+                        "x": 124.850913,
+                        "y": 74.188196
+                    },
+                    "uuid": "11c7c8d4-4c4b-4330-bb59-1eec2e98b255"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'SolderWire-1sqmm_1x01_D1.4mm_OD2.7mm' does not match copy in library 'Connector_Wire'",
+            "items": [
+                {
+                    "description": "Footprint 50mH",
+                    "pos": {
+                        "x": 139.189159,
+                        "y": 86.03
+                    },
+                    "uuid": "145214dd-e867-4035-9c81-4a2cbac49e64"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' does not match copy in library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R2",
+                    "pos": {
+                        "x": 129.351235,
+                        "y": 84.308196
+                    },
+                    "uuid": "39845449-7a31-4262-86b1-e7af14a6659f"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'SolderWire-1sqmm_1x01_D1.4mm_OD2.7mm' does not match copy in library 'Connector_Wire'",
+            "items": [
+                {
+                    "description": "Footprint IN",
+                    "pos": {
+                        "x": 142.68,
+                        "y": 114.74
+                    },
+                    "uuid": "3fa05934-8ad1-40a9-af5c-98ad298eb412"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'TO-247-3_Vertical' does not match copy in library 'Package_TO_SOT_THT'",
+            "items": [
+                {
+                    "description": "Footprint Q1",
+                    "pos": {
+                        "x": 131.82,
+                        "y": 62.19721
+                    },
+                    "uuid": "47993d80-a37e-426e-90c9-fd54b49ed166"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'SolderWire-1sqmm_1x01_D1.4mm_OD2.7mm' does not match copy in library 'Connector_Wire'",
+            "items": [
+                {
+                    "description": "Footprint CHOKE",
+                    "pos": {
+                        "x": 139.189159,
+                        "y": 91.403733
+                    },
+                    "uuid": "52cb7543-7c5f-4d14-9fba-80ea3587e330"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' does not match copy in library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R4",
+                    "pos": {
+                        "x": 133.933629,
+                        "y": 84.308196
+                    },
+                    "uuid": "7de6564c-7ad6-4d57-a54c-8d2835ff5cdc"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'Potentiometer_Bourns_3266Y_Vertical' does not match copy in library 'Potentiometer_THT'",
+            "items": [
+                {
+                    "description": "Footprint RV1",
+                    "pos": {
+                        "x": 135.327744,
+                        "y": 97.931465
+                    },
+                    "uuid": "848c6095-3966-404d-9f2a-51150fd8dc54"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' does not match copy in library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R5",
+                    "pos": {
+                        "x": 150.08,
+                        "y": 92.53
+                    },
+                    "uuid": "8765371a-21c2-4fe3-a3af-88f5eb1f02a0"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'SolderWire-1sqmm_1x01_D1.4mm_OD2.7mm' does not match copy in library 'Connector_Wire'",
+            "items": [
+                {
+                    "description": "Footprint J3",
+                    "pos": {
+                        "x": 145.26,
+                        "y": 97.15
+                    },
+                    "uuid": "9640e044-e4b2-4c33-9e1c-1d9894a69337"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'CP_Radial_D10.0mm_P5.00mm_P7.50mm' does not match copy in library 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C2",
+                    "pos": {
+                        "x": 146.44,
+                        "y": 77.347323
+                    },
+                    "uuid": "98966de3-2364-43d8-a2e0-b03bb9487b03"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'SolderWire-1sqmm_1x01_D1.4mm_OD2.7mm' does not match copy in library 'Connector_Wire'",
+            "items": [
+                {
+                    "description": "Footprint OUT",
+                    "pos": {
+                        "x": 145.26,
+                        "y": 92.02
+                    },
+                    "uuid": "c37d3f0c-41ec-4928-8869-febc821c6326"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'SolderWire-1sqmm_1x01_D1.4mm_OD2.7mm' does not match copy in library 'Connector_Wire'",
+            "items": [
+                {
+                    "description": "Footprint V+",
+                    "pos": {
+                        "x": 137.3,
+                        "y": 68.412164
+                    },
+                    "uuid": "df5c9f6b-a62e-44ba-997f-b2cf3279c7d4"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'SolderWire-1sqmm_1x01_D1.4mm_OD2.7mm' does not match copy in library 'Connector_Wire'",
+            "items": [
+                {
+                    "description": "Footprint IN",
+                    "pos": {
+                        "x": 142.68,
+                        "y": 110.68
+                    },
+                    "uuid": "f08895dc-4dcb-4aef-a39b-5a08864cdaaf"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_Axial_L19.0mm_D9.5mm_P25.00mm_Horizontal' does not match copy in library 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Footprint C1",
+                    "pos": {
+                        "x": 127.395492,
+                        "y": 114.713542
+                    },
+                    "uuid": "f5dba25f-5f9b-4770-84f9-c038fb119360"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' does not match copy in library 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Footprint R1",
+                    "pos": {
+                        "x": 150.08,
+                        "y": 115.53
+                    },
+                    "uuid": "fc4f0835-889b-4d2e-876e-ca524c79ae62"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm)",
+            "items": [
+                {
+                    "description": "PCB text '20K' on F.Silkscreen",
+                    "pos": {
+                        "x": 137.24,
+                        "y": 102.88
+                    },
+                    "uuid": "fdcee586-f591-402d-8546-88978746bfe9"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of 50mH",
+                    "pos": {
+                        "x": 139.28,
+                        "y": 89.49
+                    },
+                    "uuid": "6d7ff8c0-8a2a-4636-844f-c7210ff3e6f2"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm)",
+            "items": [
+                {
+                    "description": "Value field of C2 (6200uf)",
+                    "pos": {
+                        "x": 143.09,
+                        "y": 79.303269
+                    },
+                    "uuid": "17cf1c88-8d51-4538-aa76-e35ac22d0ed0"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of C1 on F.Silkscreen",
+                    "pos": {
+                        "x": 122.525492,
+                        "y": 111.833542
+                    },
+                    "uuid": "b7340f23-0eaa-48ae-aea8-b5b53a0ae99a"
+                },
+                {
+                    "description": "PTH pad 1 [Net-(R1-Pad1)] of ",
+                    "pos": {
+                        "x": 127.395492,
+                        "y": 111.12
+                    },
+                    "uuid": "18a08e34-6e48-4f4c-87b6-69eeef90a344"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of C1 on F.Silkscreen",
+                    "pos": {
+                        "x": 127.395492,
+                        "y": 113.673542
+                    },
+                    "uuid": "c374668c-56af-42dd-a650-35352e96de63"
+                },
+                {
+                    "description": "PTH pad 1 [Net-(R1-Pad1)] of ",
+                    "pos": {
+                        "x": 127.395492,
+                        "y": 111.12
+                    },
+                    "uuid": "18a08e34-6e48-4f4c-87b6-69eeef90a344"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of C1 on F.Silkscreen",
+                    "pos": {
+                        "x": 127.395492,
+                        "y": 113.673542
+                    },
+                    "uuid": "c374668c-56af-42dd-a650-35352e96de63"
+                },
+                {
+                    "description": "PTH pad 1 [Net-(R1-Pad1)] of ",
+                    "pos": {
+                        "x": 127.395492,
+                        "y": 112.7
+                    },
+                    "uuid": "76d438e6-1e0d-48c9-ba59-dc9f3313f016"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        }
+    ]
+}

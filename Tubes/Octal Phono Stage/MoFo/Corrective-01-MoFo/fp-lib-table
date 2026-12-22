@@ -1,0 +1,1 @@
+(fp_lib_table (lib (name "MoFo")(type "KiCad")(uri "${KIPRJMOD}/MoFo.pretty")(options "")(descr "Remote THT wire pairs")))
