@@ -1,0 +1,38 @@
+Reference,Value,Footprint
+C1,4.7uF NP,Capacitor_THT:C_Radial_D6.3mm_H11.0mm_P2.50mm
+C2,4.7uF NP,Capacitor_THT:C_Radial_D6.3mm_H11.0mm_P2.50mm
+C3,100uF NP,Capacitor_THT:C_Radial_D10.0mm_H16.0mm_P5.00mm
+C4,100uF NP,Capacitor_THT:C_Radial_D10.0mm_H16.0mm_P5.00mm
+C5,820pF,Capacitor_THT:C_Disc_D10.5mm_W5.0mm_P7.50mm
+C6,10pF,Capacitor_THT:C_Disc_D10.5mm_W5.0mm_P7.50mm
+C7,10pF,Capacitor_THT:C_Disc_D10.5mm_W5.0mm_P7.50mm
+C8,18nF,Capacitor_THT:C_Disc_D10.5mm_W5.0mm_P7.50mm
+C9,18nF,Capacitor_THT:C_Disc_D10.5mm_W5.0mm_P7.50mm
+C10,4.7nF,Capacitor_THT:C_Disc_D10.5mm_W5.0mm_P7.50mm
+C11,4.7nF,Capacitor_THT:C_Disc_D10.5mm_W5.0mm_P7.50mm
+C12,1uF/50V NP,Capacitor_THT:CP_Radial_D10.0mm_P2.50mm_P5.00mm
+C13,1uF/50V NP,Capacitor_THT:CP_Radial_D10.0mm_P2.50mm_P5.00mm
+C14,820pF,Capacitor_THT:C_Disc_D10.5mm_W5.0mm_P7.50mm
+C15,100nF,Capacitor_SMD:C_0805_2012Metric
+C16,100nF,Capacitor_SMD:C_0805_2012Metric
+J1,Power,TerminalBlock_TE-Connectivity:TerminalBlock_TE_282834-3_1x03_P2.54mm_Horizontal
+J2,IN,Connector_PinSocket_2.54mm:PinSocket_1x04_P2.54mm_Vertical
+J3,Out,TerminalBlock_TE-Connectivity:TerminalBlock_TE_282834-4_1x04_P2.54mm_Horizontal
+R1,100,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal
+R2,100,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal
+R3,1.5K,Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P5.08mm_Horizontal
+R4,1.5K,Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P5.08mm_Horizontal
+R5,47K,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal
+R6,47K,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal
+R7,200K,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal
+R8,200K,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal
+R9,15K,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal
+R10,15k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal
+R11,560,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal
+R12,560,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal
+RV1,200,Potentiometer_THT:Potentiometer_Alps_RK097_Dual_Horizontal
+U1,RC4558,Package_DIP:DIP-8_W7.62mm_Socket
+J4,RCA - verify socket,PhonoLocal:RCA_4leg
+J5,RCA - verify socket,PhonoLocal:RCA_4leg
+J6,RCA - verify socket,PhonoLocal:RCA_4leg
+J7,RCA - verify socket,PhonoLocal:RCA_4leg
