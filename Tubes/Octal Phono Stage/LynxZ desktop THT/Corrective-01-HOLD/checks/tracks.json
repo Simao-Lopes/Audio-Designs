@@ -1,0 +1,78 @@
+[
+  [
+    "(segment (start 251.050955 136.909045) (end 252.752173 136.909045) (width 1) (layer \"F.Cu\") (net 3) (tstamp 2a190a43-6b2e-4cfe-b95c-833b758a3b57))",
+    ""
+  ],
+  [
+    "(segment locked (start 195.62 100.38) (end 194.91 100.38) (width 1) (layer \"F.Cu\") (net 8) (tstamp 66b32d81-fc80-40d4-86ae-e45cbc6dc2c8))",
+    ""
+  ],
+  [
+    "(segment locked (start 170.659511 101.809511) (end 171.289022 101.18) (width 1) (layer \"F.Cu\") (net 8) (tstamp dea8afb7-68a3-4db7-872e-608403d6ce47))",
+    ""
+  ],
+  [
+    "(segment locked (start 187.061437 98.049511) (end 187.080604 98.068678) (width 1) (layer \"F.Cu\") (net 10) (tstamp 189825be-bf92-496f-90cf-19f810cd762c))",
+    ""
+  ],
+  [
+    "(segment locked (start 213.01 106.56) (end 214.915 108.465) (width 1) (layer \"F.Cu\") (net 12) (tstamp 21b97bf2-8a73-40eb-9f29-d23686c06500))",
+    "(segment locked (start 212.81 106.36) (end 214.915 108.465) (width 1) (layer \"F.Cu\") (net 12) (tstamp 21b97bf2-8a73-40eb-9f29-d23686c06500))"
+  ],
+  [
+    "(segment locked (start 162.35 106.56) (end 213.01 106.56) (width 1) (layer \"F.Cu\") (net 12) (tstamp 84c740e1-311f-4bde-afce-1e7ad033c5df))",
+    "(segment locked (start 162.55 106.36) (end 212.81 106.36) (width 1) (layer \"F.Cu\") (net 12) (tstamp 84c740e1-311f-4bde-afce-1e7ad033c5df))"
+  ],
+  [
+    "(segment locked (start 140.848721 128.061279) (end 162.35 106.56) (width 1) (layer \"F.Cu\") (net 12) (tstamp 8da7f986-7eb8-4dd6-a883-0e4412fe51bd))",
+    "(segment locked (start 140.848721 128.061279) (end 162.55 106.36) (width 1) (layer \"F.Cu\") (net 12) (tstamp 8da7f986-7eb8-4dd6-a883-0e4412fe51bd))"
+  ],
+  [
+    "(segment locked (start 243.722781 157.41376) (end 243.722781 158.138198) (width 1) (layer \"F.Cu\") (net 17) (tstamp edf8109c-bf91-4d07-bed5-29e950b73e92))",
+    ""
+  ],
+  [
+    "(segment (start 178.569667 158.330333) (end 180.007095 159.767761) (width 1) (layer \"F.Cu\") (net 21) (tstamp 8132f381-7787-45e2-9003-f87c4a2d1107))",
+    ""
+  ],
+  [
+    "(segment (start 262.27 162.36) (end 261.84 162.79) (width 1) (layer \"F.Cu\") (net 23) (tstamp dd239357-149d-46a5-af7a-a7264d8ee989))",
+    ""
+  ],
+  [
+    "(segment locked (start 278.715 178.025979) (end 279.44 177.300979) (width 1) (layer \"F.Cu\") (net 36) (tstamp 1ffb0467-f870-4f7e-b0d2-dd24c911a009))",
+    "(segment locked (start 278.715 178.225979) (end 279.69 177.250979) (width 1) (layer \"F.Cu\") (net 36) (tstamp 1ffb0467-f870-4f7e-b0d2-dd24c911a009))"
+  ],
+  [
+    "(segment locked (start 279.49 177.250979) (end 282.81 177.250979) (width 1) (layer \"F.Cu\") (net 36) (tstamp 3cfccf65-b311-453e-8abc-ba4eb9038cd8))",
+    "(segment locked (start 279.69 177.250979) (end 282.81 177.250979) (width 1) (layer \"F.Cu\") (net 36) (tstamp 3cfccf65-b311-453e-8abc-ba4eb9038cd8))"
+  ],
+  [
+    "(segment locked (start 278.715 178.583479) (end 278.715 178.025979) (width 1) (layer \"F.Cu\") (net 36) (tstamp f4ea0b77-913a-4c4f-918d-5b707f29b284))",
+    "(segment locked (start 278.715 178.583479) (end 278.715 178.225979) (width 1) (layer \"F.Cu\") (net 36) (tstamp f4ea0b77-913a-4c4f-918d-5b707f29b284))"
+  ],
+  [
+    "(segment locked (start 279.44 177.300979) (end 279.49 177.250979) (width 1) (layer \"F.Cu\") (net 36) (tstamp f64da335-d1b5-4aa7-bedb-629c5d198d59))",
+    ""
+  ],
+  [
+    "(segment locked (start 150.81862 129.928736) (end 150.81862 131.95026) (width 1) (layer \"F.Cu\") (net 38) (tstamp 0d283b3e-2bbc-44f8-b648-fd425033f49d))",
+    "(segment locked (start 150.81862 129.728736) (end 150.81862 131.95026) (width 1) (layer \"F.Cu\") (net 38) (tstamp 0d283b3e-2bbc-44f8-b648-fd425033f49d))"
+  ],
+  [
+    "(segment locked (start 153.687095 127.060261) (end 150.81862 129.928736) (width 1) (layer \"F.Cu\") (net 38) (tstamp 9ad5fd8e-ca28-4e8f-b7b7-55d89a58407c))",
+    "(segment locked (start 153.487095 127.060261) (end 150.81862 129.728736) (width 1) (layer \"F.Cu\") (net 38) (tstamp 9ad5fd8e-ca28-4e8f-b7b7-55d89a58407c))"
+  ],
+  [
+    "(segment locked (start 177.247095 127.060261) (end 153.687095 127.060261) (width 1) (layer \"F.Cu\") (net 38) (tstamp f8de5f8d-7e19-4aee-927c-d66ae52c9d91))",
+    "(segment locked (start 177.247095 127.060261) (end 153.487095 127.060261) (width 1) (layer \"F.Cu\") (net 38) (tstamp f8de5f8d-7e19-4aee-927c-d66ae52c9d91))"
+  ],
+  [
+    "(segment locked (start 257.12 173.200979) (end 256.95 173.370979) (width 1) (layer \"F.Cu\") (net 39) (tstamp a4cb197c-c5ad-44a6-9fcd-fdc25b97fee6))",
+    ""
+  ],
+  [
+    "(segment locked (start 281.21951 134.66049) (end 284.85 138.290979) (width 1) (layer \"F.Cu\") (net 47) (tstamp e43fe4bf-aece-4cdd-b2d7-fccf30cf40c6))",
+    ""
+  ]
+]

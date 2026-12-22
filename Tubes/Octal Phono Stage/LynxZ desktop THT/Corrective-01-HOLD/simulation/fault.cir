@@ -1,0 +1,8 @@
+LynxZ #65 - shared node power bound, NOT an amplifier model
+Vplus pos 0 24
+Vminus neg 0 -24
+R24 pos shared 82
+R25 neg shared 82
+Vtest shared 0 0
+.dc Vtest -24 24 0.1
+.end
