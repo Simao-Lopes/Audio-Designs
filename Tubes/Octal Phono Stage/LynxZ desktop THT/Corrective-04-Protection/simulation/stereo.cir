@@ -1,0 +1,138 @@
+LynxZ R04 split-rail stereo hypothesis, external DC; simulation only
+.include desktop.inc
+.model DZ D(BV=15 IBV=1m RS=5 CJO=100p)
+Vpos vp 0 24
+Vneg vn 0 -24
+R24 vp fp 82
+R25 vn fn 82
+C11 0 fn 220u
+C15 fp 0 220u
+R13 z fp 1.5k
+D1 0 z DZ
+C14 z 0 10u
+C3 vp 0 330u
+C4 0 vn 330u
+C5 vp 0 330u
+C6 0 vn 330u
+C7 vp 0 330u
+C8 0 vn 330u
+Vin src 0 dc 0 ac 1 sin(0 0.4 1k)
+Vr sr 0 dc 0 ac 0
+Rsrc src jl 100
+Rsr sr jr 100
+R1 jl wl 3.3k
+R2 jr wr 3.3k
+RpotL wl 0 10k
+RpotR wr 0 10k
+R3 wl il 1k
+R4 wr ir 1k
+C10 bl il 10u
+C9 br ir 10u
+R5 bl 0 18k
+R6 0 br 18k
+Q1 cl bl tl BC556AP
+Q3 fn fl tl BC556AP
+Q2 cr br tr BC556AP
+Q4 fn fr tr BC556AP
+R9 z tl 15k
+R10 tr z 15k
+R7 cl fn 2k
+R8 fn cr 2k
+R74 ef0 fn 47
+Q26 cl ef0 fn BC546BP
+Q5 dl cl ef0 BC546BP
+R75 ef1 fn 47
+Q27 cr ef1 fn BC546BP
+Q6 dr cr ef1 BC546BP
+C18 cl dl 33p
+C19 cr dr 33p
+R19 bootl fp 2.2k
+R16 fp bootr 2.2k
+R21 ul bootl 2.7k
+R20 ur bootr 2.7k
+C20 bootl ol 47u
+C21 bootr orr 47u
+R22 ul ma 1.74k
+R34 ma dl 680
+Q15 ul ma dl BC546BP
+R35 ul mb 1.74k
+R36 mb dl 680
+Q16 ul mb dl BC546BP
+R23 ur mc 1.74k
+R37 mc dr 680
+Q17 ur mc dr BC546BP
+R38 ur md 1.74k
+R39 md dr 680
+Q18 ur md dr BC546BP
+R76 vp hc2 270
+Q7 hc2 ul hl BC546BP
+R77 vn hc3 270
+Q8 hc3 dl ll BC556AP
+R78 vp hc4 270
+Q10 hc4 ur hr BC546BP
+R79 vn hc5 270
+Q9 hc5 dr lr BC556AP
+R26 hl ll 470
+R27 hr lr 470
+Q11 vp hl el Qtip35c
+Q12 vn ll ml Qtip36c
+Q14 vp hr er Qtip35c
+Q13 vn lr mr Qtip36c
+R28 el ol .47
+R29 ol ml .47
+R30 orr mr .47
+R31 er orr .47
+R62 el b0 100
+R63 b0 ol 82
+R64 vp b0 2700
+Q20 k0 b0 ol BC546BP
+D12 ul k0 Dproxy
+R65 ml b1 100
+R66 b1 ol 82
+R67 vn b1 2700
+Q21 k1 b1 ol BC556AP
+D13 k1 dl Dproxy
+R68 er b2 100
+R69 b2 orr 82
+R70 vp b2 2700
+Q22 k2 b2 orr BC546BP
+D14 ur k2 Dproxy
+R71 mr b3 100
+R72 b3 orr 82
+R73 vn b3 2700
+Q23 k3 b3 orr BC556AP
+D15 k3 dr Dproxy
+Vfb sense ol dc 0 ac 0
+R11 kl fl 82k
+C12 kl sense 10u
+R15 fl gl 5.6k
+C17 gl 0 100u
+R17 gl sense 10k
+R12 fr kr 82k
+C13 kr orr 10u
+R14 fr gr 5.6k
+C16 gr 0 100u
+R18 gr orr 10k
+RcontactL ol spkl 0.03
+RcontactR orr spkr 0.03
+Rload spkl 0 8
+Rright spkr 0 8
+R40 ol sl 100k
+R43 orr srguard 100k
+RdetL sl 0 10k
+RdetR srguard 0 10k
+IbL 0 sl 600u
+IbR 0 srguard 600u
+C30 sl 0 47u
+C31 srguard 0 47u
+C22 fl kl 3.3p
+C23 fr kr 3.3p
+R32 ol zl 6.8
+C24 zl 0 100n
+R33 orr zr 6.8
+C25 zr 0 100n
+Ccable ol 0 1p
+.options reltol=1e-5 abstol=1e-11 vntol=1e-8
+.temp 27
+.op
+.end

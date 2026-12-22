@@ -1,0 +1,34 @@
+Interlock qualification fixture; contacts and supply enable are behavioral proxies
+Vaux aux 0 12
+Vtemp hot 0 PWL(0 1 .5 1 .5001 0 .7 0 .7001 1)
+Vstart key 0 PWL(0 0 10m 0 10.1m 1 200m 1 200.1m 0)
+Vok ok 0 PWL(0 0 100m 0 100.1m 7.7)
+Btemp aux safe I=V(aux,safe)*(1n+5*(1+tanh(15*(V(hot)-0.5))))
+R84 aux btn 220
+Bstart btn keyhi I=V(btn,keyhi)*(1n+5*(1+tanh(15*(V(key)-0.5))))
+R80 keyhi 0 10k
+C36 keyhi pulse 4.7u
+R81 pulse 0 680k
+D17 0 pulse DS
+R82 safe 0 2.2k
+D18 pulse cut DS
+R83 cut safe 1k
+Bboot reset 0 I=V(reset)*(1n+.1*(1+tanh(4*(V(pulse)-4))))
+Cpar reset 0 100p
+Rcoil safe mid 360
+Lcoil mid reset 1
+D16 reset safe DS
+Shold reset hold pull 0 relay
+Bfet hold 0 I=V(hold)*(1n+.1*(1+tanh(4*(V(ok)-4))))
+Sen ena enb pull 0 relay
+Vlogic ena 0 5
+Rlogic enb 0 100
+Bforce force 0 v=i(Lcoil)*30
+Rtravel force pull 1k
+Ctravel pull 0 5u
+.model mech SW(Ron=.1 Roff=1G Vt=.5 Vh=.1)
+.model nmos SW(Ron=5 Roff=1G Vt=4 Vh=.2)
+.model relay SW(Ron=.03 Roff=1G Vt=.5 Vh=.1)
+.model DS D(Is=3n N=1.8 Rs=1)
+.options method=gear reltol=1e-5
+.end
