@@ -1,0 +1,14 @@
+# Tube Headphone project V3 · 01 / build review
+
+**STOP — do not order from the archived Gerbers or apply battery power.** This is a read-only assessment of the active [schematic](../Tube%20Headphone%20project%20V3.kicad_sch) and [PCB](../Tube%20Headphone%20project%20V3.kicad_pcb) at 16af2c7. The two archived fabrication packages are not verified against these files. No design edits, build rating or enclosure release.
+
+## First corrections, in order
+
+1. **U4 can be damaged.** The symbol and board agree with each other but not [TI LMR16006Y-Q1 SNVSAC1, §6, §9.2.2.3](https://www.ti.com/lit/ds/symlink/lmr16006y-q1.pdf). Pin order 1–6 in this board: GND, SW, VIN, FB, EN, CB. TI: CB, GND, FB, SHDN, VIN, SW. In particular pad 3 connects +18 V to the physical feedback input. No Schottky catch path on SW: D1/D2 belong to the indicator. Rebuild the power block and check each physical pad independently. Do not repair by rotating the part.
+2. **Heaters:** U1 and U2 are two physical JAN6418s, not four. The intended series supply is labelled 2.5 V. Even if correctly wired, the adjustable TI part would target `0.765 × (1 + 69.8 / 22.1) = 3.181 V` from R12/R13, 27.25% high. Equal sharing would give 1.591 V each, not the [1.25 V reference](https://enrylab.it/en/valve-archive/ck6418). This is arithmetic, not the behaviour of the miswired board. Resolve duplicated filament pins, lead orientation, startup and individual filament limits before any tube test. Check against actual tube markings and original manufacturer sheet.
+3. **J1/J2:** all eight reported opens involve the jacks. Schematic uses T/S/G as left/right/common; layout uses repeated T/R/S pads. Do not assign by letter alone. Check [Amphenol drawing](https://www.amphenol-sine.com/pdf/datasheet/ACJS-MHD985.pdf), map both sockets and switch states, and verify unplugged/plugged continuity separately. Retest both channels into dummy loads. Review U3 against [TI OPA2134](https://www.ti.com/lit/ds/symlink/opa2134.pdf) at the intended impedance, including C11/C12 bass loss and switch-on pulse. RV1 has no resistance specified.
+4. **Mechanical hold:** U1 malformed courtyard, J1 vs REF** overlap, REF** footprint type mismatch. Confirm battery service, supported tube leads, microphonics, volume shaft and plug clearances before fixing enclosure dimensions. No 3D handoff until electrical, physical and test gates close.
+
+## Evidence
+
+KiCad 10.0.8 scratch-copy [ERC](erc.json) reports 7 undriven power, 2 inconsistent multi-unit nets and 2 disconnected pins among its markers. [Saved](saved.json) and [refilled](refill.json) DRC both show 8 opens and 36 parity markers, including duplicate footprints and legacy name differences; not all are independent electrical faults. No exclusions added. [Exported connectivity](net.xml). No valid powered baseline simulation, hardware measurement or manufacturing approval.
