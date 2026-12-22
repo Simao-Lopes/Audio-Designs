@@ -1,0 +1,27 @@
+reference,value,footprint,pin,net
+J1,BENCH ONLY,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,1,PRI_RET
+J1,BENCH ONLY,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,2,IN5
+C1,4u7 50V,Capacitor_THT:CP_Radial_D5.0mm_P2.00mm,1,IN5
+C1,4u7 50V,Capacitor_THT:CP_Radial_D5.0mm_P2.00mm,2,PRI_RET
+U4,AM2DS-0509DLPZ,NS03:AM2DS,1,IN5
+U4,AM2DS-0509DLPZ,NS03:AM2DS,2,PRI_RET
+U4,AM2DS-0509DLPZ,NS03:AM2DS,4,RAW_N
+U4,AM2DS-0509DLPZ,NS03:AM2DS,5,COM
+U4,AM2DS-0509DLPZ,NS03:AM2DS,6,RAW_P
+U5,L7805CV,Package_TO_SOT_THT:TO-220-3_Vertical,1,RAW_P
+U5,L7805CV,Package_TO_SOT_THT:TO-220-3_Vertical,2,COM
+U5,L7805CV,Package_TO_SOT_THT:TO-220-3_Vertical,3,PLUS
+U6,L7905CV,Package_TO_SOT_THT:TO-220-3_Vertical,1,COM
+U6,L7905CV,Package_TO_SOT_THT:TO-220-3_Vertical,2,RAW_N
+U6,L7905CV,Package_TO_SOT_THT:TO-220-3_Vertical,3,MINUS
+C2,4u7 50V,Capacitor_THT:CP_Radial_D5.0mm_P2.00mm,1,RAW_P
+C2,4u7 50V,Capacitor_THT:CP_Radial_D5.0mm_P2.00mm,2,COM
+C3,33u 25V,Capacitor_THT:CP_Radial_D5.0mm_P2.00mm,1,COM
+C3,33u 25V,Capacitor_THT:CP_Radial_D5.0mm_P2.00mm,2,RAW_N
+C4,4u7 50V,Capacitor_THT:CP_Radial_D5.0mm_P2.00mm,1,PLUS
+C4,4u7 50V,Capacitor_THT:CP_Radial_D5.0mm_P2.00mm,2,COM
+C5,33u 25V,Capacitor_THT:CP_Radial_D5.0mm_P2.00mm,1,COM
+C5,33u 25V,Capacitor_THT:CP_Radial_D5.0mm_P2.00mm,2,MINUS
+J2,DUMMY ONLY,Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical,1,PLUS
+J2,DUMMY ONLY,Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical,2,COM
+J2,DUMMY ONLY,Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical,3,MINUS
