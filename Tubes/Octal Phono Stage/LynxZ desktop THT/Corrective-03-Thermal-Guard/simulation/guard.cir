@@ -1,0 +1,56 @@
+R03 stereo guard - LM339N open collector approximation, mechanical contacts excluded
+Vaux aux 0 12
+Vpos vp 0 24
+Vneg vn 0 -24
+Vl ol 0 0
+Vr orr 0 0
+R40 ol sl 100k
+R41 aux sl 20k
+R42 sl 0 20k
+C30 sl 0 47u
+R43 orr sr 100k
+R44 aux sr 20k
+R45 sr 0 20k
+C31 sr 0 47u
+R46 aux hi 10k
+R47 hi lo 330
+R48 lo 0 8.31k
+R49 aux ref 20k
+R50 ref 0 10k
+R51 vp ps 100k
+R52 ps 0 24.9k
+R53 vn ns 100k
+R54 aux ns 33k
+D11 0 ns DCL
+.model DCL D(Is=3u N=1.04 Rs=1)
+R55 aux ok 10k
+R56 ok 0 18k
+R57 aux timecap 150k
+R58 timecap 0 220k
+C32 timecap 0 33u
+D8 timecap dis DS
+R59 dis ok 3.3k
+R60 aux gate 10k
+R61 gate 0 100k
+C33 aux 0 100n
+C34 aux 0 100n
+C35 aux 0 47u
+D9 clmp aux DS
+D10 clmp drain DZ18
+Rcoil aux magnet 360
+Lcoil magnet drain 1
+Sdrive drain 0 gate 0 MOS
+.model MOS SW(Ron=5 Roff=1G Vt=4 Vh=.1)
+.model DS D(Is=3n N=1.8 Rs=1)
+.model DZ18 D(BV=18 IBV=1m Rs=4)
+.model OC SW(Ron=45 Roff=1G Vt=0 Vh=0.0001)
+S1 ok 0 lo sl OC
+S2 ok 0 sl hi OC
+S3 ok 0 lo sr OC
+S4 ok 0 sr hi OC
+S5 ok 0 ref ps OC
+S6 ok 0 ns ref OC
+S7 gate 0 ref timecap OC
+S8 gate 0 ref ok OC
+.options method=gear reltol=1e-4
+.end

@@ -1,0 +1,152 @@
+LynxZ 65 split-rail stereo hypothesis, external DC; simulation only
+.include desktop.inc
+.model DZ D(BV=15 IBV=1m RS=5 CJO=100p)
+Vpos vp 0 24
+Vneg vn 0 -24
+R24 vp fp 82
+R25 vn fn 82
+C11 0 fn 220u
+C15 fp 0 220u
+R13 z fp 1.5k
+D1 0 z DZ
+C14 z 0 10u
+C3 vp 0 330u
+C4 0 vn 330u
+C5 vp 0 330u
+C6 0 vn 330u
+C7 vp 0 330u
+C8 0 vn 330u
+Vin src 0 dc 0 ac 1 sin(0 0.4 1k)
+Vr sr 0 dc 0 ac 0
+Rsrc src jl 100
+Rsr sr jr 100
+R1 jl wl 3.3k
+R2 jr wr 3.3k
+RpotL wl 0 10k
+RpotR wr 0 10k
+R3 wl il 1k
+R4 wr ir 1k
+C10 bl il 10u
+C9 br ir 10u
+R5 bl 0 18k
+R6 0 br 18k
+Q1 cl bl tl BC556AP
+Q3 fn fl tl BC556AP
+Q2 cr br tr BC556AP
+Q4 fn fr tr BC556AP
+R9 z tl 15k
+R10 tr z 15k
+R7 cl fn 1.5k
+R8 fn cr 1.5k
+Q5 dl cl fn BC546BP
+Q6 dr cr fn BC546BP
+C18 cl dl 33p
+C19 cr dr 33p
+R19 bootl fp 2.2k
+R16 fp bootr 2.2k
+R21 ul bootl 2.7k
+R20 ur bootr 2.7k
+C20 bootl ol 47u
+C21 bootr orr 47u
+R22 ul ma 1.74k
+R34 ma dl 680
+Q15 ul ma dl BC546BP
+R35 ul mb 1.74k
+R36 mb dl 680
+Q16 ul mb dl BC546BP
+R23 ur mc 1.74k
+R37 mc dr 680
+Q17 ur mc dr BC546BP
+R38 ur md 1.74k
+R39 md dr 680
+Q18 ur md dr BC546BP
+Q7 vp ul hl BC546BP
+Q8 vn dl ll BC556AP
+Q10 vp ur hr BC546BP
+Q9 vn dr lr BC556AP
+R26 hl ll 470
+R27 hr lr 470
+Q11 vp hl el Qtip35c
+Q12 vn ll ml Qtip36c
+Q14 vp hr er Qtip35c
+Q13 vn lr mr Qtip36c
+R28 el ol .47
+R29 ol ml .47
+R30 orr mr .47
+R31 er orr .47
+Vfb sense ol dc 0 ac 0
+R11 kl fl 82k
+C12 kl sense 10u
+R15 fl gl 5.6k
+C17 gl 0 100u
+R17 gl sense 10k
+R12 fr kr 82k
+C13 kr orr 10u
+R14 fr gr 5.6k
+C16 gr 0 100u
+R18 gr orr 10k
+C22 fl kl 3.3p
+C23 fr kr 3.3p
+R32 ol zl 6.8
+C24 zl 0 100n
+R33 orr zr 6.8
+C25 zr 0 100n
+R40 ol sl 100k
+R41 aux sl 20k
+R42 sl 0 20k
+C30 sl 0 47u
+R43 orr srguard 100k
+R44 aux srguard 20k
+R45 srguard 0 20k
+C31 srguard 0 47u
+R46 aux hi 10k
+R47 hi lo 330
+R48 lo 0 8.31k
+R49 aux ref 20k
+R50 ref 0 10k
+R51 vp ps 100k
+R52 ps 0 24.9k
+R53 vn ns 100k
+R54 aux ns 33k
+D11 0 ns DCL
+.model DCL D(Is=3u N=1.04 Rs=1)
+R55 aux ok 10k
+R56 ok 0 18k
+R57 aux timecap 150k
+R58 timecap 0 220k
+C32 timecap 0 33u
+D8 timecap dis DS
+R59 dis ok 3.3k
+R60 aux gate 10k
+R61 gate 0 100k
+C33 aux 0 100n
+C34 aux 0 100n
+C35 aux 0 47u
+D9 clmp aux DS
+D10 clmp drain DZ18
+Rcoil aux magnet 360
+Lcoil magnet drain 1
+Sdrive drain 0 gate 0 MOS
+.model MOS SW(Ron=5 Roff=1G Vt=4 Vh=.1)
+.model DS D(Is=3n N=1.8 Rs=1)
+.model DZ18 D(BV=18 IBV=1m Rs=4)
+.model OC SW(Ron=45 Roff=1G Vt=0 Vh=0.0001)
+S1 ok 0 lo sl OC
+S2 ok 0 sl hi OC
+S3 ok 0 lo srguard OC
+S4 ok 0 srguard hi OC
+S5 ok 0 ref ps OC
+S6 ok 0 ns ref OC
+S7 gate 0 ref timecap OC
+S8 gate 0 ref ok OC
+Vaux aux 0 12
+Barm arm 0 v=i(Lcoil)*30
+Rmechanical arm travel 1k
+Cmechanical travel 0 5u
+.model CONTACT SW(Ron=.03 Roff=1G Vt=.5 Vh=.1)
+Sleft ol spkl travel 0 CONTACT
+Sright orr spkr travel 0 CONTACT
+Rload spkl 0 8
+Rright spkr 0 8
+.options method=gear reltol=1e-4
+.end
