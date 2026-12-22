@@ -1,0 +1,49 @@
+NS01 ideal supply AC proxy - no clipping, thermal or noise prediction
+Vsig src 0 AC 1
+RsourceL src il 100
+RsourceR src ir 100
+C11 il 0 68p
+C10 ir 0 68p
+C14 tip il 4.7u
+C15 ring ir 4.7u
+R1 tip 0 10k
+R2 ring 0 10k
+R3 fl kl 10k
+R4 fr kr 10k
+C16 kl 0 4.7u
+C17 kr 0 4.7u
+R5 fl al 10k
+R6 fr ar 10k
+C19 fl al 68p
+C20 fr ar 68p
+X1a tip fl al amp
+X1b ring fr ar amp
+Rleak dead 0 1G
+C23 al p1 4.7u
+C25 al p2 4.7u
+C24 ar p3 4.7u
+C26 ar p4 4.7u
+R8 p1 0 10k
+R10 p2 0 10k
+R9 p3 0 10k
+R11 p4 0 10k
+X2a p1 o1 o1 amp
+X2b p2 o2 o2 amp
+X3a p3 o3 o3 amp
+X3b p4 o4 o4 amp
+R12 o1 lo 1
+R14 o2 lo 1
+R13 o3 ro 1
+R15 o4 ro 1
+Rtl lo 0 32
+Rtr ro 0 32
+Ctl lo 0 100p
+Ctr ro 0 100p
+.subckt amp pos neg out
+Eol drv 0 pos neg 100k
+Ra drv pole 1k
+Ca pole 0 994.718n
+Ebuf buf 0 pole 0 1
+Rout buf out 10
+.ends amp
+.end

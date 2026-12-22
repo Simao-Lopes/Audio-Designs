@@ -1,0 +1,8 @@
+Isolated DC continuity test only - substitute regulator outputs
+Vplus vp 0 5
+Vminus vn 0 -5
+C21 vp p 2.2u
+C22 vn n 2.2u
+Rp p 0 1k
+Rn n 0 1k
+.end
