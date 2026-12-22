@@ -1,0 +1,593 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-22T09:28:46",
+    "ignored_checks": [
+        {
+            "description": "Global label only appears once in the schematic",
+            "key": "single_global_label"
+        },
+        {
+            "description": "Four connection points are joined together",
+            "key": "four_way_junction"
+        },
+        {
+            "description": "SPICE model issue",
+            "key": "simulation_model_issue"
+        },
+        {
+            "description": "Assigned footprint doesn't match footprint filters",
+            "key": "footprint_filter"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.8",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/547292c8-9d8e-4de9-980f-aac6982062ab",
+            "violations": [
+                {
+                    "description": "Symbol 'Conn_01x01_Male' not found in symbol library 'Connector'",
+                    "items": [
+                        {
+                            "description": "Symbol J7 [Conn_01x01_Male]",
+                            "pos": {
+                                "x": 31.75,
+                                "y": 45.72
+                            },
+                            "uuid": "da3838da-7a63-4ddc-9dbc-2c08f45cfcf6"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "Symbol 'TIP41' doesn't match copy in library 'Transistor_BJT'",
+                    "items": [
+                        {
+                            "description": "Symbol Q11 [TIP41]",
+                            "pos": {
+                                "x": 31.75,
+                                "y": 152.4
+                            },
+                            "uuid": "9888b63f-b7ce-495e-ae90-a88fabc5df0b"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'TIP41' doesn't match copy in library 'Transistor_BJT'",
+                    "items": [
+                        {
+                            "description": "Symbol Q14 [TIP41]",
+                            "pos": {
+                                "x": 31.75,
+                                "y": 232.41
+                            },
+                            "uuid": "a8a181be-3924-4b21-ab89-8ddee42ca24c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C_Small' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C17 [C_Small]",
+                            "pos": {
+                                "x": 31.75,
+                                "y": 259.08
+                            },
+                            "uuid": "76920562-8876-49b7-a6dd-3fe8f7574eb9"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'Conn_01x01_Male' not found in symbol library 'Connector'",
+                    "items": [
+                        {
+                            "description": "Symbol J8 [Conn_01x01_Male]",
+                            "pos": {
+                                "x": 69.85,
+                                "y": 45.72
+                            },
+                            "uuid": "883e5efe-b80f-4cf6-ae0e-c136e6174069"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "Symbol 'C_Small' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C16 [C_Small]",
+                            "pos": {
+                                "x": 69.85,
+                                "y": 259.08
+                            },
+                            "uuid": "9a426bea-560e-4541-bb13-ba291eea7608"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'Conn_01x01_Male' not found in symbol library 'Connector'",
+                    "items": [
+                        {
+                            "description": "Symbol J9 [Conn_01x01_Male]",
+                            "pos": {
+                                "x": 107.95,
+                                "y": 45.72
+                            },
+                            "uuid": "f51f012f-b421-4c9c-b7a4-334fb88f5971"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "Symbol 'C_Small' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C10 [C_Small]",
+                            "pos": {
+                                "x": 107.95,
+                                "y": 99.06
+                            },
+                            "uuid": "705171ef-3b59-46ad-815c-c2c24039ef0c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'TIP42' doesn't match copy in library 'Transistor_BJT'",
+                    "items": [
+                        {
+                            "description": "Symbol Q12 [TIP42]",
+                            "pos": {
+                                "x": 107.95,
+                                "y": 152.4
+                            },
+                            "uuid": "c480f75a-29ee-4f29-a706-f5ba51d0478c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C_Small' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C9 [C_Small]",
+                            "pos": {
+                                "x": 107.95,
+                                "y": 179.07
+                            },
+                            "uuid": "13b57bcd-28ff-4a33-8e98-dd627e113ed3"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'TIP42' doesn't match copy in library 'Transistor_BJT'",
+                    "items": [
+                        {
+                            "description": "Symbol Q13 [TIP42]",
+                            "pos": {
+                                "x": 107.95,
+                                "y": 232.41
+                            },
+                            "uuid": "2400f42b-0fe0-4ad1-8d41-dd1436ae6220"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol '1N4149' doesn't match copy in library 'Diode'",
+                    "items": [
+                        {
+                            "description": "Symbol D2 [1N4149]",
+                            "pos": {
+                                "x": 146.05,
+                                "y": 125.73
+                            },
+                            "uuid": "31adf916-0dc2-4429-b8d5-d84138ce5bb6"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol '1N4149' doesn't match copy in library 'Diode'",
+                    "items": [
+                        {
+                            "description": "Symbol D7 [1N4149]",
+                            "pos": {
+                                "x": 146.05,
+                                "y": 205.74
+                            },
+                            "uuid": "eecc8fec-7e92-4518-8768-ebaf73f1e191"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C_Small' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C24 [C_Small]",
+                            "pos": {
+                                "x": 146.05,
+                                "y": 259.08
+                            },
+                            "uuid": "3ce601af-add1-4433-9020-eebeffa5aa39"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'BC556' doesn't match copy in library 'Transistor_BJT'",
+                    "items": [
+                        {
+                            "description": "Symbol Q1 [BC556]",
+                            "pos": {
+                                "x": 184.15,
+                                "y": 99.06
+                            },
+                            "uuid": "6c0dc3d0-8404-4295-a315-a944332d69df"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol '1N4149' doesn't match copy in library 'Diode'",
+                    "items": [
+                        {
+                            "description": "Symbol D3 [1N4149]",
+                            "pos": {
+                                "x": 184.15,
+                                "y": 125.73
+                            },
+                            "uuid": "fcfb1d46-a73a-4fb3-9006-a041394ca263"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'BC556' doesn't match copy in library 'Transistor_BJT'",
+                    "items": [
+                        {
+                            "description": "Symbol Q2 [BC556]",
+                            "pos": {
+                                "x": 184.15,
+                                "y": 179.07
+                            },
+                            "uuid": "86162c89-ee85-4ee7-81c4-143e79adb716"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol '1N4149' doesn't match copy in library 'Diode'",
+                    "items": [
+                        {
+                            "description": "Symbol D6 [1N4149]",
+                            "pos": {
+                                "x": 184.15,
+                                "y": 205.74
+                            },
+                            "uuid": "58a4e1ef-9a34-418f-87b3-b4cd4859983a"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'BC556' doesn't match copy in library 'Transistor_BJT'",
+                    "items": [
+                        {
+                            "description": "Symbol Q3 [BC556]",
+                            "pos": {
+                                "x": 222.25,
+                                "y": 99.06
+                            },
+                            "uuid": "a7ea2c59-15e4-40e0-a823-383485038efc"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol '1N4149' doesn't match copy in library 'Diode'",
+                    "items": [
+                        {
+                            "description": "Symbol D4 [1N4149]",
+                            "pos": {
+                                "x": 222.25,
+                                "y": 125.73
+                            },
+                            "uuid": "d9a87816-d4ed-45ab-8bda-7d8398577e1c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'BC556' doesn't match copy in library 'Transistor_BJT'",
+                    "items": [
+                        {
+                            "description": "Symbol Q4 [BC556]",
+                            "pos": {
+                                "x": 222.25,
+                                "y": 179.07
+                            },
+                            "uuid": "d4c3d54a-92fc-41e6-99b6-eac9c9cb4b1a"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol '1N4149' doesn't match copy in library 'Diode'",
+                    "items": [
+                        {
+                            "description": "Symbol D5 [1N4149]",
+                            "pos": {
+                                "x": 222.25,
+                                "y": 205.74
+                            },
+                            "uuid": "302be4f6-a30f-490f-b75e-76f201dff379"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C_Small' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C25 [C_Small]",
+                            "pos": {
+                                "x": 222.25,
+                                "y": 259.08
+                            },
+                            "uuid": "0a1fc1db-11a4-4235-b2cd-0dfc1d694a71"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C_Small' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C22 [C_Small]",
+                            "pos": {
+                                "x": 260.35,
+                                "y": 152.4
+                            },
+                            "uuid": "a9c7ac02-dd57-41d9-a418-32ee8af4b57b"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C_Small' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C23 [C_Small]",
+                            "pos": {
+                                "x": 260.35,
+                                "y": 232.41
+                            },
+                            "uuid": "7a76c2e1-292a-4837-a422-6ceadd2a34c1"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'BC546' doesn't match copy in library 'Transistor_BJT'",
+                    "items": [
+                        {
+                            "description": "Symbol Q7 [BC546]",
+                            "pos": {
+                                "x": 298.45,
+                                "y": 125.73
+                            },
+                            "uuid": "71c0ed62-57d1-4aff-ac71-1e2c762d7b56"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C_Small' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C12 [C_Small]",
+                            "pos": {
+                                "x": 298.45,
+                                "y": 152.4
+                            },
+                            "uuid": "04dc3a07-489b-497f-9347-25e8ae99b11d"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'BC546' doesn't match copy in library 'Transistor_BJT'",
+                    "items": [
+                        {
+                            "description": "Symbol Q10 [BC546]",
+                            "pos": {
+                                "x": 298.45,
+                                "y": 205.74
+                            },
+                            "uuid": "aa5e8e54-9cb9-4a55-a865-bfc0833098af"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C_Small' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C13 [C_Small]",
+                            "pos": {
+                                "x": 298.45,
+                                "y": 232.41
+                            },
+                            "uuid": "61fa9fce-b5e4-4b26-b7f1-a5fe2b931c03"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'D_Zener' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol D1 [D_Zener]",
+                            "pos": {
+                                "x": 336.55,
+                                "y": 45.72
+                            },
+                            "uuid": "7b3682db-09e9-44ac-921a-6f19a721007b"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'BC546' doesn't match copy in library 'Transistor_BJT'",
+                    "items": [
+                        {
+                            "description": "Symbol Q5 [BC546]",
+                            "pos": {
+                                "x": 336.55,
+                                "y": 99.06
+                            },
+                            "uuid": "b7ab05ef-0746-48db-89a0-bf847b5b6569"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'BC556' doesn't match copy in library 'Transistor_BJT'",
+                    "items": [
+                        {
+                            "description": "Symbol Q8 [BC556]",
+                            "pos": {
+                                "x": 336.55,
+                                "y": 125.73
+                            },
+                            "uuid": "df5dc248-9b02-4b67-8d39-9a2f176288fb"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'BC546' doesn't match copy in library 'Transistor_BJT'",
+                    "items": [
+                        {
+                            "description": "Symbol Q6 [BC546]",
+                            "pos": {
+                                "x": 336.55,
+                                "y": 179.07
+                            },
+                            "uuid": "1d468182-1475-41ec-9669-443132fc73f6"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'BC556' doesn't match copy in library 'Transistor_BJT'",
+                    "items": [
+                        {
+                            "description": "Symbol Q9 [BC556]",
+                            "pos": {
+                                "x": 336.55,
+                                "y": 205.74
+                            },
+                            "uuid": "5b29fae1-7e5c-4fd7-821e-833b2f6e28e1"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'R_Potentiometer_Dual' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol RV1 [R_Potentiometer_Dual]",
+                            "pos": {
+                                "x": 354.33,
+                                "y": 72.39
+                            },
+                            "uuid": "ddd86438-e834-4053-b0a0-00dc924908d2"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C_Small' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C18 [C_Small]",
+                            "pos": {
+                                "x": 374.65,
+                                "y": 99.06
+                            },
+                            "uuid": "9b802831-a75c-463b-a97c-03771cc41faa"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C_Small' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C19 [C_Small]",
+                            "pos": {
+                                "x": 374.65,
+                                "y": 179.07
+                            },
+                            "uuid": "e950c2f7-8380-43c1-886e-75628632154c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                }
+            ]
+        }
+    ],
+    "source": "LynxZ-R02.kicad_sch"
+}

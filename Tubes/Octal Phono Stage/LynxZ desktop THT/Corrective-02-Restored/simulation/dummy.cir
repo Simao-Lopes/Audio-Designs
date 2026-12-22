@@ -1,0 +1,11 @@
+Isolated filtered rails, dummy current loads only
+Vpos vp 0 24
+Vneg vn 0 -24
+R24 vp fp 82
+R25 vn fn 82
+C15 fp 0 220u
+C11 0 fn 220u
+Ip fp 0 10m
+In 0 fn 10m
+.op
+.end
