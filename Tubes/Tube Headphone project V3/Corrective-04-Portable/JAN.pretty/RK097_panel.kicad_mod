@@ -1,0 +1,380 @@
+(footprint "RK097_panel"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "1210, Dual Pot, Horizontal, Alps RK097 Dual,  https://tech.alpsalpine.com/prod/e/pdf/potentiometer/rotarypotentiometers/rk097/rk097.pdf")
+	(tags "Potentiometer horizontal Alps RK097 Dual")
+	(property "Reference" "REF**"
+		(at 0 8.5 180)
+		(layer "F.SilkS")
+		(uuid "faad24b3-20df-4d61-826e-80e99e718f5a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Potentiometer_Alps_RK097_Dual_Horizontal"
+		(at -10.5 -4.1 180)
+		(layer "F.Fab")
+		(uuid "b3056224-da4a-4736-b92f-d650b6440714")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "81da482a-fc09-486a-9640-2533e56d12ae")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "19d6d3ee-4e52-43ab-b87c-f36f5f213f59")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -25.1 5.62)
+		(end -25.1 -0.6)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "Dwgs.User")
+		(uuid "8945fa34-48c7-4450-9347-32eef2030d2e")
+	)
+	(fp_line
+		(start -12.12 -0.62)
+		(end -25.1 -0.62)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "Dwgs.User")
+		(uuid "1f54338f-1c08-4bba-9c89-f358a6cfb690")
+	)
+	(fp_line
+		(start -12.12 5.62)
+		(end -25.1 5.62)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "Dwgs.User")
+		(uuid "a6d509ff-1d8a-4350-8413-aa48b8449f4c")
+	)
+	(fp_line
+		(start -12.12 6.12)
+		(end -12.12 -1.12)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "Dwgs.User")
+		(uuid "53c3c089-2b5e-4671-9647-42a2c0b1deea")
+	)
+	(fp_line
+		(start -5.12 -1.12)
+		(end -12.12 -1.12)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "Dwgs.User")
+		(uuid "89691bc6-8472-4b35-aad3-b04fcde9d6f5")
+	)
+	(fp_line
+		(start -5.12 6.12)
+		(end -12.12 6.12)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "Dwgs.User")
+		(uuid "920374ec-8406-439e-b6ea-da99f1bed09a")
+	)
+	(fp_line
+		(start -5.12 7.37)
+		(end -5.12 -2.37)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "Dwgs.User")
+		(uuid "536a95b9-ceaf-4c41-b4b1-766434b514e2")
+	)
+	(fp_line
+		(start -5 -2.7)
+		(end -5 7.7)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "Dwgs.User")
+		(uuid "854cd19d-7ba5-4e51-a849-2cab627dcc25")
+	)
+	(fp_line
+		(start 4.671 -2.37)
+		(end -5.12 -2.37)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "Dwgs.User")
+		(uuid "ccf8d694-d5bf-4dab-929f-10a22f9236f3")
+	)
+	(fp_line
+		(start 4.671 7.37)
+		(end -5.12 7.37)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "Dwgs.User")
+		(uuid "fccce4de-608f-480b-8f54-ccc539cfaade")
+	)
+	(fp_line
+		(start 4.671 7.37)
+		(end 4.671 -2.37)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "Dwgs.User")
+		(uuid "422c1dc3-624b-4261-b9ef-769ce11fdb63")
+	)
+	(fp_line
+		(start -25.25 -2.5)
+		(end -25.25 7.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "63c26641-6c57-45b2-9edb-75cc71a4b0e7")
+	)
+	(fp_line
+		(start -25.25 7.5)
+		(end 4.8 7.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "450549ef-463d-4226-ad9d-2c0df0776b47")
+	)
+	(fp_line
+		(start 4.8 -2.5)
+		(end -25.25 -2.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "f4df3b62-2708-4273-baee-49807019b226")
+	)
+	(fp_line
+		(start 4.8 7.5)
+		(end 4.8 -2.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "7ff11756-f1d0-43f0-9c8f-eaa01b43627e")
+	)
+	(fp_line
+		(start -25 -0.5)
+		(end -25 5.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "4e59d4ec-40e4-467c-b081-afa0e0bed862")
+	)
+	(fp_line
+		(start -25 5.5)
+		(end -12 5.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "53ed7af5-d424-42f1-bce3-4a5c7f496852")
+	)
+	(fp_line
+		(start -12 -1)
+		(end -12 6)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "f786e81a-0f5c-4279-87f9-e05cbda088d4")
+	)
+	(fp_line
+		(start -12 -0.5)
+		(end -25 -0.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "cda3a555-cf2f-4aa0-bf33-e8e69b88cb23")
+	)
+	(fp_line
+		(start -12 6)
+		(end -5 6)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "ead7a20b-9056-4ba7-a659-d8331e3eb4b2")
+	)
+	(fp_line
+		(start -5 -2.25)
+		(end -5 7.25)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "87441019-d9f5-406f-8bf0-cbdc01b2a5b1")
+	)
+	(fp_line
+		(start -5 -1)
+		(end -12 -1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "182e9d74-b298-4718-b585-02d92ac7b861")
+	)
+	(fp_line
+		(start -5 7.25)
+		(end 4.55 7.25)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "efa4752d-aae5-42c0-8c6c-6c32d62e337e")
+	)
+	(fp_line
+		(start 4.55 -2.25)
+		(end -5 -2.25)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "3263dc10-661d-49bc-bd1a-4cf9c0e02409")
+	)
+	(fp_line
+		(start 4.55 7.25)
+		(end 4.55 -2.25)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "0e836b49-580c-41c1-ac14-07f67b798099")
+	)
+	(fp_text user "${REFERENCE}"
+		(at -0.225 2.5 180)
+		(layer "F.Fab")
+		(uuid "3de3f9bd-41d3-43d4-bd30-132e55935186")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole roundrect
+		(at 0 0 180)
+		(size 1.8 1.8)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.25)
+		(uuid "5bbf7e94-2649-4eb3-b9cd-08731a6aae39")
+	)
+	(pad "2" thru_hole circle
+		(at 0 2.5 180)
+		(size 1.8 1.8)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "e064eb26-99b2-450c-b4bb-45d3c2c4c1b6")
+	)
+	(pad "3" thru_hole circle
+		(at 0 5 180)
+		(size 1.8 1.8)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "ba6bd70b-b186-4fce-a938-d986825043fb")
+	)
+	(pad "4" thru_hole circle
+		(at 2.5 0 180)
+		(size 1.8 1.8)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "397ba774-5859-42a8-9d30-c476261366f8")
+	)
+	(pad "5" thru_hole circle
+		(at 2.5 2.5 180)
+		(size 1.8 1.8)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "6c836238-8de9-4528-a78b-87901038814b")
+	)
+	(pad "6" thru_hole circle
+		(at 2.5 5 180)
+		(size 1.8 1.8)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "bfd3818f-97b6-45ab-8282-4f2004903d05")
+	)
+	(embedded_fonts no)
+	(model "${KICAD10_3DMODEL_DIR}/Potentiometer_THT.3dshapes/Potentiometer_Alps_RK097_Dual_Horizontal.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

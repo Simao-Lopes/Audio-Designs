@@ -1,0 +1,1 @@
+(fp_lib_table (lib (name "JAN")(type "KiCad")(uri "${KIPRJMOD}/JAN.pretty")(options "")(descr "V3 tube")))

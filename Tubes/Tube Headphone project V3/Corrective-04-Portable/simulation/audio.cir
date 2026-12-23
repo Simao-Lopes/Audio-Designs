@@ -1,0 +1,90 @@
+JAN V3 R04  /  audio model; zero is simulation datum only
+Vret g 0 -6
+Vboost raw g 12
+Rcoil raw g 1315
+Vsys vin g 3.7
+Vh hot g 1.8
+R11 raw av 4.7
+C10 av g 220u
+
+R7 av mid 10k
+R8 mid g 10k
+C9 mid g 220u
+.include desktop.inc
+Vil inl g dc 0 ac 1 sin(0 0 1000)
+Rsl inl tipl 100
+Cinl tipl wl 4.7u
+Rvl wl g 10k
+Rgl wl gridl 10k
+Rnegl lo gridl 68k
+Cgl gridl g 10p
+Cshl pl g 22p
+Rhl hot kl 125
+Rkl kl g 56
+Rfl raw bl 1k
+Cfl bl g 100u
+Ral bl pl 68k
+Btl pl kl I={2.85u*1*max(0,V(pl,kl)+7*V(gridl,kl)-2)^1.8}
+Cpl pl g 15p
+Ccl pl sigl 1u
+Rbl sigl mid 330k
+Cbl av g 100n
+Xla sigl fbla av g la OPA168x
+Cfbla la fbla 100p
+Rfbla la fbla 2k
+Rlowla fbla flla 1k
+Clowla flla g 100u
+Rla la l 2.2
+Xlb sigl fblb av g lb OPA168x
+Cfblb lb fblb 100p
+Rfblb lb fblb 2k
+Rlowlb fblb fllb 1k
+Clowlb fllb g 100u
+Rlb lb l 2.2
+Cl l lo 1500u
+Rpickl lo snsl 1Meg
+Rbiasl vin snsl 1Meg
+Cdetl snsl g 220n
+Rcontactl lo hpl 0.1
+Rl hpl g 32
+Cleadl hpl g 1000p
+Rbleedl lo g 10k
+Vir inr g dc 0 ac 1 sin(0 0 1000)
+Rsr inr tipr 100
+Cinr tipr wr 4.7u
+Rvr wr g 10k
+Rgr wr gridr 10k
+Rnegr ro gridr 68k
+Cgr gridr g 10p
+Cshr pr g 22p
+Rhr hot kr 125
+Rkr kr g 56
+Rfr raw br 1k
+Cfr br g 100u
+Rar br pr 68k
+Btr pr kr I={2.85u*1*max(0,V(pr,kr)+7*V(gridr,kr)-2)^1.8}
+Cpr pr g 15p
+Ccr pr sigr 1u
+Rbr sigr mid 330k
+Cbr av g 100n
+Xra sigr fbra av g ra OPA168x
+Cfbra ra fbra 100p
+Rfbra ra fbra 2k
+Rlowra fbra flra 1k
+Clowra flra g 100u
+Rra ra r 2.2
+Xrb sigr fbrb av g rb OPA168x
+Cfbrb rb fbrb 100p
+Rfbrb rb fbrb 2k
+Rlowrb fbrb flrb 1k
+Clowrb flrb g 100u
+Rrb rb r 2.2
+Cr r ro 1500u
+Rpickr ro snsr 1Meg
+Rbiasr vin snsr 1Meg
+Cdetr snsr g 220n
+Rcontactr ro hpr 0.1
+Rr hpr g 32
+Cleadr hpr g 1000p
+Rbleedr ro g 10k
+.end
