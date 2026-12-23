@@ -1,0 +1,2990 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>JAN6418-R03.kicad_sch</source>
+    <date>2026-12-23T07:37:51</date>
+    <tool>Eeschema 10.0.8</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>JAN6418 / portable stereo</title>
+        <company/>
+        <rev>03 HOLD</rev>
+        <date/>
+        <source>JAN6418-R03.kicad_sch</source>
+        <comment number="1" value="Circuit evaluation only. Not a manufacturing release."/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="C3">
+      <value>4.7u</value>
+      <footprint>Capacitor_SMD:C_1206_3216Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="C" description=""/>
+      <property name="Sheetname" value="JAN6418-R03"/>
+      <property name="Sheetfile" value="JAN6418-R03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>aca6bed8-e17e-4fd8-926a-aed53cb9730c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C5">
+      <value>100u</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="CP" description=""/>
+      <property name="Sheetname" value="JAN6418-R03"/>
+      <property name="Sheetfile" value="JAN6418-R03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c661f46b-0c9d-4f71-b770-f883204d8ac3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C6">
+      <value>4.7u</value>
+      <footprint>Capacitor_SMD:C_1206_3216Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="C" description=""/>
+      <property name="Sheetname" value="JAN6418-R03"/>
+      <property name="Sheetfile" value="JAN6418-R03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f551254a-7513-4f24-956a-43dad25b1918</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C7">
+      <value>1u</value>
+      <footprint>Capacitor_SMD:C_1206_3216Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="C" description=""/>
+      <property name="Sheetname" value="JAN6418-R03"/>
+      <property name="Sheetfile" value="JAN6418-R03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0c74f3da-4c1c-49f3-926f-6ba0f697d0ed</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C8">
+      <value>1u</value>
+      <footprint>Capacitor_SMD:C_1206_3216Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="C" description=""/>
+      <property name="Sheetname" value="JAN6418-R03"/>
+      <property name="Sheetfile" value="JAN6418-R03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>81aff46b-8d29-4cae-8d49-bac62c079ec7</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C9">
+      <value>220u</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="CP" description=""/>
+      <property name="Sheetname" value="JAN6418-R03"/>
+      <property name="Sheetfile" value="JAN6418-R03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>358e3e6d-bf3b-4dd7-85fd-2828b7c0520b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C10">
+      <value>220u</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="CP" description=""/>
+      <property name="Sheetname" value="JAN6418-R03"/>
+      <property name="Sheetfile" value="JAN6418-R03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9147f589-a5aa-436b-a4d8-9672fd07a812</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C11">
+      <value>1500u</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="CP" description=""/>
+      <property name="Sheetname" value="JAN6418-R03"/>
+      <property name="Sheetfile" value="JAN6418-R03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6594cb18-0afa-4738-b3ba-3c913ab3d056</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C12">
+      <value>1500u</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="CP" description=""/>
+      <property name="Sheetname" value="JAN6418-R03"/>
+      <property name="Sheetfile" value="JAN6418-R03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>bb0095ab-b8aa-4608-988e-c03fff7baded</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C15">
+      <value>100u</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="CP" description=""/>
+      <property name="Sheetname" value="JAN6418-R03"/>
+      <property name="Sheetfile" value="JAN6418-R03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a01b1ac5-9658-48af-9e24-44b26d4ec73e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C20">
+      <value>2.2u</value>
+      <footprint>Capacitor_SMD:C_1206_3216Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="C" description=""/>
+      <property name="Sheetname" value="JAN6418-R03"/>
+      <property name="Sheetfile" value="JAN6418-R03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2d8724cc-da31-4a12-9082-18b426aa3c02</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C21">
+      <value>10u</value>
+      <footprint>Capacitor_SMD:C_1206_3216Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="C" description=""/>
+      <property name="Sheetname" value="JAN6418-R03"/>
+      <property name="Sheetfile" value="JAN6418-R03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>02046798-d7c5-46c8-8309-3e93e1112fe8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C22">
+      <value>10u</value>
+      <footprint>Capacitor_SMD:C_1206_3216Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="C" description=""/>
+      <property name="Sheetname" value="JAN6418-R03"/>
+      <property name="Sheetfile" value="JAN6418-R03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>eda6d6b1-2575-41cc-af5e-be3662dc9fa6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C23">
+      <value>10u</value>
+      <footprint>Capacitor_SMD:C_1206_3216Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="C" description=""/>
+      <property name="Sheetname" value="JAN6418-R03"/>
+      <property name="Sheetfile" value="JAN6418-R03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>15aa1b20-6a73-4774-b811-6dcd2b1e9556</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C24">
+      <value>10u</value>
+      <footprint>Capacitor_SMD:C_1206_3216Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="C" description=""/>
+      <property name="Sheetname" value="JAN6418-R03"/>
+      <property name="Sheetfile" value="JAN6418-R03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8df45fc3-8d19-4a6e-8bb3-f4391f5a7f17</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C25">
+      <value>10u</value>
+      <footprint>Capacitor_SMD:C_1206_3216Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="C" description=""/>
+      <property name="Sheetname" value="JAN6418-R03"/>
+      <property name="Sheetfile" value="JAN6418-R03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a13695d0-11d4-45be-9c40-eaadabc96b9c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C26">
+      <value>1u</value>
+      <footprint>Capacitor_SMD:C_1206_3216Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="C" description=""/>
+      <property name="Sheetname" value="JAN6418-R03"/>
+      <property name="Sheetfile" value="JAN6418-R03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8bfec76b-6521-40ab-ad57-146bc5a0d803</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C27">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="C" description=""/>
+      <property name="Sheetname" value="JAN6418-R03"/>
+      <property name="Sheetfile" value="JAN6418-R03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>cb93d82d-8d36-4b40-a32d-bee2d1886924</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C28">
+      <value>1n6</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="C" description=""/>
+      <property name="Sheetname" value="JAN6418-R03"/>
+      <property name="Sheetfile" value="JAN6418-R03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>480c0014-6e02-4494-848c-908820f53201</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C29">
+      <value>1u</value>
+      <footprint>Capacitor_SMD:C_1206_3216Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="C" description=""/>
+      <property name="Sheetname" value="JAN6418-R03"/>
+      <property name="Sheetfile" value="JAN6418-R03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>32d0f5b1-94cb-4d4a-98ee-de4bf927b3c6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C30">
+      <value>4.7u</value>
+      <footprint>Capacitor_SMD:C_1206_3216Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="C" description=""/>
+      <property name="Sheetname" value="JAN6418-R03"/>
+      <property name="Sheetfile" value="JAN6418-R03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a5ef94c7-db92-4a96-81bf-7ac5d02a5045</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C31">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="C" description=""/>
+      <property name="Sheetname" value="JAN6418-R03"/>
+      <property name="Sheetfile" value="JAN6418-R03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>973fa0d5-e6db-44cb-a96e-9bdefe856319</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C32">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="C" description=""/>
+      <property name="Sheetname" value="JAN6418-R03"/>
+      <property name="Sheetfile" value="JAN6418-R03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>270e82c2-0c2b-4808-9164-17755c25e1d8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C34">
+      <value>22p</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="C" description=""/>
+      <property name="Sheetname" value="JAN6418-R03"/>
+      <property name="Sheetfile" value="JAN6418-R03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>70024999-675c-4a72-b924-5666ff2121d6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C35">
+      <value>22p</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="C" description=""/>
+      <property name="Sheetname" value="JAN6418-R03"/>
+      <property name="Sheetfile" value="JAN6418-R03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b2dfd679-6744-47b3-99da-c002d598bcfd</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C40">
+      <value>100u</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="CP" description=""/>
+      <property name="Sheetname" value="JAN6418-R03"/>
+      <property name="Sheetfile" value="JAN6418-R03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>364fcae2-e53e-4f1a-bc6e-7d954922cd66</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C41">
+      <value>100u</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="CP" description=""/>
+      <property name="Sheetname" value="JAN6418-R03"/>
+      <property name="Sheetfile" value="JAN6418-R03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>29dd5703-14a7-4b22-9862-680c9a734ce9</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C42">
+      <value>100u</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="CP" description=""/>
+      <property name="Sheetname" value="JAN6418-R03"/>
+      <property name="Sheetfile" value="JAN6418-R03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f7211646-a386-4cf2-aeb6-ab016b471ea7</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C43">
+      <value>100u</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="CP" description=""/>
+      <property name="Sheetname" value="JAN6418-R03"/>
+      <property name="Sheetfile" value="JAN6418-R03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8719764d-a59e-4d70-a1b0-5644175983e3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C50">
+      <value>100p</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="C" description=""/>
+      <property name="Sheetname" value="JAN6418-R03"/>
+      <property name="Sheetfile" value="JAN6418-R03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b07c5134-c713-4f2f-b46c-c0bf585ab506</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C51">
+      <value>100p</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="C" description=""/>
+      <property name="Sheetname" value="JAN6418-R03"/>
+      <property name="Sheetfile" value="JAN6418-R03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d51e8e8e-df15-4e17-b1c8-d19f83624e37</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C52">
+      <value>100p</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="C" description=""/>
+      <property name="Sheetname" value="JAN6418-R03"/>
+      <property name="Sheetfile" value="JAN6418-R03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f9b6a2ac-40fb-4221-bcea-4fab23825fe8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C53">
+      <value>100p</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="C" description=""/>
+      <property name="Sheetname" value="JAN6418-R03"/>
+      <property name="Sheetfile" value="JAN6418-R03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>aad2c2fe-8001-4dbe-969e-485ade3723e6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D1">
+      <value>PMEG2010AEH</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="Schottky" description=""/>
+      <property name="Sheetname" value="JAN6418-R03"/>
+      <property name="Sheetfile" value="JAN6418-R03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>010eb7a4-9ec8-4e13-b84e-d32c0c7ee341</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D2">
+      <value>Charge</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="LED" description=""/>
+      <property name="Sheetname" value="JAN6418-R03"/>
+      <property name="Sheetfile" value="JAN6418-R03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>dab49159-6259-4270-aea4-73c9f3a1edd5</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J1">
+      <value>TRS input</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="Jack" description=""/>
+      <property name="Sheetname" value="JAN6418-R03"/>
+      <property name="Sheetfile" value="JAN6418-R03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d010960f-bd48-4fb3-b780-df83dfadad61</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="T"/>
+            <pin num="R"/>
+            <pin num="S"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J2">
+      <value>TRS output</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="Jack" description=""/>
+      <property name="Sheetname" value="JAN6418-R03"/>
+      <property name="Sheetfile" value="JAN6418-R03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b290d4d3-68ed-488f-b295-d209b128b1a2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="T"/>
+            <pin num="R"/>
+            <pin num="S"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J3">
+      <value>USB4105</value>
+      <footprint>Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal</footprint>
+      <fields>
+        <field name="Footprint">Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="USB_C" description=""/>
+      <property name="Sheetname" value="JAN6418-R03"/>
+      <property name="Sheetfile" value="JAN6418-R03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6c027ad1-259d-4b4a-b3c9-06fc9a6c3904</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="A1"/>
+            <pin num="A4"/>
+            <pin num="A5"/>
+            <pin num="A6"/>
+            <pin num="A7"/>
+            <pin num="A8"/>
+            <pin num="A9"/>
+            <pin num="A12"/>
+            <pin num="B1"/>
+            <pin num="B4"/>
+            <pin num="B5"/>
+            <pin num="B6"/>
+            <pin num="B7"/>
+            <pin num="B8"/>
+            <pin num="B9"/>
+            <pin num="B12"/>
+            <pin num="SH"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J4">
+      <value>1S + NTC</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="Pack" description=""/>
+      <property name="Sheetname" value="JAN6418-R03"/>
+      <property name="Sheetfile" value="JAN6418-R03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>adab7922-0205-4eca-8201-24f3266bbb3e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="L1">
+      <value>3.3uH</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="L" description=""/>
+      <property name="Sheetname" value="JAN6418-R03"/>
+      <property name="Sheetfile" value="JAN6418-R03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0a246a27-48c2-49b1-9d53-2454d5350c88</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R2">
+      <value>68k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="R" description=""/>
+      <property name="Sheetname" value="JAN6418-R03"/>
+      <property name="Sheetfile" value="JAN6418-R03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a84a7f2e-c25f-4902-9951-db4b162256fa</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R3">
+      <value>68k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="R" description=""/>
+      <property name="Sheetname" value="JAN6418-R03"/>
+      <property name="Sheetfile" value="JAN6418-R03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5d5e87ec-f83c-4ca0-a1b8-401cc6c4628e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R4">
+      <value>1k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="R" description=""/>
+      <property name="Sheetname" value="JAN6418-R03"/>
+      <property name="Sheetfile" value="JAN6418-R03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>476ca43f-17c9-4972-843a-6723733c63fb</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R5">
+      <value>330k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="R" description=""/>
+      <property name="Sheetname" value="JAN6418-R03"/>
+      <property name="Sheetfile" value="JAN6418-R03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0ae38120-2689-4aaf-846b-9bc04778847a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R6">
+      <value>330k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="R" description=""/>
+      <property name="Sheetname" value="JAN6418-R03"/>
+      <property name="Sheetfile" value="JAN6418-R03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c1a3c55e-ed35-4211-be58-f4a562a2f61b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R7">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="R" description=""/>
+      <property name="Sheetname" value="JAN6418-R03"/>
+      <property name="Sheetfile" value="JAN6418-R03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4f870df0-223b-4144-a878-231529955591</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R8">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="R" description=""/>
+      <property name="Sheetname" value="JAN6418-R03"/>
+      <property name="Sheetfile" value="JAN6418-R03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0c1ed8ce-3701-4d3a-8961-98fc4d434af7</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R11">
+      <value>4R7</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="R" description=""/>
+      <property name="Sheetname" value="JAN6418-R03"/>
+      <property name="Sheetfile" value="JAN6418-R03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a545b5a3-0b28-458f-9d36-5f764322b9b9</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R12">
+      <value>158k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="R" description=""/>
+      <property name="Sheetname" value="JAN6418-R03"/>
+      <property name="Sheetfile" value="JAN6418-R03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1227e70b-c085-42c8-93a8-22ced5364545</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R13">
+      <value>18k2</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="R" description=""/>
+      <property name="Sheetname" value="JAN6418-R03"/>
+      <property name="Sheetfile" value="JAN6418-R03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8a054057-753a-49ef-b6dd-712e209895ff</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R14">
+      <value>1k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="R" description=""/>
+      <property name="Sheetname" value="JAN6418-R03"/>
+      <property name="Sheetfile" value="JAN6418-R03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>93d10b4e-cc93-4993-96e3-da403354ed6d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R15">
+      <value>2R2</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="R" description=""/>
+      <property name="Sheetname" value="JAN6418-R03"/>
+      <property name="Sheetfile" value="JAN6418-R03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4282c500-630e-4fad-9cfe-85e6571680df</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R16">
+      <value>2R2</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="R" description=""/>
+      <property name="Sheetname" value="JAN6418-R03"/>
+      <property name="Sheetfile" value="JAN6418-R03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0b019a6a-8ec8-47e3-b5c6-5763731446df</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R17">
+      <value>2R2</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="R" description=""/>
+      <property name="Sheetname" value="JAN6418-R03"/>
+      <property name="Sheetfile" value="JAN6418-R03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>49e7a4c5-8db5-4e83-8a76-03cca4fe5d0e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R18">
+      <value>2R2</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="R" description=""/>
+      <property name="Sheetname" value="JAN6418-R03"/>
+      <property name="Sheetfile" value="JAN6418-R03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5921fd68-96f8-4a5d-a3dc-7193f9027ff6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R20">
+      <value>5k1</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="R" description=""/>
+      <property name="Sheetname" value="JAN6418-R03"/>
+      <property name="Sheetfile" value="JAN6418-R03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6d40b7e2-a934-4c6b-b773-421065ba5ab8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R21">
+      <value>5k1</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="R" description=""/>
+      <property name="Sheetname" value="JAN6418-R03"/>
+      <property name="Sheetfile" value="JAN6418-R03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2e5455fe-c380-4ad8-a45e-e8424dd96405</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R22">
+      <value>2k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="R" description=""/>
+      <property name="Sheetname" value="JAN6418-R03"/>
+      <property name="Sheetfile" value="JAN6418-R03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1a761b2e-8c55-4b1c-ba18-fb6e179020d4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R23">
+      <value>2k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="R" description=""/>
+      <property name="Sheetname" value="JAN6418-R03"/>
+      <property name="Sheetfile" value="JAN6418-R03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>658dd42d-79c2-4f8e-af01-3438c36a3cf0</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R24">
+      <value>68k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="R" description=""/>
+      <property name="Sheetname" value="JAN6418-R03"/>
+      <property name="Sheetfile" value="JAN6418-R03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>19c307d9-5eff-46ac-9cea-1a59af23c9ea</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R25">
+      <value>2k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="R" description=""/>
+      <property name="Sheetname" value="JAN6418-R03"/>
+      <property name="Sheetfile" value="JAN6418-R03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>cec4a3f1-cc7f-4150-b4de-bb67be5ccdbd</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R26">
+      <value>47k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="R" description=""/>
+      <property name="Sheetname" value="JAN6418-R03"/>
+      <property name="Sheetfile" value="JAN6418-R03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a4342e5f-339a-45f6-9fd2-075ee9c4af2c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R30">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="R" description=""/>
+      <property name="Sheetname" value="JAN6418-R03"/>
+      <property name="Sheetfile" value="JAN6418-R03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>02da04cd-228a-4c5a-9a1c-d693fc971c66</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R31">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="R" description=""/>
+      <property name="Sheetname" value="JAN6418-R03"/>
+      <property name="Sheetfile" value="JAN6418-R03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d53704c0-29c2-4802-b29d-481f237b4682</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R32">
+      <value>56</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="R" description=""/>
+      <property name="Sheetname" value="JAN6418-R03"/>
+      <property name="Sheetfile" value="JAN6418-R03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>67eaa897-ee23-43dc-bada-eab951cef2bc</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R33">
+      <value>56</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="R" description=""/>
+      <property name="Sheetname" value="JAN6418-R03"/>
+      <property name="Sheetfile" value="JAN6418-R03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d753bd47-e605-40d1-b740-6ab93aa30973</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R34">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="R" description=""/>
+      <property name="Sheetname" value="JAN6418-R03"/>
+      <property name="Sheetfile" value="JAN6418-R03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d2898998-cdeb-4b6f-80cb-01b889325009</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R35">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="R" description=""/>
+      <property name="Sheetname" value="JAN6418-R03"/>
+      <property name="Sheetfile" value="JAN6418-R03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1ef41e68-3d01-4b8f-bf26-3fb946ea5986</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R36">
+      <value>68k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="R" description=""/>
+      <property name="Sheetname" value="JAN6418-R03"/>
+      <property name="Sheetfile" value="JAN6418-R03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a1afc813-0eb5-49d9-9655-f9c3f1a8b965</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R37">
+      <value>68k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="R" description=""/>
+      <property name="Sheetname" value="JAN6418-R03"/>
+      <property name="Sheetfile" value="JAN6418-R03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c63fd153-668a-41e3-92b8-c12ee12954e0</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R38">
+      <value>220</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="R" description=""/>
+      <property name="Sheetname" value="JAN6418-R03"/>
+      <property name="Sheetfile" value="JAN6418-R03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8fb6c0ba-bb00-47d2-8a52-064a1284aa76</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R39">
+      <value>220</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="R" description=""/>
+      <property name="Sheetname" value="JAN6418-R03"/>
+      <property name="Sheetfile" value="JAN6418-R03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a380a2be-dd27-4326-b152-f053ba4fef1c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R40">
+      <value>2k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="R" description=""/>
+      <property name="Sheetname" value="JAN6418-R03"/>
+      <property name="Sheetfile" value="JAN6418-R03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e62482ac-0fb4-4d8a-9286-aaef2fd7d58e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R41">
+      <value>1k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="R" description=""/>
+      <property name="Sheetname" value="JAN6418-R03"/>
+      <property name="Sheetfile" value="JAN6418-R03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>96d4c506-ecfc-49a6-b30e-e76070d8f307</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R42">
+      <value>2k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="R" description=""/>
+      <property name="Sheetname" value="JAN6418-R03"/>
+      <property name="Sheetfile" value="JAN6418-R03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3679449a-8155-4055-9a85-93215d11f4c4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R43">
+      <value>1k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="R" description=""/>
+      <property name="Sheetname" value="JAN6418-R03"/>
+      <property name="Sheetfile" value="JAN6418-R03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c55765a7-fafd-4797-9087-e109fa977218</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R44">
+      <value>2k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="R" description=""/>
+      <property name="Sheetname" value="JAN6418-R03"/>
+      <property name="Sheetfile" value="JAN6418-R03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>bf057f10-f2a0-4bf7-8c88-4c1101e5e3d4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R45">
+      <value>1k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="R" description=""/>
+      <property name="Sheetname" value="JAN6418-R03"/>
+      <property name="Sheetfile" value="JAN6418-R03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3fae5033-d9bb-4a89-b6b2-37e1da174a21</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R46">
+      <value>2k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="R" description=""/>
+      <property name="Sheetname" value="JAN6418-R03"/>
+      <property name="Sheetfile" value="JAN6418-R03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>317dc3c5-7b20-46e3-847f-c2419c8df7a7</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R47">
+      <value>1k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="R" description=""/>
+      <property name="Sheetname" value="JAN6418-R03"/>
+      <property name="Sheetfile" value="JAN6418-R03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f2843f75-dbe4-455c-bbaa-9bdc26193f7a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RV1">
+      <value>10k dual log</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="Volume" description=""/>
+      <property name="Sheetname" value="JAN6418-R03"/>
+      <property name="Sheetfile" value="JAN6418-R03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c986b503-2c56-43a8-8a64-3bc65d6744ad</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="SW1">
+      <value>Power</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="PowerSwitch" description=""/>
+      <property name="Sheetname" value="JAN6418-R03"/>
+      <property name="Sheetfile" value="JAN6418-R03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>cd9643f1-978d-4a5e-9f19-e6f1d7f93e9e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="SW2">
+      <value>MUTE / PLAY</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="Mute" description=""/>
+      <property name="Sheetname" value="JAN6418-R03"/>
+      <property name="Sheetfile" value="JAN6418-R03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>fe5bacb5-1dbb-4160-b41c-e85f5f0a8d4a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="SW3">
+      <value>MUTE / PLAY</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="Mute" description=""/>
+      <property name="Sheetname" value="JAN6418-R03"/>
+      <property name="Sheetfile" value="JAN6418-R03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>968a2d09-7d05-49f4-b6e4-a8a092d67f66</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP1">
+      <value>LF</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="Test" description=""/>
+      <property name="Sheetname" value="JAN6418-R03"/>
+      <property name="Sheetfile" value="JAN6418-R03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d7451932-94f9-4305-bf4a-6b575abbafa1</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP2">
+      <value>LPL</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="Test" description=""/>
+      <property name="Sheetname" value="JAN6418-R03"/>
+      <property name="Sheetfile" value="JAN6418-R03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>895aa8bc-cf2e-40c7-b4df-f078b6eebcf2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP3">
+      <value>LAC</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="Test" description=""/>
+      <property name="Sheetname" value="JAN6418-R03"/>
+      <property name="Sheetfile" value="JAN6418-R03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ed625f24-ec00-4193-9385-fe96a427c16b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP4">
+      <value>RF</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="Test" description=""/>
+      <property name="Sheetname" value="JAN6418-R03"/>
+      <property name="Sheetfile" value="JAN6418-R03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ec5bdd79-dd48-4df8-8f9a-46a5251cf1b2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP5">
+      <value>RPL</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="Test" description=""/>
+      <property name="Sheetname" value="JAN6418-R03"/>
+      <property name="Sheetfile" value="JAN6418-R03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>66c842ce-2030-4f1a-9dda-1eeba727cb6e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP6">
+      <value>RAC</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="Test" description=""/>
+      <property name="Sheetname" value="JAN6418-R03"/>
+      <property name="Sheetfile" value="JAN6418-R03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>693c0bd7-0b0b-4aa2-bc71-8b8bc466bbdb</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP7">
+      <value>GND</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="Test" description=""/>
+      <property name="Sheetname" value="JAN6418-R03"/>
+      <property name="Sheetfile" value="JAN6418-R03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b49fbcf7-0925-46ec-8398-c9364805dece</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP8">
+      <value>HEAT</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="Test" description=""/>
+      <property name="Sheetname" value="JAN6418-R03"/>
+      <property name="Sheetfile" value="JAN6418-R03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>fb4906ed-206f-4652-9e55-d91379eb2fa3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP9">
+      <value>RAW</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="Test" description=""/>
+      <property name="Sheetname" value="JAN6418-R03"/>
+      <property name="Sheetfile" value="JAN6418-R03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>977c5af0-6f61-490c-ab4a-05b7ea3529b6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP10">
+      <value>AV</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="Test" description=""/>
+      <property name="Sheetname" value="JAN6418-R03"/>
+      <property name="Sheetfile" value="JAN6418-R03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a85bc475-a65d-4a7d-baae-58ebd672ae1d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP11">
+      <value>MID</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="Test" description=""/>
+      <property name="Sheetname" value="JAN6418-R03"/>
+      <property name="Sheetfile" value="JAN6418-R03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>506ea456-f02e-4264-b5dc-e352b29116a8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U1">
+      <value>JAN6418</value>
+      <datasheet>https://frank.pocnet.net/sheets/084/c/CK6418.pdf</datasheet>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet">https://frank.pocnet.net/sheets/084/c/CK6418.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="JAN6418" description=""/>
+      <property name="Sheetname" value="JAN6418-R03"/>
+      <property name="Sheetfile" value="JAN6418-R03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>bb9b5fb7-2ec9-4a07-acd5-4bfffdc38336</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U2">
+      <value>JAN6418</value>
+      <datasheet>https://frank.pocnet.net/sheets/084/c/CK6418.pdf</datasheet>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet">https://frank.pocnet.net/sheets/084/c/CK6418.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="JAN6418" description=""/>
+      <property name="Sheetname" value="JAN6418-R03"/>
+      <property name="Sheetfile" value="JAN6418-R03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>fcb582a5-d38a-426a-b12a-3735b4029255</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U3">
+      <value>OPA1688IDR</value>
+      <footprint>Package_SO:SOIC-8_3.9x4.9mm_P1.27mm</footprint>
+      <datasheet>https://www.ti.com/lit/ds/symlink/opa1688.pdf</datasheet>
+      <fields>
+        <field name="Footprint">Package_SO:SOIC-8_3.9x4.9mm_P1.27mm</field>
+        <field name="Datasheet">https://www.ti.com/lit/ds/symlink/opa1688.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="OPA1688" description=""/>
+      <property name="Sheetname" value="JAN6418-R03"/>
+      <property name="Sheetfile" value="JAN6418-R03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2f100056-942a-4e57-a5df-9adb4ddf8bad</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U4">
+      <value>TPS61085PWR</value>
+      <footprint>Package_SO:TSSOP-8_4.4x3mm_P0.65mm</footprint>
+      <datasheet>https://www.ti.com/lit/ds/symlink/tps61085.pdf</datasheet>
+      <fields>
+        <field name="Footprint">Package_SO:TSSOP-8_4.4x3mm_P0.65mm</field>
+        <field name="Datasheet">https://www.ti.com/lit/ds/symlink/tps61085.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="TPS61085" description=""/>
+      <property name="Sheetname" value="JAN6418-R03"/>
+      <property name="Sheetfile" value="JAN6418-R03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>057f0ac0-e9aa-451e-836b-9aa5792dc2f7</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U5">
+      <value>OPA1688IDR</value>
+      <footprint>Package_SO:SOIC-8_3.9x4.9mm_P1.27mm</footprint>
+      <datasheet>https://www.ti.com/lit/ds/symlink/opa1688.pdf</datasheet>
+      <fields>
+        <field name="Footprint">Package_SO:SOIC-8_3.9x4.9mm_P1.27mm</field>
+        <field name="Datasheet">https://www.ti.com/lit/ds/symlink/opa1688.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="OPA1688" description=""/>
+      <property name="Sheetname" value="JAN6418-R03"/>
+      <property name="Sheetfile" value="JAN6418-R03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>24dd1d61-3bb5-471b-ac81-1d159bca4079</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U6">
+      <value>TLV75518PDBVR</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23-5</footprint>
+      <datasheet>https://www.ti.com/lit/ds/symlink/tlv755p.pdf</datasheet>
+      <fields>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23-5</field>
+        <field name="Datasheet">https://www.ti.com/lit/ds/symlink/tlv755p.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="LDO" description=""/>
+      <property name="Sheetname" value="JAN6418-R03"/>
+      <property name="Sheetfile" value="JAN6418-R03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>128eef9e-cc11-4ee9-9314-763786344dfa</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U7">
+      <value>BQ24074RGTR</value>
+      <datasheet>https://www.ti.com/lit/ds/symlink/bq24074.pdf</datasheet>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet">https://www.ti.com/lit/ds/symlink/bq24074.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JAN" part="BQ24074" description=""/>
+      <property name="Sheetname" value="JAN6418-R03"/>
+      <property name="Sheetfile" value="JAN6418-R03.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>cdbdf575-346d-4b6c-b2de-4d210bf65f14</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="9"/>
+            <pin num="10"/>
+            <pin num="11"/>
+            <pin num="12"/>
+            <pin num="13"/>
+            <pin num="14"/>
+            <pin num="15"/>
+            <pin num="16"/>
+            <pin num="17"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="JAN" part="BQ24074">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">BQ24074</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="TS" type="input"/>
+        <pin num="2" name="BAT" type="bidirectional"/>
+        <pin num="3" name="BAT" type="bidirectional"/>
+        <pin num="4" name="~CE" type="input"/>
+        <pin num="5" name="EN2" type="input"/>
+        <pin num="6" name="EN1" type="input"/>
+        <pin num="7" name="~PG" type="open_collector"/>
+        <pin num="8" name="VSS" type="power_in"/>
+        <pin num="9" name="~CHG" type="open_collector"/>
+        <pin num="10" name="OUT" type="power_out"/>
+        <pin num="11" name="OUT" type="passive"/>
+        <pin num="12" name="ILIM" type="passive"/>
+        <pin num="13" name="IN" type="power_in"/>
+        <pin num="14" name="TMR" type="passive"/>
+        <pin num="15" name="ITERM" type="passive"/>
+        <pin num="16" name="ISET" type="passive"/>
+        <pin num="17" name="EP" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="JAN" part="C">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="JAN" part="CP">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">CP</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="JAN" part="JAN6418">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">JAN6418</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="P" type="passive"/>
+        <pin num="2" name="G2" type="passive"/>
+        <pin num="3" name="F-" type="passive"/>
+        <pin num="4" name="G1" type="passive"/>
+        <pin num="5" name="F+" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="JAN" part="Jack">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Jack</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="R" name="RING" type="passive"/>
+        <pin num="S" name="SLEEVE" type="passive"/>
+        <pin num="T" name="TIP" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="JAN" part="L">
+      <fields>
+        <field name="Reference">L</field>
+        <field name="Value">L</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="JAN" part="LDO">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">LDO</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="IN" type="power_in"/>
+        <pin num="2" name="GND" type="power_in"/>
+        <pin num="3" name="EN" type="input"/>
+        <pin num="4" name="NC" type="passive"/>
+        <pin num="5" name="OUT" type="power_out"/>
+      </pins>
+    </libpart>
+    <libpart lib="JAN" part="LED">
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">LED</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="K" type="passive"/>
+        <pin num="2" name="A" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="JAN" part="Mute">
+      <fields>
+        <field name="Reference">SW</field>
+        <field name="Value">Mute</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="COM" type="passive"/>
+        <pin num="2" name="MUTE" type="passive"/>
+        <pin num="3" name="PLAY" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="JAN" part="OPA1688">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">OPA1688</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="OUTA" type="output"/>
+        <pin num="2" name="-A" type="input"/>
+        <pin num="3" name="+A" type="input"/>
+        <pin num="4" name="V-" type="power_in"/>
+        <pin num="5" name="+B" type="input"/>
+        <pin num="6" name="-B" type="input"/>
+        <pin num="7" name="OUTB" type="output"/>
+        <pin num="8" name="V+" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="JAN" part="Pack">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Pack</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="PACK+" type="passive"/>
+        <pin num="2" name="TEMP" type="passive"/>
+        <pin num="3" name="PACK-" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="JAN" part="PowerSwitch">
+      <fields>
+        <field name="Reference">SW</field>
+        <field name="Value">PowerSwitch</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="IN" type="passive"/>
+        <pin num="2" name="OUT" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="JAN" part="R">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="JAN" part="Schottky">
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">Schottky</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="K" type="passive"/>
+        <pin num="2" name="A" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="JAN" part="TPS61085">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">TPS61085</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="COMP" type="bidirectional"/>
+        <pin num="2" name="FB" type="input"/>
+        <pin num="3" name="EN" type="input"/>
+        <pin num="4" name="GND" type="power_in"/>
+        <pin num="5" name="SW" type="output"/>
+        <pin num="6" name="IN" type="power_in"/>
+        <pin num="7" name="FREQ" type="input"/>
+        <pin num="8" name="SS" type="input"/>
+      </pins>
+    </libpart>
+    <libpart lib="JAN" part="Test">
+      <fields>
+        <field name="Reference">TP</field>
+        <field name="Value">Test</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="PAD" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="JAN" part="USB_C">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">USB_C</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="A1" name="G" type="power_out"/>
+        <pin num="A4" name="V" type="power_out"/>
+        <pin num="A5" name="CC1" type="passive"/>
+        <pin num="A6" name="DP" type="passive"/>
+        <pin num="A7" name="DM" type="passive"/>
+        <pin num="A8" name="SBU" type="passive"/>
+        <pin num="A9" name="V" type="passive"/>
+        <pin num="A12" name="G" type="passive"/>
+        <pin num="B1" name="G" type="passive"/>
+        <pin num="B4" name="V" type="passive"/>
+        <pin num="B5" name="CC2" type="passive"/>
+        <pin num="B6" name="DP" type="passive"/>
+        <pin num="B7" name="DM" type="passive"/>
+        <pin num="B8" name="SBU" type="passive"/>
+        <pin num="B9" name="V" type="passive"/>
+        <pin num="B12" name="G" type="passive"/>
+        <pin num="SH" name="SH" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="JAN" part="Volume">
+      <fields>
+        <field name="Reference">RV</field>
+        <field name="Value">Volume</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="HI-L" type="passive"/>
+        <pin num="2" name="W-L" type="passive"/>
+        <pin num="3" name="LO-L" type="passive"/>
+        <pin num="4" name="HI-R" type="passive"/>
+        <pin num="5" name="W-R" type="passive"/>
+        <pin num="6" name="LO-R" type="passive"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="JAN">
+      <uri>${KIPRJMOD}/JAN.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="/AV" class="Default">
+      <node ref="C10" pin="1" pintype="passive"/>
+      <node ref="C31" pin="1" pintype="passive"/>
+      <node ref="C32" pin="1" pintype="passive"/>
+      <node ref="R11" pin="2" pintype="passive"/>
+      <node ref="R7" pin="1" pintype="passive"/>
+      <node ref="TP10" pin="1" pinfunction="PAD_1" pintype="passive"/>
+      <node ref="U3" pin="8" pinfunction="V+_8" pintype="power_in"/>
+      <node ref="U5" pin="8" pinfunction="V+_8" pintype="power_in"/>
+    </net>
+    <net code="2" name="/BAT" class="Default">
+      <node ref="C21" pin="1" pintype="passive"/>
+      <node ref="J4" pin="1" pinfunction="PACK+_1" pintype="passive"/>
+      <node ref="U7" pin="2" pinfunction="BAT_2" pintype="bidirectional"/>
+      <node ref="U7" pin="3" pinfunction="BAT_3" pintype="bidirectional"/>
+    </net>
+    <net code="3" name="/CC1" class="Default">
+      <node ref="J3" pin="A5" pinfunction="CC1_A5" pintype="passive"/>
+      <node ref="R20" pin="1" pintype="passive"/>
+    </net>
+    <net code="4" name="/CC2" class="Default">
+      <node ref="J3" pin="B5" pinfunction="CC2_B5" pintype="passive"/>
+      <node ref="R21" pin="1" pintype="passive"/>
+    </net>
+    <net code="5" name="/CHG" class="Default">
+      <node ref="D2" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="U7" pin="9" pinfunction="~CHG_9" pintype="open_collector"/>
+    </net>
+    <net code="6" name="/COMP" class="Default">
+      <node ref="R26" pin="1" pintype="passive"/>
+      <node ref="U4" pin="1" pinfunction="COMP_1" pintype="bidirectional"/>
+    </net>
+    <net code="7" name="/COMPR" class="Default">
+      <node ref="C28" pin="1" pintype="passive"/>
+      <node ref="R26" pin="2" pintype="passive"/>
+    </net>
+    <net code="8" name="/FB" class="Default">
+      <node ref="R12" pin="2" pintype="passive"/>
+      <node ref="R13" pin="1" pintype="passive"/>
+      <node ref="U4" pin="2" pinfunction="FB_2" pintype="input"/>
+    </net>
+    <net code="9" name="/GND" class="Default">
+      <node ref="C10" pin="2" pintype="passive"/>
+      <node ref="C15" pin="2" pintype="passive"/>
+      <node ref="C20" pin="2" pintype="passive"/>
+      <node ref="C21" pin="2" pintype="passive"/>
+      <node ref="C22" pin="2" pintype="passive"/>
+      <node ref="C23" pin="2" pintype="passive"/>
+      <node ref="C24" pin="2" pintype="passive"/>
+      <node ref="C25" pin="2" pintype="passive"/>
+      <node ref="C26" pin="2" pintype="passive"/>
+      <node ref="C27" pin="2" pintype="passive"/>
+      <node ref="C28" pin="2" pintype="passive"/>
+      <node ref="C29" pin="2" pintype="passive"/>
+      <node ref="C30" pin="2" pintype="passive"/>
+      <node ref="C31" pin="2" pintype="passive"/>
+      <node ref="C32" pin="2" pintype="passive"/>
+      <node ref="C34" pin="2" pintype="passive"/>
+      <node ref="C35" pin="2" pintype="passive"/>
+      <node ref="C40" pin="2" pintype="passive"/>
+      <node ref="C41" pin="2" pintype="passive"/>
+      <node ref="C42" pin="2" pintype="passive"/>
+      <node ref="C43" pin="2" pintype="passive"/>
+      <node ref="C5" pin="2" pintype="passive"/>
+      <node ref="C9" pin="2" pintype="passive"/>
+      <node ref="J1" pin="S" pinfunction="SLEEVE_S" pintype="passive"/>
+      <node ref="J2" pin="S" pinfunction="SLEEVE_S" pintype="passive"/>
+      <node ref="J3" pin="A1" pinfunction="G_A1" pintype="power_out"/>
+      <node ref="J3" pin="A12" pinfunction="G_A12" pintype="passive"/>
+      <node ref="J3" pin="B1" pinfunction="G_B1" pintype="passive"/>
+      <node ref="J3" pin="B12" pinfunction="G_B12" pintype="passive"/>
+      <node ref="J3" pin="SH" pinfunction="SH_SH" pintype="passive"/>
+      <node ref="J4" pin="3" pinfunction="PACK-_3" pintype="passive"/>
+      <node ref="R13" pin="2" pintype="passive"/>
+      <node ref="R20" pin="2" pintype="passive"/>
+      <node ref="R21" pin="2" pintype="passive"/>
+      <node ref="R22" pin="2" pintype="passive"/>
+      <node ref="R23" pin="2" pintype="passive"/>
+      <node ref="R24" pin="2" pintype="passive"/>
+      <node ref="R32" pin="2" pintype="passive"/>
+      <node ref="R33" pin="2" pintype="passive"/>
+      <node ref="R34" pin="2" pintype="passive"/>
+      <node ref="R35" pin="2" pintype="passive"/>
+      <node ref="R38" pin="2" pintype="passive"/>
+      <node ref="R39" pin="2" pintype="passive"/>
+      <node ref="R8" pin="2" pintype="passive"/>
+      <node ref="RV1" pin="3" pinfunction="LO-L_3" pintype="passive"/>
+      <node ref="RV1" pin="6" pinfunction="LO-R_6" pintype="passive"/>
+      <node ref="TP7" pin="1" pinfunction="PAD_1" pintype="passive"/>
+      <node ref="U3" pin="4" pinfunction="V-_4" pintype="power_in"/>
+      <node ref="U4" pin="4" pinfunction="GND_4" pintype="power_in"/>
+      <node ref="U5" pin="4" pinfunction="V-_4" pintype="power_in"/>
+      <node ref="U6" pin="2" pinfunction="GND_2" pintype="power_in"/>
+      <node ref="U7" pin="17" pinfunction="EP_17" pintype="power_in"/>
+      <node ref="U7" pin="4" pinfunction="~CE_4" pintype="input"/>
+      <node ref="U7" pin="5" pinfunction="EN2_5" pintype="input"/>
+      <node ref="U7" pin="8" pinfunction="VSS_8" pintype="power_in"/>
+    </net>
+    <net code="10" name="/HEAT" class="Default">
+      <node ref="C30" pin="1" pintype="passive"/>
+      <node ref="TP8" pin="1" pinfunction="PAD_1" pintype="passive"/>
+      <node ref="U1" pin="5" pinfunction="F+_5" pintype="passive"/>
+      <node ref="U2" pin="5" pinfunction="F+_5" pintype="passive"/>
+      <node ref="U6" pin="5" pinfunction="OUT_5" pintype="power_out"/>
+    </net>
+    <net code="11" name="/LA" class="Default">
+      <node ref="C50" pin="1" pintype="passive"/>
+      <node ref="R15" pin="1" pintype="passive"/>
+      <node ref="R40" pin="1" pintype="passive"/>
+      <node ref="U3" pin="1" pinfunction="OUTA_1" pintype="output"/>
+    </net>
+    <net code="12" name="/LAC" class="Default">
+      <node ref="C12" pin="2" pintype="passive"/>
+      <node ref="R34" pin="1" pintype="passive"/>
+      <node ref="R36" pin="1" pintype="passive"/>
+      <node ref="SW2" pin="1" pinfunction="COM_1" pintype="passive"/>
+      <node ref="TP3" pin="1" pinfunction="PAD_1" pintype="passive"/>
+    </net>
+    <net code="13" name="/LB" class="Default">
+      <node ref="C5" pin="1" pintype="passive"/>
+      <node ref="R2" pin="1" pintype="passive"/>
+      <node ref="R4" pin="2" pintype="passive"/>
+    </net>
+    <net code="14" name="/LB2" class="Default">
+      <node ref="C51" pin="1" pintype="passive"/>
+      <node ref="R16" pin="1" pintype="passive"/>
+      <node ref="R42" pin="1" pintype="passive"/>
+      <node ref="U3" pin="7" pinfunction="OUTB_7" pintype="output"/>
+    </net>
+    <net code="15" name="/LD" class="Default">
+      <node ref="R38" pin="1" pintype="passive"/>
+      <node ref="SW2" pin="2" pinfunction="MUTE_2" pintype="passive"/>
+    </net>
+    <net code="16" name="/LED" class="Default">
+      <node ref="D2" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="R25" pin="2" pintype="passive"/>
+    </net>
+    <net code="17" name="/LF" class="Default">
+      <node ref="R32" pin="1" pintype="passive"/>
+      <node ref="TP1" pin="1" pinfunction="PAD_1" pintype="passive"/>
+      <node ref="U1" pin="3" pinfunction="F-_3" pintype="passive"/>
+    </net>
+    <net code="18" name="/LFA" class="Default">
+      <node ref="C50" pin="2" pintype="passive"/>
+      <node ref="R40" pin="2" pintype="passive"/>
+      <node ref="R41" pin="1" pintype="passive"/>
+      <node ref="U3" pin="2" pinfunction="-A_2" pintype="input"/>
+    </net>
+    <net code="19" name="/LFB" class="Default">
+      <node ref="C51" pin="2" pintype="passive"/>
+      <node ref="R42" pin="2" pintype="passive"/>
+      <node ref="R43" pin="1" pintype="passive"/>
+      <node ref="U3" pin="6" pinfunction="-B_6" pintype="input"/>
+    </net>
+    <net code="20" name="/LGRID" class="Default">
+      <node ref="R30" pin="2" pintype="passive"/>
+      <node ref="R36" pin="2" pintype="passive"/>
+      <node ref="U1" pin="4" pinfunction="G1_4" pintype="passive"/>
+    </net>
+    <net code="21" name="/LHP" class="Default">
+      <node ref="J2" pin="T" pinfunction="TIP_T" pintype="passive"/>
+      <node ref="SW2" pin="3" pinfunction="PLAY_3" pintype="passive"/>
+    </net>
+    <net code="22" name="/LIM" class="Default">
+      <node ref="R23" pin="1" pintype="passive"/>
+      <node ref="U7" pin="12" pinfunction="ILIM_12" pintype="passive"/>
+    </net>
+    <net code="23" name="/LIN" class="Default">
+      <node ref="C3" pin="1" pintype="passive"/>
+      <node ref="J1" pin="T" pinfunction="TIP_T" pintype="passive"/>
+    </net>
+    <net code="24" name="/LKA" class="Default">
+      <node ref="C40" pin="1" pintype="passive"/>
+      <node ref="R41" pin="2" pintype="passive"/>
+    </net>
+    <net code="25" name="/LKB" class="Default">
+      <node ref="C41" pin="1" pintype="passive"/>
+      <node ref="R43" pin="2" pintype="passive"/>
+    </net>
+    <net code="26" name="/LPL" class="Default">
+      <node ref="C34" pin="1" pintype="passive"/>
+      <node ref="C8" pin="1" pintype="passive"/>
+      <node ref="R2" pin="2" pintype="passive"/>
+      <node ref="TP2" pin="1" pinfunction="PAD_1" pintype="passive"/>
+      <node ref="U1" pin="1" pinfunction="P_1" pintype="passive"/>
+      <node ref="U1" pin="2" pinfunction="G2_2" pintype="passive"/>
+    </net>
+    <net code="27" name="/LSIG" class="Default">
+      <node ref="C8" pin="2" pintype="passive"/>
+      <node ref="R5" pin="1" pintype="passive"/>
+      <node ref="U3" pin="3" pinfunction="+A_3" pintype="input"/>
+      <node ref="U3" pin="5" pinfunction="+B_5" pintype="input"/>
+    </net>
+    <net code="28" name="/LSUM" class="Default">
+      <node ref="C12" pin="1" pintype="passive"/>
+      <node ref="R15" pin="2" pintype="passive"/>
+      <node ref="R16" pin="2" pintype="passive"/>
+    </net>
+    <net code="29" name="/LTOP" class="Default">
+      <node ref="C3" pin="2" pintype="passive"/>
+      <node ref="RV1" pin="1" pinfunction="HI-L_1" pintype="passive"/>
+    </net>
+    <net code="30" name="/LW" class="Default">
+      <node ref="R30" pin="1" pintype="passive"/>
+      <node ref="RV1" pin="2" pinfunction="W-L_2" pintype="passive"/>
+    </net>
+    <net code="31" name="/LX" class="Default">
+      <node ref="D1" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="L1" pin="2" pintype="passive"/>
+      <node ref="U4" pin="5" pinfunction="SW_5" pintype="output"/>
+    </net>
+    <net code="32" name="/MID" class="Default">
+      <node ref="C9" pin="1" pintype="passive"/>
+      <node ref="R5" pin="2" pintype="passive"/>
+      <node ref="R6" pin="2" pintype="passive"/>
+      <node ref="R7" pin="2" pintype="passive"/>
+      <node ref="R8" pin="1" pintype="passive"/>
+      <node ref="TP11" pin="1" pinfunction="PAD_1" pintype="passive"/>
+    </net>
+    <net code="33" name="/RA" class="Default">
+      <node ref="C52" pin="1" pintype="passive"/>
+      <node ref="R17" pin="1" pintype="passive"/>
+      <node ref="R44" pin="1" pintype="passive"/>
+      <node ref="U5" pin="1" pinfunction="OUTA_1" pintype="output"/>
+    </net>
+    <net code="34" name="/RAC" class="Default">
+      <node ref="C11" pin="2" pintype="passive"/>
+      <node ref="R35" pin="1" pintype="passive"/>
+      <node ref="R37" pin="1" pintype="passive"/>
+      <node ref="SW3" pin="1" pinfunction="COM_1" pintype="passive"/>
+      <node ref="TP6" pin="1" pinfunction="PAD_1" pintype="passive"/>
+    </net>
+    <net code="35" name="/RAW" class="Default">
+      <node ref="C23" pin="1" pintype="passive"/>
+      <node ref="C24" pin="1" pintype="passive"/>
+      <node ref="D1" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="R11" pin="1" pintype="passive"/>
+      <node ref="R12" pin="1" pintype="passive"/>
+      <node ref="R14" pin="1" pintype="passive"/>
+      <node ref="R4" pin="1" pintype="passive"/>
+      <node ref="TP9" pin="1" pinfunction="PAD_1" pintype="passive"/>
+    </net>
+    <net code="36" name="/RB" class="Default">
+      <node ref="C15" pin="1" pintype="passive"/>
+      <node ref="R14" pin="2" pintype="passive"/>
+      <node ref="R3" pin="1" pintype="passive"/>
+    </net>
+    <net code="37" name="/RB2" class="Default">
+      <node ref="C53" pin="1" pintype="passive"/>
+      <node ref="R18" pin="1" pintype="passive"/>
+      <node ref="R46" pin="1" pintype="passive"/>
+      <node ref="U5" pin="7" pinfunction="OUTB_7" pintype="output"/>
+    </net>
+    <net code="38" name="/RD" class="Default">
+      <node ref="R39" pin="1" pintype="passive"/>
+      <node ref="SW3" pin="2" pinfunction="MUTE_2" pintype="passive"/>
+    </net>
+    <net code="39" name="/RF" class="Default">
+      <node ref="R33" pin="1" pintype="passive"/>
+      <node ref="TP4" pin="1" pinfunction="PAD_1" pintype="passive"/>
+      <node ref="U2" pin="3" pinfunction="F-_3" pintype="passive"/>
+    </net>
+    <net code="40" name="/RFA" class="Default">
+      <node ref="C52" pin="2" pintype="passive"/>
+      <node ref="R44" pin="2" pintype="passive"/>
+      <node ref="R45" pin="1" pintype="passive"/>
+      <node ref="U5" pin="2" pinfunction="-A_2" pintype="input"/>
+    </net>
+    <net code="41" name="/RFB" class="Default">
+      <node ref="C53" pin="2" pintype="passive"/>
+      <node ref="R46" pin="2" pintype="passive"/>
+      <node ref="R47" pin="1" pintype="passive"/>
+      <node ref="U5" pin="6" pinfunction="-B_6" pintype="input"/>
+    </net>
+    <net code="42" name="/RGRID" class="Default">
+      <node ref="R31" pin="2" pintype="passive"/>
+      <node ref="R37" pin="2" pintype="passive"/>
+      <node ref="U2" pin="4" pinfunction="G1_4" pintype="passive"/>
+    </net>
+    <net code="43" name="/RHP" class="Default">
+      <node ref="J2" pin="R" pinfunction="RING_R" pintype="passive"/>
+      <node ref="SW3" pin="3" pinfunction="PLAY_3" pintype="passive"/>
+    </net>
+    <net code="44" name="/RIN" class="Default">
+      <node ref="C6" pin="1" pintype="passive"/>
+      <node ref="J1" pin="R" pinfunction="RING_R" pintype="passive"/>
+    </net>
+    <net code="45" name="/RKA" class="Default">
+      <node ref="C42" pin="1" pintype="passive"/>
+      <node ref="R45" pin="2" pintype="passive"/>
+    </net>
+    <net code="46" name="/RKB" class="Default">
+      <node ref="C43" pin="1" pintype="passive"/>
+      <node ref="R47" pin="2" pintype="passive"/>
+    </net>
+    <net code="47" name="/RPL" class="Default">
+      <node ref="C35" pin="1" pintype="passive"/>
+      <node ref="C7" pin="1" pintype="passive"/>
+      <node ref="R3" pin="2" pintype="passive"/>
+      <node ref="TP5" pin="1" pinfunction="PAD_1" pintype="passive"/>
+      <node ref="U2" pin="1" pinfunction="P_1" pintype="passive"/>
+      <node ref="U2" pin="2" pinfunction="G2_2" pintype="passive"/>
+    </net>
+    <net code="48" name="/RSIG" class="Default">
+      <node ref="C7" pin="2" pintype="passive"/>
+      <node ref="R6" pin="1" pintype="passive"/>
+      <node ref="U5" pin="3" pinfunction="+A_3" pintype="input"/>
+      <node ref="U5" pin="5" pinfunction="+B_5" pintype="input"/>
+    </net>
+    <net code="49" name="/RSUM" class="Default">
+      <node ref="C11" pin="1" pintype="passive"/>
+      <node ref="R17" pin="2" pintype="passive"/>
+      <node ref="R18" pin="2" pintype="passive"/>
+    </net>
+    <net code="50" name="/RTOP" class="Default">
+      <node ref="C6" pin="2" pintype="passive"/>
+      <node ref="RV1" pin="4" pinfunction="HI-R_4" pintype="passive"/>
+    </net>
+    <net code="51" name="/RW" class="Default">
+      <node ref="R31" pin="1" pintype="passive"/>
+      <node ref="RV1" pin="5" pinfunction="W-R_5" pintype="passive"/>
+    </net>
+    <net code="52" name="/SET" class="Default">
+      <node ref="R22" pin="1" pintype="passive"/>
+      <node ref="U7" pin="16" pinfunction="ISET_16" pintype="passive"/>
+    </net>
+    <net code="53" name="/SS" class="Default">
+      <node ref="C27" pin="1" pintype="passive"/>
+      <node ref="U4" pin="8" pinfunction="SS_8" pintype="input"/>
+    </net>
+    <net code="54" name="/SYS" class="Default">
+      <node ref="C22" pin="1" pintype="passive"/>
+      <node ref="R25" pin="1" pintype="passive"/>
+      <node ref="SW1" pin="1" pinfunction="IN_1" pintype="passive"/>
+      <node ref="U7" pin="10" pinfunction="OUT_10" pintype="power_out"/>
+      <node ref="U7" pin="11" pinfunction="OUT_11" pintype="passive"/>
+      <node ref="U7" pin="6" pinfunction="EN1_6" pintype="input"/>
+    </net>
+    <net code="55" name="/TMR" class="Default">
+      <node ref="R24" pin="1" pintype="passive"/>
+      <node ref="U7" pin="14" pinfunction="TMR_14" pintype="passive"/>
+    </net>
+    <net code="56" name="/TS" class="Default">
+      <node ref="J4" pin="2" pinfunction="TEMP_2" pintype="passive"/>
+      <node ref="U7" pin="1" pinfunction="TS_1" pintype="input"/>
+    </net>
+    <net code="57" name="/VBUS" class="Default">
+      <node ref="C20" pin="1" pintype="passive"/>
+      <node ref="J3" pin="A4" pinfunction="V_A4" pintype="power_out"/>
+      <node ref="J3" pin="A9" pinfunction="V_A9" pintype="passive"/>
+      <node ref="J3" pin="B4" pinfunction="V_B4" pintype="passive"/>
+      <node ref="J3" pin="B9" pinfunction="V_B9" pintype="passive"/>
+      <node ref="U7" pin="13" pinfunction="IN_13" pintype="power_in"/>
+    </net>
+    <net code="58" name="/VIN" class="Default">
+      <node ref="C25" pin="1" pintype="passive"/>
+      <node ref="C26" pin="1" pintype="passive"/>
+      <node ref="C29" pin="1" pintype="passive"/>
+      <node ref="L1" pin="1" pintype="passive"/>
+      <node ref="SW1" pin="2" pinfunction="OUT_2" pintype="passive"/>
+      <node ref="U4" pin="3" pinfunction="EN_3" pintype="input"/>
+      <node ref="U4" pin="6" pinfunction="IN_6" pintype="power_in"/>
+      <node ref="U4" pin="7" pinfunction="FREQ_7" pintype="input"/>
+      <node ref="U6" pin="1" pinfunction="IN_1" pintype="power_in"/>
+      <node ref="U6" pin="3" pinfunction="EN_3" pintype="input"/>
+    </net>
+    <net code="59" name="unconnected-(J3-DM-PadA7)" class="Default">
+      <node ref="J3" pin="A7" pinfunction="DM_A7" pintype="passive+no_connect"/>
+    </net>
+    <net code="60" name="unconnected-(J3-DM-PadB7)" class="Default">
+      <node ref="J3" pin="B7" pinfunction="DM_B7" pintype="passive+no_connect"/>
+    </net>
+    <net code="61" name="unconnected-(J3-DP-PadA6)" class="Default">
+      <node ref="J3" pin="A6" pinfunction="DP_A6" pintype="passive+no_connect"/>
+    </net>
+    <net code="62" name="unconnected-(J3-DP-PadB6)" class="Default">
+      <node ref="J3" pin="B6" pinfunction="DP_B6" pintype="passive+no_connect"/>
+    </net>
+    <net code="63" name="unconnected-(J3-SBU-PadA8)" class="Default">
+      <node ref="J3" pin="A8" pinfunction="SBU_A8" pintype="passive+no_connect"/>
+    </net>
+    <net code="64" name="unconnected-(J3-SBU-PadB8)" class="Default">
+      <node ref="J3" pin="B8" pinfunction="SBU_B8" pintype="passive+no_connect"/>
+    </net>
+    <net code="65" name="unconnected-(U6-NC-Pad4)" class="Default">
+      <node ref="U6" pin="4" pinfunction="NC_4" pintype="passive+no_connect"/>
+    </net>
+    <net code="66" name="unconnected-(U7-ITERM-Pad15)" class="Default">
+      <node ref="U7" pin="15" pinfunction="ITERM_15" pintype="passive+no_connect"/>
+    </net>
+    <net code="67" name="unconnected-(U7-~PG-Pad7)" class="Default">
+      <node ref="U7" pin="7" pinfunction="~PG_7" pintype="open_collector+no_connect"/>
+    </net>
+  </nets>
+</export>
