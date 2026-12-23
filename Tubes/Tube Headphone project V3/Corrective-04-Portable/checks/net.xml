@@ -2,7 +2,7 @@
 <export version="E">
   <design>
     <source>JAN6418-R04.kicad_sch</source>
-    <date>2026-12-23T08:08:54</date>
+    <date>2026-12-23T13:21:53</date>
     <tool>Eeschema 10.0.8</tool>
     <sheet number="1" name="/" tstamps="/">
       <title_block>
@@ -2207,7 +2207,7 @@
       </units>
     </comp>
     <comp ref="R71">
-      <value>6k8</value>
+      <value>12k</value>
       <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
       <fields>
         <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>

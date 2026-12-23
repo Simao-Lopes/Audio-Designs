@@ -6,8 +6,18 @@ v={r['Ref']:r['Value'] for r in csv.DictReader((p.parent/'circuit.csv').open())}
 def val(ref):
  s=v[ref];return float(s.replace('k','.'))*1000 if 'k' in s else float(s.rstrip('Mnu'))*{'M':1e6,'n':1e-9,'u':1e-6}.get(s[-1],1)
 uv,hv=[.405*(1+val(a)/val(b)) for a,b in [('R60','R61'),('R63','R64')]]
-td=val('C62')*1e9/175+.0005;tc=val('C64')*val('R74')/2;ratio=2*val('R71')/(val('R70')+val('R71')+val('R72'));print(uv,hv,td,tc,ratio)
+td=val('C62')*1e9/175+.0005;tc=val('C64')*val('R74')/2;ratio=val('R71')/(val('R70')+val('R71')+val('R72'));print(uv,hv,td,tc,ratio)
 assert val('R74')==val('R73')==val('R75')==val('R76') and val('C64')==val('C65') and val('R70')==val('R72')
+# The divider half-window is half the voltage across R71; the signal is also divided by two.
+assert math.isclose(ratio, 2*((val('R71')+val('R72'))/(val('R70')+val('R71')+val('R72'))-.5))
+with (p/'bass.csv').open('w',newline='') as f:
+ w=csv.writer(f);w.writerow('R71_ohm vin cap_factor nominal_trip_V filtered_peak_V worst_margin_V'.split())
+ for rr,vs,cf in itertools.product([6800,val('R71')],[uv,3.3,3.7,4.4],[.8,1,1.2]):
+  # Low and high threshold extremes, independent 0.1% resistors, 5 mV comparator design allowance.
+  th=(rr*.999+100000*.999)/(rr*.999+200000);k=.5005
+  lim=(vs*(th-k)-.005)/(1-k);peak=math.sqrt(2)/math.hypot(1,2*math.pi*20*tc*cf*.999)
+  w.writerow([rr,vs,cf,vs*rr/(200000+rr),peak,lim-peak]);
+  if rr==val('R71'):assert lim>peak
 rows=[]
 for vin in [3.3,3.7,4.4]:
  for fault in [-6,-1,-.5,-.25,.25,.5,1,6]:
