@@ -1,0 +1,24 @@
+JAN V3 - post-tube stereo follower experiment, DC coupled to ideal midpoint stimulus
+Vrail rail 0 4.5
+Vreturn ret 0 -4.5
+Vsig sig 0 dc 0 AC 1 SIN(0 1.465 1000)
+.include desktop.inc
+Xla sig la rail ret la OPA167x
+Rla la l 2.2
+Xlb sig lb rail ret lb OPA167x
+Rlb lb l 2.2
+Cl l lo 1500u
+Rl lo ret 32
+Rzl lo zl 10
+Czl zl ret 22n
+Cleadl lo ret 1n
+Xra sig ra rail ret ra OPA167x
+Rra ra r 2.2
+Xrb sig rb rail ret rb OPA167x
+Rrb rb r 2.2
+Cr r ro 1500u
+Rr ro ret 32
+Rzr ro zr 10
+Czr zr ret 22n
+Cleadr ro ret 1n
+.end
